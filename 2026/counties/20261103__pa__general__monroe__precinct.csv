@@ -1,0 +1,716 @@
+county,precinct,office,district,party,candidate,votes
+Monroe,Barrett One,Governor,,DEM,JOSH SHAPIRO,367
+Monroe,Barrett One,Governor,,REP,STACY GARRITY,302
+Monroe,Barrett One,Governor,,LIB,KEN KRAWCHUK,13
+Monroe,Barrett One,Governor,,,Write-ins,1
+Monroe,Barrett Two,Governor,,DEM,JOSH SHAPIRO,612
+Monroe,Barrett Two,Governor,,REP,STACY GARRITY,477
+Monroe,Barrett Two,Governor,,LIB,KEN KRAWCHUK,12
+Monroe,Barrett Two,Governor,,,Write-ins,3
+Monroe,Chestnuthill One,Governor,,DEM,JOSH SHAPIRO,1121
+Monroe,Chestnuthill One,Governor,,REP,STACY GARRITY,913
+Monroe,Chestnuthill One,Governor,,LIB,KEN KRAWCHUK,36
+Monroe,Chestnuthill One,Governor,,,Write-ins,2
+Monroe,Chestnuthill Two,Governor,,DEM,JOSH SHAPIRO,890
+Monroe,Chestnuthill Two,Governor,,REP,STACY GARRITY,782
+Monroe,Chestnuthill Two,Governor,,LIB,KEN KRAWCHUK,24
+Monroe,Chestnuthill Two,Governor,,,Write-ins,2
+Monroe,Chestnuthill Three,Governor,,DEM,JOSH SHAPIRO,516
+Monroe,Chestnuthill Three,Governor,,REP,STACY GARRITY,472
+Monroe,Chestnuthill Three,Governor,,LIB,KEN KRAWCHUK,8
+Monroe,Chestnuthill Three,Governor,,,Write-ins,0
+Monroe,Chestnuthill Four,Governor,,DEM,JOSH SHAPIRO,653
+Monroe,Chestnuthill Four,Governor,,REP,STACY GARRITY,651
+Monroe,Chestnuthill Four,Governor,,LIB,KEN KRAWCHUK,30
+Monroe,Chestnuthill Four,Governor,,,Write-ins,4
+Monroe,Coolbaugh One,Governor,,DEM,JOSH SHAPIRO,832
+Monroe,Coolbaugh One,Governor,,REP,STACY GARRITY,493
+Monroe,Coolbaugh One,Governor,,LIB,KEN KRAWCHUK,10
+Monroe,Coolbaugh One,Governor,,,Write-ins,0
+Monroe,Coolbaugh Two,Governor,,DEM,JOSH SHAPIRO,565
+Monroe,Coolbaugh Two,Governor,,REP,STACY GARRITY,278
+Monroe,Coolbaugh Two,Governor,,LIB,KEN KRAWCHUK,15
+Monroe,Coolbaugh Two,Governor,,,Write-ins,0
+Monroe,Coolbaugh Three,Governor,,DEM,JOSH SHAPIRO,1584
+Monroe,Coolbaugh Three,Governor,,REP,STACY GARRITY,424
+Monroe,Coolbaugh Three,Governor,,LIB,KEN KRAWCHUK,23
+Monroe,Coolbaugh Three,Governor,,,Write-ins,2
+Monroe,Coolbaugh Four,Governor,,DEM,JOSH SHAPIRO,1220
+Monroe,Coolbaugh Four,Governor,,REP,STACY GARRITY,364
+Monroe,Coolbaugh Four,Governor,,LIB,KEN KRAWCHUK,19
+Monroe,Coolbaugh Four,Governor,,,Write-ins,0
+Monroe,Delaware Water Gap,Governor,,DEM,JOSH SHAPIRO,219
+Monroe,Delaware Water Gap,Governor,,REP,STACY GARRITY,96
+Monroe,Delaware Water Gap,Governor,,LIB,KEN KRAWCHUK,1
+Monroe,Delaware Water Gap,Governor,,,Write-ins,0
+Monroe,East Stroudsburg First Ward,Governor,,DEM,JOSH SHAPIRO,319
+Monroe,East Stroudsburg First Ward,Governor,,REP,STACY GARRITY,95
+Monroe,East Stroudsburg First Ward,Governor,,LIB,KEN KRAWCHUK,6
+Monroe,East Stroudsburg First Ward,Governor,,,Write-ins,2
+Monroe,East Stroudsburg Second Ward,Governor,,DEM,JOSH SHAPIRO,371
+Monroe,East Stroudsburg Second Ward,Governor,,REP,STACY GARRITY,64
+Monroe,East Stroudsburg Second Ward,Governor,,LIB,KEN KRAWCHUK,9
+Monroe,East Stroudsburg Second Ward,Governor,,,Write-ins,3
+Monroe,East Stroudsburg Third Ward,Governor,,DEM,JOSH SHAPIRO,140
+Monroe,East Stroudsburg Third Ward,Governor,,REP,STACY GARRITY,54
+Monroe,East Stroudsburg Third Ward,Governor,,LIB,KEN KRAWCHUK,6
+Monroe,East Stroudsburg Third Ward,Governor,,,Write-ins,0
+Monroe,East Stroudsburg Fourth Ward,Governor,,DEM,JOSH SHAPIRO,387
+Monroe,East Stroudsburg Fourth Ward,Governor,,REP,STACY GARRITY,150
+Monroe,East Stroudsburg Fourth Ward,Governor,,LIB,KEN KRAWCHUK,7
+Monroe,East Stroudsburg Fourth Ward,Governor,,,Write-ins,2
+Monroe,East Stroudsburg Fifth Ward,Governor,,DEM,JOSH SHAPIRO,302
+Monroe,East Stroudsburg Fifth Ward,Governor,,REP,STACY GARRITY,153
+Monroe,East Stroudsburg Fifth Ward,Governor,,LIB,KEN KRAWCHUK,14
+Monroe,East Stroudsburg Fifth Ward,Governor,,,Write-ins,4
+Monroe,East Stroudsburg Sixth Ward,Governor,,DEM,JOSH SHAPIRO,388
+Monroe,East Stroudsburg Sixth Ward,Governor,,REP,STACY GARRITY,157
+Monroe,East Stroudsburg Sixth Ward,Governor,,LIB,KEN KRAWCHUK,7
+Monroe,East Stroudsburg Sixth Ward,Governor,,,Write-ins,2
+Monroe,Eldred,Governor,,DEM,JOSH SHAPIRO,461
+Monroe,Eldred,Governor,,REP,STACY GARRITY,676
+Monroe,Eldred,Governor,,LIB,KEN KRAWCHUK,32
+Monroe,Eldred,Governor,,,Write-ins,3
+Monroe,Hamilton Northern,Governor,,DEM,JOSH SHAPIRO,1194
+Monroe,Hamilton Northern,Governor,,REP,STACY GARRITY,929
+Monroe,Hamilton Northern,Governor,,LIB,KEN KRAWCHUK,43
+Monroe,Hamilton Northern,Governor,,,Write-ins,2
+Monroe,Hamilton Southern,Governor,,DEM,JOSH SHAPIRO,780
+Monroe,Hamilton Southern,Governor,,REP,STACY GARRITY,719
+Monroe,Hamilton Southern,Governor,,LIB,KEN KRAWCHUK,32
+Monroe,Hamilton Southern,Governor,,,Write-ins,1
+Monroe,Jackson North,Governor,,DEM,JOSH SHAPIRO,761
+Monroe,Jackson North,Governor,,REP,STACY GARRITY,532
+Monroe,Jackson North,Governor,,LIB,KEN KRAWCHUK,24
+Monroe,Jackson North,Governor,,,Write-ins,0
+Monroe,Jackson South,Governor,,DEM,JOSH SHAPIRO,769
+Monroe,Jackson South,Governor,,REP,STACY GARRITY,625
+Monroe,Jackson South,Governor,,LIB,KEN KRAWCHUK,22
+Monroe,Jackson South,Governor,,,Write-ins,2
+Monroe,Middle Smithfield One,Governor,,DEM,JOSH SHAPIRO,959
+Monroe,Middle Smithfield One,Governor,,REP,STACY GARRITY,526
+Monroe,Middle Smithfield One,Governor,,LIB,KEN KRAWCHUK,16
+Monroe,Middle Smithfield One,Governor,,,Write-ins,2
+Monroe,Middle Smithfield Two,Governor,,DEM,JOSH SHAPIRO,672
+Monroe,Middle Smithfield Two,Governor,,REP,STACY GARRITY,495
+Monroe,Middle Smithfield Two,Governor,,LIB,KEN KRAWCHUK,35
+Monroe,Middle Smithfield Two,Governor,,,Write-ins,2
+Monroe,Middle Smithfield Three,Governor,,DEM,JOSH SHAPIRO,835
+Monroe,Middle Smithfield Three,Governor,,REP,STACY GARRITY,420
+Monroe,Middle Smithfield Three,Governor,,LIB,KEN KRAWCHUK,11
+Monroe,Middle Smithfield Three,Governor,,,Write-ins,0
+Monroe,Middle Smithfield Four,Governor,,DEM,JOSH SHAPIRO,1168
+Monroe,Middle Smithfield Four,Governor,,REP,STACY GARRITY,488
+Monroe,Middle Smithfield Four,Governor,,LIB,KEN KRAWCHUK,30
+Monroe,Middle Smithfield Four,Governor,,,Write-ins,5
+Monroe,Mount Pocono,Governor,,DEM,JOSH SHAPIRO,617
+Monroe,Mount Pocono,Governor,,REP,STACY GARRITY,308
+Monroe,Mount Pocono,Governor,,LIB,KEN KRAWCHUK,13
+Monroe,Mount Pocono,Governor,,,Write-ins,0
+Monroe,Paradise,Governor,,DEM,JOSH SHAPIRO,693
+Monroe,Paradise,Governor,,REP,STACY GARRITY,573
+Monroe,Paradise,Governor,,LIB,KEN KRAWCHUK,18
+Monroe,Paradise,Governor,,,Write-ins,4
+Monroe,Pocono One,Governor,,DEM,JOSH SHAPIRO,465
+Monroe,Pocono One,Governor,,REP,STACY GARRITY,303
+Monroe,Pocono One,Governor,,LIB,KEN KRAWCHUK,20
+Monroe,Pocono One,Governor,,,Write-ins,1
+Monroe,Pocono Two,Governor,,DEM,JOSH SHAPIRO,616
+Monroe,Pocono Two,Governor,,REP,STACY GARRITY,374
+Monroe,Pocono Two,Governor,,LIB,KEN KRAWCHUK,25
+Monroe,Pocono Two,Governor,,,Write-ins,5
+Monroe,Pocono Three,Governor,,DEM,JOSH SHAPIRO,679
+Monroe,Pocono Three,Governor,,REP,STACY GARRITY,432
+Monroe,Pocono Three,Governor,,LIB,KEN KRAWCHUK,11
+Monroe,Pocono Three,Governor,,,Write-ins,1
+Monroe,Pocono Four,Governor,,DEM,JOSH SHAPIRO,886
+Monroe,Pocono Four,Governor,,REP,STACY GARRITY,488
+Monroe,Pocono Four,Governor,,LIB,KEN KRAWCHUK,22
+Monroe,Pocono Four,Governor,,,Write-ins,2
+Monroe,Polk,Governor,,DEM,JOSH SHAPIRO,1327
+Monroe,Polk,Governor,,REP,STACY GARRITY,1610
+Monroe,Polk,Governor,,LIB,KEN KRAWCHUK,61
+Monroe,Polk,Governor,,,Write-ins,0
+Monroe,Price,Governor,,DEM,JOSH SHAPIRO,853
+Monroe,Price,Governor,,REP,STACY GARRITY,564
+Monroe,Price,Governor,,LIB,KEN KRAWCHUK,20
+Monroe,Price,Governor,,,Write-ins,3
+Monroe,Ross One,Governor,,DEM,JOSH SHAPIRO,470
+Monroe,Ross One,Governor,,REP,STACY GARRITY,580
+Monroe,Ross One,Governor,,LIB,KEN KRAWCHUK,27
+Monroe,Ross One,Governor,,,Write-ins,1
+Monroe,Ross Two,Governor,,DEM,JOSH SHAPIRO,559
+Monroe,Ross Two,Governor,,REP,STACY GARRITY,578
+Monroe,Ross Two,Governor,,LIB,KEN KRAWCHUK,22
+Monroe,Ross Two,Governor,,,Write-ins,0
+Monroe,Smithfield One,Governor,,DEM,JOSH SHAPIRO,831
+Monroe,Smithfield One,Governor,,REP,STACY GARRITY,372
+Monroe,Smithfield One,Governor,,LIB,KEN KRAWCHUK,13
+Monroe,Smithfield One,Governor,,,Write-ins,5
+Monroe,Smithfield Two,Governor,,DEM,JOSH SHAPIRO,687
+Monroe,Smithfield Two,Governor,,REP,STACY GARRITY,384
+Monroe,Smithfield Two,Governor,,LIB,KEN KRAWCHUK,11
+Monroe,Smithfield Two,Governor,,,Write-ins,3
+Monroe,Smithfield Three,Governor,,DEM,JOSH SHAPIRO,496
+Monroe,Smithfield Three,Governor,,REP,STACY GARRITY,211
+Monroe,Smithfield Three,Governor,,LIB,KEN KRAWCHUK,15
+Monroe,Smithfield Three,Governor,,,Write-ins,1
+Monroe,Stroud One,Governor,,DEM,JOSH SHAPIRO,1205
+Monroe,Stroud One,Governor,,REP,STACY GARRITY,411
+Monroe,Stroud One,Governor,,LIB,KEN KRAWCHUK,28
+Monroe,Stroud One,Governor,,,Write-ins,3
+Monroe,Stroud Two,Governor,,DEM,JOSH SHAPIRO,1198
+Monroe,Stroud Two,Governor,,REP,STACY GARRITY,342
+Monroe,Stroud Two,Governor,,LIB,KEN KRAWCHUK,20
+Monroe,Stroud Two,Governor,,,Write-ins,3
+Monroe,Stroud Three,Governor,,DEM,JOSH SHAPIRO,831
+Monroe,Stroud Three,Governor,,REP,STACY GARRITY,337
+Monroe,Stroud Three,Governor,,LIB,KEN KRAWCHUK,20
+Monroe,Stroud Three,Governor,,,Write-ins,3
+Monroe,Stroud Four,Governor,,DEM,JOSH SHAPIRO,703
+Monroe,Stroud Four,Governor,,REP,STACY GARRITY,390
+Monroe,Stroud Four,Governor,,LIB,KEN KRAWCHUK,17
+Monroe,Stroud Four,Governor,,,Write-ins,1
+Monroe,Stroud Five,Governor,,DEM,JOSH SHAPIRO,489
+Monroe,Stroud Five,Governor,,REP,STACY GARRITY,263
+Monroe,Stroud Five,Governor,,LIB,KEN KRAWCHUK,10
+Monroe,Stroud Five,Governor,,,Write-ins,0
+Monroe,Stroud Six,Governor,,DEM,JOSH SHAPIRO,628
+Monroe,Stroud Six,Governor,,REP,STACY GARRITY,327
+Monroe,Stroud Six,Governor,,LIB,KEN KRAWCHUK,19
+Monroe,Stroud Six,Governor,,,Write-ins,0
+Monroe,Stroud Seven,Governor,,DEM,JOSH SHAPIRO,176
+Monroe,Stroud Seven,Governor,,REP,STACY GARRITY,123
+Monroe,Stroud Seven,Governor,,LIB,KEN KRAWCHUK,2
+Monroe,Stroud Seven,Governor,,,Write-ins,0
+Monroe,Stroudsburg First Ward,Governor,,DEM,JOSH SHAPIRO,130
+Monroe,Stroudsburg First Ward,Governor,,REP,STACY GARRITY,25
+Monroe,Stroudsburg First Ward,Governor,,LIB,KEN KRAWCHUK,1
+Monroe,Stroudsburg First Ward,Governor,,,Write-ins,0
+Monroe,Stroudsburg Second Ward,Governor,,DEM,JOSH SHAPIRO,305
+Monroe,Stroudsburg Second Ward,Governor,,REP,STACY GARRITY,84
+Monroe,Stroudsburg Second Ward,Governor,,LIB,KEN KRAWCHUK,7
+Monroe,Stroudsburg Second Ward,Governor,,,Write-ins,1
+Monroe,Stroudsburg Third Ward,Governor,,DEM,JOSH SHAPIRO,237
+Monroe,Stroudsburg Third Ward,Governor,,REP,STACY GARRITY,87
+Monroe,Stroudsburg Third Ward,Governor,,LIB,KEN KRAWCHUK,2
+Monroe,Stroudsburg Third Ward,Governor,,,Write-ins,1
+Monroe,Stroudsburg Fourth Ward,Governor,,DEM,JOSH SHAPIRO,353
+Monroe,Stroudsburg Fourth Ward,Governor,,REP,STACY GARRITY,92
+Monroe,Stroudsburg Fourth Ward,Governor,,LIB,KEN KRAWCHUK,10
+Monroe,Stroudsburg Fourth Ward,Governor,,,Write-ins,0
+Monroe,Stroudsburg Fifth Ward,Governor,,DEM,JOSH SHAPIRO,428
+Monroe,Stroudsburg Fifth Ward,Governor,,REP,STACY GARRITY,185
+Monroe,Stroudsburg Fifth Ward,Governor,,LIB,KEN KRAWCHUK,12
+Monroe,Stroudsburg Fifth Ward,Governor,,,Write-ins,2
+Monroe,Tobyhanna Eastern,Governor,,DEM,JOSH SHAPIRO,1334
+Monroe,Tobyhanna Eastern,Governor,,REP,STACY GARRITY,639
+Monroe,Tobyhanna Eastern,Governor,,LIB,KEN KRAWCHUK,23
+Monroe,Tobyhanna Eastern,Governor,,,Write-ins,0
+Monroe,Tobyhanna Western,Governor,,DEM,JOSH SHAPIRO,606
+Monroe,Tobyhanna Western,Governor,,REP,STACY GARRITY,581
+Monroe,Tobyhanna Western,Governor,,LIB,KEN KRAWCHUK,20
+Monroe,Tobyhanna Western,Governor,,,Write-ins,0
+Monroe,Tunkhannock East,Governor,,DEM,JOSH SHAPIRO,727
+Monroe,Tunkhannock East,Governor,,REP,STACY GARRITY,454
+Monroe,Tunkhannock East,Governor,,LIB,KEN KRAWCHUK,29
+Monroe,Tunkhannock East,Governor,,,Write-ins,1
+Monroe,Tunkhannock West,Governor,,DEM,JOSH SHAPIRO,632
+Monroe,Tunkhannock West,Governor,,REP,STACY GARRITY,417
+Monroe,Tunkhannock West,Governor,,LIB,KEN KRAWCHUK,21
+Monroe,Tunkhannock West,Governor,,,Write-ins,1
+Monroe,Eldred,U.S. House,7,DEM,BOB BROOKS,395
+Monroe,Eldred,U.S. House,7,REP,RYAN MACKENZIE,765
+Monroe,Eldred,U.S. House,7,,Write-ins,2
+Monroe,Polk,U.S. House,7,DEM,BOB BROOKS,1223
+Monroe,Polk,U.S. House,7,REP,RYAN MACKENZIE,1754
+Monroe,Polk,U.S. House,7,,Write-ins,12
+Monroe,Ross One,U.S. House,7,DEM,BOB BROOKS,434
+Monroe,Ross One,U.S. House,7,REP,RYAN MACKENZIE,643
+Monroe,Ross One,U.S. House,7,,Write-ins,2
+Monroe,Barrett One,U.S. House,8,DEM,PAIGE COGNETTI,337
+Monroe,Barrett One,U.S. House,8,REP,ROB BRESNAHAN JR,338
+Monroe,Barrett One,U.S. House,8,,Write-ins,1
+Monroe,Barrett Two,U.S. House,8,DEM,PAIGE COGNETTI,554
+Monroe,Barrett Two,U.S. House,8,REP,ROB BRESNAHAN JR,548
+Monroe,Barrett Two,U.S. House,8,,Write-ins,2
+Monroe,Chestnuthill One,U.S. House,8,DEM,PAIGE COGNETTI,1080
+Monroe,Chestnuthill One,U.S. House,8,REP,ROB BRESNAHAN JR,989
+Monroe,Chestnuthill One,U.S. House,8,,Write-ins,5
+Monroe,Chestnuthill Two,U.S. House,8,DEM,PAIGE COGNETTI,838
+Monroe,Chestnuthill Two,U.S. House,8,REP,ROB BRESNAHAN JR,857
+Monroe,Chestnuthill Two,U.S. House,8,,Write-ins,3
+Monroe,Chestnuthill Three,U.S. House,8,DEM,PAIGE COGNETTI,483
+Monroe,Chestnuthill Three,U.S. House,8,REP,ROB BRESNAHAN JR,511
+Monroe,Chestnuthill Three,U.S. House,8,,Write-ins,1
+Monroe,Chestnuthill Four,U.S. House,8,DEM,PAIGE COGNETTI,602
+Monroe,Chestnuthill Four,U.S. House,8,REP,ROB BRESNAHAN JR,736
+Monroe,Chestnuthill Four,U.S. House,8,,Write-ins,4
+Monroe,Coolbaugh One,U.S. House,8,DEM,PAIGE COGNETTI,784
+Monroe,Coolbaugh One,U.S. House,8,REP,ROB BRESNAHAN JR,551
+Monroe,Coolbaugh One,U.S. House,8,,Write-ins,1
+Monroe,Coolbaugh Two,U.S. House,8,DEM,PAIGE COGNETTI,538
+Monroe,Coolbaugh Two,U.S. House,8,REP,ROB BRESNAHAN JR,321
+Monroe,Coolbaugh Two,U.S. House,8,,Write-ins,2
+Monroe,Coolbaugh Three,U.S. House,8,DEM,PAIGE COGNETTI,1548
+Monroe,Coolbaugh Three,U.S. House,8,REP,ROB BRESNAHAN JR,487
+Monroe,Coolbaugh Three,U.S. House,8,,Write-ins,3
+Monroe,Coolbaugh Four,U.S. House,8,DEM,PAIGE COGNETTI,1191
+Monroe,Coolbaugh Four,U.S. House,8,REP,ROB BRESNAHAN JR,402
+Monroe,Coolbaugh Four,U.S. House,8,,Write-ins,4
+Monroe,Delaware Water Gap,U.S. House,8,DEM,PAIGE COGNETTI,213
+Monroe,Delaware Water Gap,U.S. House,8,REP,ROB BRESNAHAN JR,102
+Monroe,Delaware Water Gap,U.S. House,8,,Write-ins,0
+Monroe,East Stroudsburg First Ward,U.S. House,8,DEM,PAIGE COGNETTI,308
+Monroe,East Stroudsburg First Ward,U.S. House,8,REP,ROB BRESNAHAN JR,107
+Monroe,East Stroudsburg First Ward,U.S. House,8,,Write-ins,1
+Monroe,East Stroudsburg Second Ward,U.S. House,8,DEM,PAIGE COGNETTI,370
+Monroe,East Stroudsburg Second Ward,U.S. House,8,REP,ROB BRESNAHAN JR,76
+Monroe,East Stroudsburg Second Ward,U.S. House,8,,Write-ins,3
+Monroe,East Stroudsburg Third Ward,U.S. House,8,DEM,PAIGE COGNETTI,141
+Monroe,East Stroudsburg Third Ward,U.S. House,8,REP,ROB BRESNAHAN JR,59
+Monroe,East Stroudsburg Third Ward,U.S. House,8,,Write-ins,0
+Monroe,East Stroudsburg Fourth Ward,U.S. House,8,DEM,PAIGE COGNETTI,361
+Monroe,East Stroudsburg Fourth Ward,U.S. House,8,REP,ROB BRESNAHAN JR,183
+Monroe,East Stroudsburg Fourth Ward,U.S. House,8,,Write-ins,2
+Monroe,East Stroudsburg Fifth Ward,U.S. House,8,DEM,PAIGE COGNETTI,300
+Monroe,East Stroudsburg Fifth Ward,U.S. House,8,REP,ROB BRESNAHAN JR,171
+Monroe,East Stroudsburg Fifth Ward,U.S. House,8,,Write-ins,2
+Monroe,East Stroudsburg Sixth Ward,U.S. House,8,DEM,PAIGE COGNETTI,362
+Monroe,East Stroudsburg Sixth Ward,U.S. House,8,REP,ROB BRESNAHAN JR,193
+Monroe,East Stroudsburg Sixth Ward,U.S. House,8,,Write-ins,0
+Monroe,Hamilton Northern,U.S. House,8,DEM,PAIGE COGNETTI,1115
+Monroe,Hamilton Northern,U.S. House,8,REP,ROB BRESNAHAN JR,1061
+Monroe,Hamilton Northern,U.S. House,8,,Write-ins,5
+Monroe,Hamilton Southern,U.S. House,8,DEM,PAIGE COGNETTI,754
+Monroe,Hamilton Southern,U.S. House,8,REP,ROB BRESNAHAN JR,766
+Monroe,Hamilton Southern,U.S. House,8,,Write-ins,3
+Monroe,Jackson North,U.S. House,8,DEM,PAIGE COGNETTI,727
+Monroe,Jackson North,U.S. House,8,REP,ROB BRESNAHAN JR,587
+Monroe,Jackson North,U.S. House,8,,Write-ins,1
+Monroe,Jackson South,U.S. House,8,DEM,PAIGE COGNETTI,725
+Monroe,Jackson South,U.S. House,8,REP,ROB BRESNAHAN JR,676
+Monroe,Jackson South,U.S. House,8,,Write-ins,7
+Monroe,Middle Smithfield One,U.S. House,8,DEM,PAIGE COGNETTI,916
+Monroe,Middle Smithfield One,U.S. House,8,REP,ROB BRESNAHAN JR,575
+Monroe,Middle Smithfield One,U.S. House,8,,Write-ins,2
+Monroe,Middle Smithfield Two,U.S. House,8,DEM,PAIGE COGNETTI,646
+Monroe,Middle Smithfield Two,U.S. House,8,REP,ROB BRESNAHAN JR,552
+Monroe,Middle Smithfield Two,U.S. House,8,,Write-ins,5
+Monroe,Middle Smithfield Three,U.S. House,8,DEM,PAIGE COGNETTI,806
+Monroe,Middle Smithfield Three,U.S. House,8,REP,ROB BRESNAHAN JR,460
+Monroe,Middle Smithfield Three,U.S. House,8,,Write-ins,1
+Monroe,Middle Smithfield Four,U.S. House,8,DEM,PAIGE COGNETTI,1158
+Monroe,Middle Smithfield Four,U.S. House,8,REP,ROB BRESNAHAN JR,532
+Monroe,Middle Smithfield Four,U.S. House,8,,Write-ins,3
+Monroe,Mount Pocono,U.S. House,8,DEM,PAIGE COGNETTI,611
+Monroe,Mount Pocono,U.S. House,8,REP,ROB BRESNAHAN JR,322
+Monroe,Mount Pocono,U.S. House,8,,Write-ins,3
+Monroe,Paradise,U.S. House,8,DEM,PAIGE COGNETTI,634
+Monroe,Paradise,U.S. House,8,REP,ROB BRESNAHAN JR,651
+Monroe,Paradise,U.S. House,8,,Write-ins,1
+Monroe,Pocono One,U.S. House,8,DEM,PAIGE COGNETTI,442
+Monroe,Pocono One,U.S. House,8,REP,ROB BRESNAHAN JR,345
+Monroe,Pocono One,U.S. House,8,,Write-ins,1
+Monroe,Pocono Two,U.S. House,8,DEM,PAIGE COGNETTI,599
+Monroe,Pocono Two,U.S. House,8,REP,ROB BRESNAHAN JR,415
+Monroe,Pocono Two,U.S. House,8,,Write-ins,3
+Monroe,Pocono Three,U.S. House,8,DEM,PAIGE COGNETTI,647
+Monroe,Pocono Three,U.S. House,8,REP,ROB BRESNAHAN JR,469
+Monroe,Pocono Three,U.S. House,8,,Write-ins,1
+Monroe,Pocono Four,U.S. House,8,DEM,PAIGE COGNETTI,854
+Monroe,Pocono Four,U.S. House,8,REP,ROB BRESNAHAN JR,541
+Monroe,Pocono Four,U.S. House,8,,Write-ins,6
+Monroe,Price,U.S. House,8,DEM,PAIGE COGNETTI,829
+Monroe,Price,U.S. House,8,REP,ROB BRESNAHAN JR,609
+Monroe,Price,U.S. House,8,,Write-ins,1
+Monroe,Ross Two,U.S. House,8,DEM,PAIGE COGNETTI,526
+Monroe,Ross Two,U.S. House,8,REP,ROB BRESNAHAN JR,632
+Monroe,Ross Two,U.S. House,8,,Write-ins,1
+Monroe,Smithfield One,U.S. House,8,DEM,PAIGE COGNETTI,814
+Monroe,Smithfield One,U.S. House,8,REP,ROB BRESNAHAN JR,402
+Monroe,Smithfield One,U.S. House,8,,Write-ins,2
+Monroe,Smithfield Two,U.S. House,8,DEM,PAIGE COGNETTI,658
+Monroe,Smithfield Two,U.S. House,8,REP,ROB BRESNAHAN JR,418
+Monroe,Smithfield Two,U.S. House,8,,Write-ins,3
+Monroe,Smithfield Three,U.S. House,8,DEM,PAIGE COGNETTI,484
+Monroe,Smithfield Three,U.S. House,8,REP,ROB BRESNAHAN JR,236
+Monroe,Smithfield Three,U.S. House,8,,Write-ins,2
+Monroe,Stroud One,U.S. House,8,DEM,PAIGE COGNETTI,1196
+Monroe,Stroud One,U.S. House,8,REP,ROB BRESNAHAN JR,448
+Monroe,Stroud One,U.S. House,8,,Write-ins,6
+Monroe,Stroud Two,U.S. House,8,DEM,PAIGE COGNETTI,1160
+Monroe,Stroud Two,U.S. House,8,REP,ROB BRESNAHAN JR,401
+Monroe,Stroud Two,U.S. House,8,,Write-ins,4
+Monroe,Stroud Three,U.S. House,8,DEM,PAIGE COGNETTI,799
+Monroe,Stroud Three,U.S. House,8,REP,ROB BRESNAHAN JR,381
+Monroe,Stroud Three,U.S. House,8,,Write-ins,3
+Monroe,Stroud Four,U.S. House,8,DEM,PAIGE COGNETTI,669
+Monroe,Stroud Four,U.S. House,8,REP,ROB BRESNAHAN JR,435
+Monroe,Stroud Four,U.S. House,8,,Write-ins,0
+Monroe,Stroud Five,U.S. House,8,DEM,PAIGE COGNETTI,484
+Monroe,Stroud Five,U.S. House,8,REP,ROB BRESNAHAN JR,276
+Monroe,Stroud Five,U.S. House,8,,Write-ins,2
+Monroe,Stroud Six,U.S. House,8,DEM,PAIGE COGNETTI,594
+Monroe,Stroud Six,U.S. House,8,REP,ROB BRESNAHAN JR,370
+Monroe,Stroud Six,U.S. House,8,,Write-ins,3
+Monroe,Stroud Seven,U.S. House,8,DEM,PAIGE COGNETTI,163
+Monroe,Stroud Seven,U.S. House,8,REP,ROB BRESNAHAN JR,137
+Monroe,Stroud Seven,U.S. House,8,,Write-ins,0
+Monroe,Stroudsburg First Ward,U.S. House,8,DEM,PAIGE COGNETTI,127
+Monroe,Stroudsburg First Ward,U.S. House,8,REP,ROB BRESNAHAN JR,29
+Monroe,Stroudsburg First Ward,U.S. House,8,,Write-ins,0
+Monroe,Stroudsburg Second Ward,U.S. House,8,DEM,PAIGE COGNETTI,304
+Monroe,Stroudsburg Second Ward,U.S. House,8,REP,ROB BRESNAHAN JR,92
+Monroe,Stroudsburg Second Ward,U.S. House,8,,Write-ins,1
+Monroe,Stroudsburg Third Ward,U.S. House,8,DEM,PAIGE COGNETTI,228
+Monroe,Stroudsburg Third Ward,U.S. House,8,REP,ROB BRESNAHAN JR,97
+Monroe,Stroudsburg Third Ward,U.S. House,8,,Write-ins,2
+Monroe,Stroudsburg Fourth Ward,U.S. House,8,DEM,PAIGE COGNETTI,340
+Monroe,Stroudsburg Fourth Ward,U.S. House,8,REP,ROB BRESNAHAN JR,114
+Monroe,Stroudsburg Fourth Ward,U.S. House,8,,Write-ins,1
+Monroe,Stroudsburg Fifth Ward,U.S. House,8,DEM,PAIGE COGNETTI,402
+Monroe,Stroudsburg Fifth Ward,U.S. House,8,REP,ROB BRESNAHAN JR,219
+Monroe,Stroudsburg Fifth Ward,U.S. House,8,,Write-ins,0
+Monroe,Tobyhanna Eastern,U.S. House,8,DEM,PAIGE COGNETTI,1253
+Monroe,Tobyhanna Eastern,U.S. House,8,REP,ROB BRESNAHAN JR,736
+Monroe,Tobyhanna Eastern,U.S. House,8,,Write-ins,4
+Monroe,Tobyhanna Western,U.S. House,8,DEM,PAIGE COGNETTI,575
+Monroe,Tobyhanna Western,U.S. House,8,REP,ROB BRESNAHAN JR,629
+Monroe,Tobyhanna Western,U.S. House,8,,Write-ins,2
+Monroe,Tunkhannock East,U.S. House,8,DEM,PAIGE COGNETTI,707
+Monroe,Tunkhannock East,U.S. House,8,REP,ROB BRESNAHAN JR,500
+Monroe,Tunkhannock East,U.S. House,8,,Write-ins,6
+Monroe,Tunkhannock West,U.S. House,8,DEM,PAIGE COGNETTI,627
+Monroe,Tunkhannock West,U.S. House,8,REP,ROB BRESNAHAN JR,448
+Monroe,Tunkhannock West,U.S. House,8,,Write-ins,0
+Monroe,Barrett One,State Senate,40,DEM,BRIAN WRIGHTSON,280
+Monroe,Barrett One,State Senate,40,REP,ROSEMARY BROWN,397
+Monroe,Barrett One,State Senate,40,,Write-ins,0
+Monroe,Barrett Two,State Senate,40,DEM,BRIAN WRIGHTSON,462
+Monroe,Barrett Two,State Senate,40,REP,ROSEMARY BROWN,635
+Monroe,Barrett Two,State Senate,40,,Write-ins,2
+Monroe,Chestnuthill One,State Senate,40,DEM,BRIAN WRIGHTSON,1032
+Monroe,Chestnuthill One,State Senate,40,REP,ROSEMARY BROWN,1021
+Monroe,Chestnuthill One,State Senate,40,,Write-ins,3
+Monroe,Chestnuthill Two,State Senate,40,DEM,BRIAN WRIGHTSON,795
+Monroe,Chestnuthill Two,State Senate,40,REP,ROSEMARY BROWN,881
+Monroe,Chestnuthill Two,State Senate,40,,Write-ins,5
+Monroe,Chestnuthill Three,State Senate,40,DEM,BRIAN WRIGHTSON,446
+Monroe,Chestnuthill Three,State Senate,40,REP,ROSEMARY BROWN,545
+Monroe,Chestnuthill Three,State Senate,40,,Write-ins,0
+Monroe,Chestnuthill Four,State Senate,40,DEM,BRIAN WRIGHTSON,555
+Monroe,Chestnuthill Four,State Senate,40,REP,ROSEMARY BROWN,774
+Monroe,Chestnuthill Four,State Senate,40,,Write-ins,4
+Monroe,Coolbaugh One,State Senate,40,DEM,BRIAN WRIGHTSON,715
+Monroe,Coolbaugh One,State Senate,40,REP,ROSEMARY BROWN,609
+Monroe,Coolbaugh One,State Senate,40,,Write-ins,0
+Monroe,Coolbaugh Two,State Senate,40,DEM,BRIAN WRIGHTSON,503
+Monroe,Coolbaugh Two,State Senate,40,REP,ROSEMARY BROWN,345
+Monroe,Coolbaugh Two,State Senate,40,,Write-ins,2
+Monroe,Coolbaugh Three,State Senate,40,DEM,BRIAN WRIGHTSON,1496
+Monroe,Coolbaugh Three,State Senate,40,REP,ROSEMARY BROWN,509
+Monroe,Coolbaugh Three,State Senate,40,,Write-ins,2
+Monroe,Coolbaugh Four,State Senate,40,DEM,BRIAN WRIGHTSON,1110
+Monroe,Coolbaugh Four,State Senate,40,REP,ROSEMARY BROWN,460
+Monroe,Coolbaugh Four,State Senate,40,,Write-ins,5
+Monroe,Delaware Water Gap,State Senate,40,DEM,BRIAN WRIGHTSON,195
+Monroe,Delaware Water Gap,State Senate,40,REP,ROSEMARY BROWN,119
+Monroe,Delaware Water Gap,State Senate,40,,Write-ins,0
+Monroe,East Stroudsburg First Ward,State Senate,40,DEM,BRIAN WRIGHTSON,288
+Monroe,East Stroudsburg First Ward,State Senate,40,REP,ROSEMARY BROWN,121
+Monroe,East Stroudsburg First Ward,State Senate,40,,Write-ins,1
+Monroe,East Stroudsburg Second Ward,State Senate,40,DEM,BRIAN WRIGHTSON,344
+Monroe,East Stroudsburg Second Ward,State Senate,40,REP,ROSEMARY BROWN,96
+Monroe,East Stroudsburg Second Ward,State Senate,40,,Write-ins,1
+Monroe,East Stroudsburg Third Ward,State Senate,40,DEM,BRIAN WRIGHTSON,127
+Monroe,East Stroudsburg Third Ward,State Senate,40,REP,ROSEMARY BROWN,71
+Monroe,East Stroudsburg Third Ward,State Senate,40,,Write-ins,0
+Monroe,East Stroudsburg Fourth Ward,State Senate,40,DEM,BRIAN WRIGHTSON,312
+Monroe,East Stroudsburg Fourth Ward,State Senate,40,REP,ROSEMARY BROWN,231
+Monroe,East Stroudsburg Fourth Ward,State Senate,40,,Write-ins,1
+Monroe,East Stroudsburg Fifth Ward,State Senate,40,DEM,BRIAN WRIGHTSON,268
+Monroe,East Stroudsburg Fifth Ward,State Senate,40,REP,ROSEMARY BROWN,195
+Monroe,East Stroudsburg Fifth Ward,State Senate,40,,Write-ins,4
+Monroe,East Stroudsburg Sixth Ward,State Senate,40,DEM,BRIAN WRIGHTSON,328
+Monroe,East Stroudsburg Sixth Ward,State Senate,40,REP,ROSEMARY BROWN,216
+Monroe,East Stroudsburg Sixth Ward,State Senate,40,,Write-ins,2
+Monroe,Eldred,State Senate,40,DEM,BRIAN WRIGHTSON,395
+Monroe,Eldred,State Senate,40,REP,ROSEMARY BROWN,759
+Monroe,Eldred,State Senate,40,,Write-ins,2
+Monroe,Hamilton Northern,State Senate,40,DEM,BRIAN WRIGHTSON,956
+Monroe,Hamilton Northern,State Senate,40,REP,ROSEMARY BROWN,1206
+Monroe,Hamilton Northern,State Senate,40,,Write-ins,5
+Monroe,Hamilton Southern,State Senate,40,DEM,BRIAN WRIGHTSON,659
+Monroe,Hamilton Southern,State Senate,40,REP,ROSEMARY BROWN,857
+Monroe,Hamilton Southern,State Senate,40,,Write-ins,1
+Monroe,Jackson North,State Senate,40,DEM,BRIAN WRIGHTSON,655
+Monroe,Jackson North,State Senate,40,REP,ROSEMARY BROWN,649
+Monroe,Jackson North,State Senate,40,,Write-ins,0
+Monroe,Jackson South,State Senate,40,DEM,BRIAN WRIGHTSON,659
+Monroe,Jackson South,State Senate,40,REP,ROSEMARY BROWN,744
+Monroe,Jackson South,State Senate,40,,Write-ins,1
+Monroe,Middle Smithfield One,State Senate,40,DEM,BRIAN WRIGHTSON,821
+Monroe,Middle Smithfield One,State Senate,40,REP,ROSEMARY BROWN,665
+Monroe,Middle Smithfield One,State Senate,40,,Write-ins,1
+Monroe,Middle Smithfield Two,State Senate,40,DEM,BRIAN WRIGHTSON,577
+Monroe,Middle Smithfield Two,State Senate,40,REP,ROSEMARY BROWN,616
+Monroe,Middle Smithfield Two,State Senate,40,,Write-ins,2
+Monroe,Middle Smithfield Three,State Senate,40,DEM,BRIAN WRIGHTSON,732
+Monroe,Middle Smithfield Three,State Senate,40,REP,ROSEMARY BROWN,534
+Monroe,Middle Smithfield Three,State Senate,40,,Write-ins,1
+Monroe,Middle Smithfield Four,State Senate,40,DEM,BRIAN WRIGHTSON,1006
+Monroe,Middle Smithfield Four,State Senate,40,REP,ROSEMARY BROWN,658
+Monroe,Middle Smithfield Four,State Senate,40,,Write-ins,6
+Monroe,Mount Pocono,State Senate,40,DEM,BRIAN WRIGHTSON,560
+Monroe,Mount Pocono,State Senate,40,REP,ROSEMARY BROWN,370
+Monroe,Mount Pocono,State Senate,40,,Write-ins,4
+Monroe,Paradise,State Senate,40,DEM,BRIAN WRIGHTSON,566
+Monroe,Paradise,State Senate,40,REP,ROSEMARY BROWN,711
+Monroe,Paradise,State Senate,40,,Write-ins,2
+Monroe,Pocono One,State Senate,40,DEM,BRIAN WRIGHTSON,406
+Monroe,Pocono One,State Senate,40,REP,ROSEMARY BROWN,373
+Monroe,Pocono One,State Senate,40,,Write-ins,1
+Monroe,Pocono Two,State Senate,40,DEM,BRIAN WRIGHTSON,565
+Monroe,Pocono Two,State Senate,40,REP,ROSEMARY BROWN,434
+Monroe,Pocono Two,State Senate,40,,Write-ins,5
+Monroe,Pocono Three,State Senate,40,DEM,BRIAN WRIGHTSON,598
+Monroe,Pocono Three,State Senate,40,REP,ROSEMARY BROWN,511
+Monroe,Pocono Three,State Senate,40,,Write-ins,1
+Monroe,Pocono Four,State Senate,40,DEM,BRIAN WRIGHTSON,775
+Monroe,Pocono Four,State Senate,40,REP,ROSEMARY BROWN,603
+Monroe,Pocono Four,State Senate,40,,Write-ins,3
+Monroe,Polk,State Senate,40,DEM,BRIAN WRIGHTSON,1172
+Monroe,Polk,State Senate,40,REP,ROSEMARY BROWN,1799
+Monroe,Polk,State Senate,40,,Write-ins,8
+Monroe,Price,State Senate,40,DEM,BRIAN WRIGHTSON,761
+Monroe,Price,State Senate,40,REP,ROSEMARY BROWN,669
+Monroe,Price,State Senate,40,,Write-ins,1
+Monroe,Ross One,State Senate,40,DEM,BRIAN WRIGHTSON,407
+Monroe,Ross One,State Senate,40,REP,ROSEMARY BROWN,664
+Monroe,Ross One,State Senate,40,,Write-ins,3
+Monroe,Ross Two,State Senate,40,DEM,BRIAN WRIGHTSON,465
+Monroe,Ross Two,State Senate,40,REP,ROSEMARY BROWN,693
+Monroe,Ross Two,State Senate,40,,Write-ins,0
+Monroe,Smithfield One,State Senate,40,DEM,BRIAN WRIGHTSON,719
+Monroe,Smithfield One,State Senate,40,REP,ROSEMARY BROWN,480
+Monroe,Smithfield One,State Senate,40,,Write-ins,6
+Monroe,Smithfield Two,State Senate,40,DEM,BRIAN WRIGHTSON,580
+Monroe,Smithfield Two,State Senate,40,REP,ROSEMARY BROWN,500
+Monroe,Smithfield Two,State Senate,40,,Write-ins,2
+Monroe,Smithfield Three,State Senate,40,DEM,BRIAN WRIGHTSON,419
+Monroe,Smithfield Three,State Senate,40,REP,ROSEMARY BROWN,300
+Monroe,Smithfield Three,State Senate,40,,Write-ins,1
+Monroe,Stroud One,State Senate,40,DEM,BRIAN WRIGHTSON,1073
+Monroe,Stroud One,State Senate,40,REP,ROSEMARY BROWN,549
+Monroe,Stroud One,State Senate,40,,Write-ins,4
+Monroe,Stroud Two,State Senate,40,DEM,BRIAN WRIGHTSON,1099
+Monroe,Stroud Two,State Senate,40,REP,ROSEMARY BROWN,444
+Monroe,Stroud Two,State Senate,40,,Write-ins,3
+Monroe,Stroud Three,State Senate,40,DEM,BRIAN WRIGHTSON,716
+Monroe,Stroud Three,State Senate,40,REP,ROSEMARY BROWN,463
+Monroe,Stroud Three,State Senate,40,,Write-ins,1
+Monroe,Stroud Four,State Senate,40,DEM,BRIAN WRIGHTSON,589
+Monroe,Stroud Four,State Senate,40,REP,ROSEMARY BROWN,510
+Monroe,Stroud Four,State Senate,40,,Write-ins,0
+Monroe,Stroud Five,State Senate,40,DEM,BRIAN WRIGHTSON,430
+Monroe,Stroud Five,State Senate,40,REP,ROSEMARY BROWN,326
+Monroe,Stroud Five,State Senate,40,,Write-ins,1
+Monroe,Stroud Six,State Senate,40,DEM,BRIAN WRIGHTSON,521
+Monroe,Stroud Six,State Senate,40,REP,ROSEMARY BROWN,449
+Monroe,Stroud Six,State Senate,40,,Write-ins,1
+Monroe,Stroud Seven,State Senate,40,DEM,BRIAN WRIGHTSON,139
+Monroe,Stroud Seven,State Senate,40,REP,ROSEMARY BROWN,160
+Monroe,Stroud Seven,State Senate,40,,Write-ins,1
+Monroe,Stroudsburg First Ward,State Senate,40,DEM,BRIAN WRIGHTSON,119
+Monroe,Stroudsburg First Ward,State Senate,40,REP,ROSEMARY BROWN,37
+Monroe,Stroudsburg First Ward,State Senate,40,,Write-ins,0
+Monroe,Stroudsburg Second Ward,State Senate,40,DEM,BRIAN WRIGHTSON,273
+Monroe,Stroudsburg Second Ward,State Senate,40,REP,ROSEMARY BROWN,122
+Monroe,Stroudsburg Second Ward,State Senate,40,,Write-ins,1
+Monroe,Stroudsburg Third Ward,State Senate,40,DEM,BRIAN WRIGHTSON,197
+Monroe,Stroudsburg Third Ward,State Senate,40,REP,ROSEMARY BROWN,124
+Monroe,Stroudsburg Third Ward,State Senate,40,,Write-ins,1
+Monroe,Stroudsburg Fourth Ward,State Senate,40,DEM,BRIAN WRIGHTSON,307
+Monroe,Stroudsburg Fourth Ward,State Senate,40,REP,ROSEMARY BROWN,141
+Monroe,Stroudsburg Fourth Ward,State Senate,40,,Write-ins,2
+Monroe,Stroudsburg Fifth Ward,State Senate,40,DEM,BRIAN WRIGHTSON,350
+Monroe,Stroudsburg Fifth Ward,State Senate,40,REP,ROSEMARY BROWN,264
+Monroe,Stroudsburg Fifth Ward,State Senate,40,,Write-ins,1
+Monroe,Tobyhanna Eastern,State Senate,40,DEM,BRIAN WRIGHTSON,1141
+Monroe,Tobyhanna Eastern,State Senate,40,REP,ROSEMARY BROWN,832
+Monroe,Tobyhanna Eastern,State Senate,40,,Write-ins,2
+Monroe,Tobyhanna Western,State Senate,40,DEM,BRIAN WRIGHTSON,536
+Monroe,Tobyhanna Western,State Senate,40,REP,ROSEMARY BROWN,670
+Monroe,Tobyhanna Western,State Senate,40,,Write-ins,0
+Monroe,Tunkhannock East,State Senate,40,DEM,BRIAN WRIGHTSON,672
+Monroe,Tunkhannock East,State Senate,40,REP,ROSEMARY BROWN,522
+Monroe,Tunkhannock East,State Senate,40,,Write-ins,3
+Monroe,Tunkhannock West,State Senate,40,DEM,BRIAN WRIGHTSON,590
+Monroe,Tunkhannock West,State Senate,40,REP,ROSEMARY BROWN,475
+Monroe,Tunkhannock West,State Senate,40,,Write-ins,1
+Monroe,Barrett One,State House,115,DEM,MAUREEN MADDEN,330
+Monroe,Barrett One,State House,115,REP,RICH SZABO,348
+Monroe,Barrett One,State House,115,,Write-ins,1
+Monroe,Barrett Two,State House,115,DEM,MAUREEN MADDEN,547
+Monroe,Barrett Two,State House,115,REP,RICH SZABO,560
+Monroe,Barrett Two,State House,115,,Write-ins,0
+Monroe,Coolbaugh One,State House,115,DEM,MAUREEN MADDEN,801
+Monroe,Coolbaugh One,State House,115,REP,RICH SZABO,530
+Monroe,Coolbaugh One,State House,115,,Write-ins,4
+Monroe,Coolbaugh Two,State House,115,DEM,MAUREEN MADDEN,557
+Monroe,Coolbaugh Two,State House,115,REP,RICH SZABO,295
+Monroe,Coolbaugh Two,State House,115,,Write-ins,2
+Monroe,Coolbaugh Three,State House,115,DEM,MAUREEN MADDEN,1606
+Monroe,Coolbaugh Three,State House,115,REP,RICH SZABO,440
+Monroe,Coolbaugh Three,State House,115,,Write-ins,4
+Monroe,Coolbaugh Four,State House,115,DEM,MAUREEN MADDEN,1201
+Monroe,Coolbaugh Four,State House,115,REP,RICH SZABO,398
+Monroe,Coolbaugh Four,State House,115,,Write-ins,1
+Monroe,Middle Smithfield One,State House,115,DEM,MAUREEN MADDEN,931
+Monroe,Middle Smithfield One,State House,115,REP,RICH SZABO,569
+Monroe,Middle Smithfield One,State House,115,,Write-ins,2
+Monroe,Middle Smithfield Two,State House,115,DEM,MAUREEN MADDEN,666
+Monroe,Middle Smithfield Two,State House,115,REP,RICH SZABO,531
+Monroe,Middle Smithfield Two,State House,115,,Write-ins,3
+Monroe,Mount Pocono,State House,115,DEM,MAUREEN MADDEN,614
+Monroe,Mount Pocono,State House,115,REP,RICH SZABO,326
+Monroe,Mount Pocono,State House,115,,Write-ins,2
+Monroe,Paradise,State House,115,DEM,MAUREEN MADDEN,640
+Monroe,Paradise,State House,115,REP,RICH SZABO,642
+Monroe,Paradise,State House,115,,Write-ins,3
+Monroe,Pocono One,State House,115,DEM,MAUREEN MADDEN,458
+Monroe,Pocono One,State House,115,REP,RICH SZABO,323
+Monroe,Pocono One,State House,115,,Write-ins,1
+Monroe,Pocono Two,State House,115,DEM,MAUREEN MADDEN,613
+Monroe,Pocono Two,State House,115,REP,RICH SZABO,404
+Monroe,Pocono Two,State House,115,,Write-ins,2
+Monroe,Pocono Three,State House,115,DEM,MAUREEN MADDEN,659
+Monroe,Pocono Three,State House,115,REP,RICH SZABO,457
+Monroe,Pocono Three,State House,115,,Write-ins,1
+Monroe,Pocono Four,State House,115,DEM,MAUREEN MADDEN,870
+Monroe,Pocono Four,State House,115,REP,RICH SZABO,527
+Monroe,Pocono Four,State House,115,,Write-ins,2
+Monroe,Price,State House,115,DEM,MAUREEN MADDEN,845
+Monroe,Price,State House,115,REP,RICH SZABO,589
+Monroe,Price,State House,115,,Write-ins,1
+Monroe,Stroud Two,State House,115,DEM,MAUREEN MADDEN,1164
+Monroe,Stroud Two,State House,115,REP,RICH SZABO,384
+Monroe,Stroud Two,State House,115,,Write-ins,10
+Monroe,Stroud Four,State House,115,DEM,MAUREEN MADDEN,680
+Monroe,Stroud Four,State House,115,REP,RICH SZABO,427
+Monroe,Stroud Four,State House,115,,Write-ins,1
+Monroe,Stroud Five,State House,115,DEM,MAUREEN MADDEN,488
+Monroe,Stroud Five,State House,115,REP,RICH SZABO,268
+Monroe,Stroud Five,State House,115,,Write-ins,4
+Monroe,Chestnuthill One,State House,176,DEM,THOMAS KUCER,974
+Monroe,Chestnuthill One,State House,176,REP,JACK RADER,1096
+Monroe,Chestnuthill One,State House,176,,Write-ins,3
+Monroe,Chestnuthill Two,State House,176,DEM,THOMAS KUCER,755
+Monroe,Chestnuthill Two,State House,176,REP,JACK RADER,940
+Monroe,Chestnuthill Two,State House,176,,Write-ins,5
+Monroe,Chestnuthill Three,State House,176,DEM,THOMAS KUCER,417
+Monroe,Chestnuthill Three,State House,176,REP,JACK RADER,582
+Monroe,Chestnuthill Three,State House,176,,Write-ins,1
+Monroe,Chestnuthill Four,State House,176,DEM,THOMAS KUCER,521
+Monroe,Chestnuthill Four,State House,176,REP,JACK RADER,815
+Monroe,Chestnuthill Four,State House,176,,Write-ins,3
+Monroe,Eldred,State House,176,DEM,THOMAS KUCER,333
+Monroe,Eldred,State House,176,REP,JACK RADER,839
+Monroe,Eldred,State House,176,,Write-ins,2
+Monroe,Hamilton Northern,State House,176,DEM,THOMAS KUCER,1024
+Monroe,Hamilton Northern,State House,176,REP,JACK RADER,1144
+Monroe,Hamilton Northern,State House,176,,Write-ins,1
+Monroe,Hamilton Southern,State House,176,DEM,THOMAS KUCER,685
+Monroe,Hamilton Southern,State House,176,REP,JACK RADER,837
+Monroe,Hamilton Southern,State House,176,,Write-ins,2
+Monroe,Jackson North,State House,176,DEM,THOMAS KUCER,629
+Monroe,Jackson North,State House,176,REP,JACK RADER,682
+Monroe,Jackson North,State House,176,,Write-ins,6
+Monroe,Jackson South,State House,176,DEM,THOMAS KUCER,648
+Monroe,Jackson South,State House,176,REP,JACK RADER,767
+Monroe,Jackson South,State House,176,,Write-ins,2
+Monroe,Polk,State House,176,DEM,THOMAS KUCER,1121
+Monroe,Polk,State House,176,REP,JACK RADER,1879
+Monroe,Polk,State House,176,,Write-ins,3
+Monroe,Ross One,State House,176,DEM,THOMAS KUCER,416
+Monroe,Ross One,State House,176,REP,JACK RADER,661
+Monroe,Ross One,State House,176,,Write-ins,3
+Monroe,Ross Two,State House,176,DEM,THOMAS KUCER,461
+Monroe,Ross Two,State House,176,REP,JACK RADER,700
+Monroe,Ross Two,State House,176,,Write-ins,1
+Monroe,Tobyhanna Eastern,State House,176,DEM,THOMAS KUCER,1104
+Monroe,Tobyhanna Eastern,State House,176,REP,JACK RADER,891
+Monroe,Tobyhanna Eastern,State House,176,,Write-ins,4
+Monroe,Tobyhanna Western,State House,176,DEM,THOMAS KUCER,467
+Monroe,Tobyhanna Western,State House,176,REP,JACK RADER,744
+Monroe,Tobyhanna Western,State House,176,,Write-ins,2
+Monroe,Tunkhannock East,State House,176,DEM,THOMAS KUCER,638
+Monroe,Tunkhannock East,State House,176,REP,JACK RADER,577
+Monroe,Tunkhannock East,State House,176,,Write-ins,2
+Monroe,Tunkhannock West,State House,176,DEM,THOMAS KUCER,572
+Monroe,Tunkhannock West,State House,176,REP,JACK RADER,502
+Monroe,Tunkhannock West,State House,176,,Write-ins,3
+Monroe,Delaware Water Gap,State House,189,DEM,TARAH PROBST,217
+Monroe,Delaware Water Gap,State House,189,REP,DANICA HARTENFELS,99
+Monroe,Delaware Water Gap,State House,189,,Write-ins,0
+Monroe,East Stroudsburg First Ward,State House,189,DEM,TARAH PROBST,316
+Monroe,East Stroudsburg First Ward,State House,189,REP,DANICA HARTENFELS,101
+Monroe,East Stroudsburg First Ward,State House,189,,Write-ins,1
+Monroe,East Stroudsburg Second Ward,State House,189,DEM,TARAH PROBST,370
+Monroe,East Stroudsburg Second Ward,State House,189,REP,DANICA HARTENFELS,75
+Monroe,East Stroudsburg Second Ward,State House,189,,Write-ins,4
+Monroe,East Stroudsburg Third Ward,State House,189,DEM,TARAH PROBST,142
+Monroe,East Stroudsburg Third Ward,State House,189,REP,DANICA HARTENFELS,58
+Monroe,East Stroudsburg Third Ward,State House,189,,Write-ins,1
+Monroe,East Stroudsburg Fourth Ward,State House,189,DEM,TARAH PROBST,374
+Monroe,East Stroudsburg Fourth Ward,State House,189,REP,DANICA HARTENFELS,171
+Monroe,East Stroudsburg Fourth Ward,State House,189,,Write-ins,2
+Monroe,East Stroudsburg Fifth Ward,State House,189,DEM,TARAH PROBST,312
+Monroe,East Stroudsburg Fifth Ward,State House,189,REP,DANICA HARTENFELS,160
+Monroe,East Stroudsburg Fifth Ward,State House,189,,Write-ins,3
+Monroe,East Stroudsburg Sixth Ward,State House,189,DEM,TARAH PROBST,377
+Monroe,East Stroudsburg Sixth Ward,State House,189,REP,DANICA HARTENFELS,174
+Monroe,East Stroudsburg Sixth Ward,State House,189,,Write-ins,1
+Monroe,Middle Smithfield Three,State House,189,DEM,TARAH PROBST,830
+Monroe,Middle Smithfield Three,State House,189,REP,DANICA HARTENFELS,442
+Monroe,Middle Smithfield Three,State House,189,,Write-ins,1
+Monroe,Middle Smithfield Four,State House,189,DEM,TARAH PROBST,1165
+Monroe,Middle Smithfield Four,State House,189,REP,DANICA HARTENFELS,529
+Monroe,Middle Smithfield Four,State House,189,,Write-ins,4
+Monroe,Smithfield One,State House,189,DEM,TARAH PROBST,822
+Monroe,Smithfield One,State House,189,REP,DANICA HARTENFELS,389
+Monroe,Smithfield One,State House,189,,Write-ins,6
+Monroe,Smithfield Two,State House,189,DEM,TARAH PROBST,671
+Monroe,Smithfield Two,State House,189,REP,DANICA HARTENFELS,413
+Monroe,Smithfield Two,State House,189,,Write-ins,1
+Monroe,Smithfield Three,State House,189,DEM,TARAH PROBST,490
+Monroe,Smithfield Three,State House,189,REP,DANICA HARTENFELS,229
+Monroe,Smithfield Three,State House,189,,Write-ins,2
+Monroe,Stroud One,State House,189,DEM,TARAH PROBST,1196
+Monroe,Stroud One,State House,189,REP,DANICA HARTENFELS,445
+Monroe,Stroud One,State House,189,,Write-ins,1
+Monroe,Stroud Three,State House,189,DEM,TARAH PROBST,805
+Monroe,Stroud Three,State House,189,REP,DANICA HARTENFELS,380
+Monroe,Stroud Three,State House,189,,Write-ins,3
+Monroe,Stroud Six,State House,189,DEM,TARAH PROBST,612
+Monroe,Stroud Six,State House,189,REP,DANICA HARTENFELS,364
+Monroe,Stroud Six,State House,189,,Write-ins,0
+Monroe,Stroud Seven,State House,189,DEM,TARAH PROBST,164
+Monroe,Stroud Seven,State House,189,REP,DANICA HARTENFELS,135
+Monroe,Stroud Seven,State House,189,,Write-ins,2
+Monroe,Stroudsburg First Ward,State House,189,DEM,TARAH PROBST,129
+Monroe,Stroudsburg First Ward,State House,189,REP,DANICA HARTENFELS,27
+Monroe,Stroudsburg First Ward,State House,189,,Write-ins,0
+Monroe,Stroudsburg Second Ward,State House,189,DEM,TARAH PROBST,309
+Monroe,Stroudsburg Second Ward,State House,189,REP,DANICA HARTENFELS,88
+Monroe,Stroudsburg Second Ward,State House,189,,Write-ins,2
+Monroe,Stroudsburg Third Ward,State House,189,DEM,TARAH PROBST,232
+Monroe,Stroudsburg Third Ward,State House,189,REP,DANICA HARTENFELS,95
+Monroe,Stroudsburg Third Ward,State House,189,,Write-ins,2
+Monroe,Stroudsburg Fourth Ward,State House,189,DEM,TARAH PROBST,348
+Monroe,Stroudsburg Fourth Ward,State House,189,REP,DANICA HARTENFELS,103
+Monroe,Stroudsburg Fourth Ward,State House,189,,Write-ins,1
+Monroe,Stroudsburg Fifth Ward,State House,189,DEM,TARAH PROBST,419
+Monroe,Stroudsburg Fifth Ward,State House,189,REP,DANICA HARTENFELS,208
+Monroe,Stroudsburg Fifth Ward,State House,189,,Write-ins,1
