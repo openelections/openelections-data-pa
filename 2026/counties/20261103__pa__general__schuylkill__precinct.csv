@@ -1,0 +1,2358 @@
+county,precinct,office,district,party,candidate,votes,election_day,mail,provisional
+Schuylkill,Ashland 1st,Registered Voters,,,,803,,,
+Schuylkill,Ashland 1st,Ballots Cast,,,,354,286,68,0
+Schuylkill,Ashland 1st,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Ashland 1st,Governor,,DEM,Josh Shapiro,178,132,46,0
+Schuylkill,Ashland 1st,Governor,,REP,Stacy Garrity,162,141,21,0
+Schuylkill,Ashland 1st,Governor,,LIB,Ken Krawchuk,9,8,1,0
+Schuylkill,Ashland 1st,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Ashland 1st,Governor,,,Overvotes,4,4,0,0
+Schuylkill,Ashland 1st,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Ashland 1st,U.S. House,,DEM,Rachel Wallace,156,116,40,0
+Schuylkill,Ashland 1st,U.S. House,,REP,Dan Meuser,194,169,25,0
+Schuylkill,Ashland 1st,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Ashland 1st,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Ashland 1st,U.S. House,,,Undervotes,4,1,3,0
+Schuylkill,Ashland 1st,State House,123,DEM,John Deatrich,131,96,35,0
+Schuylkill,Ashland 1st,State House,123,REP,Tim Twardzik,221,189,32,0
+Schuylkill,Ashland 1st,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Ashland 1st,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Ashland 1st,State House,123,,Undervotes,2,1,1,0
+Schuylkill,Ashland 2nd,Registered Voters,,,,686,,,
+Schuylkill,Ashland 2nd,Ballots Cast,,,,321,272,49,0
+Schuylkill,Ashland 2nd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Ashland 2nd,Governor,,DEM,Josh Shapiro,136,105,31,0
+Schuylkill,Ashland 2nd,Governor,,REP,Stacy Garrity,173,157,16,0
+Schuylkill,Ashland 2nd,Governor,,LIB,Ken Krawchuk,10,8,2,0
+Schuylkill,Ashland 2nd,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Ashland 2nd,Governor,,,Overvotes,2,2,0,0
+Schuylkill,Ashland 2nd,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Ashland 2nd,U.S. House,,DEM,Rachel Wallace,127,98,29,0
+Schuylkill,Ashland 2nd,U.S. House,,REP,Dan Meuser,192,172,20,0
+Schuylkill,Ashland 2nd,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Ashland 2nd,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Ashland 2nd,U.S. House,,,Undervotes,2,2,0,0
+Schuylkill,Ashland 2nd,State House,123,DEM,John Deatrich,92,76,16,0
+Schuylkill,Ashland 2nd,State House,123,REP,Tim Twardzik,228,196,32,0
+Schuylkill,Ashland 2nd,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Ashland 2nd,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Ashland 2nd,State House,123,,Undervotes,1,0,1,0
+Schuylkill,Blythe Twp.,Registered Voters,,,,570,,,
+Schuylkill,Blythe Twp.,Ballots Cast,,,,311,259,52,0
+Schuylkill,Blythe Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Blythe Twp.,Governor,,DEM,Josh Shapiro,123,86,37,0
+Schuylkill,Blythe Twp.,Governor,,REP,Stacy Garrity,177,164,13,0
+Schuylkill,Blythe Twp.,Governor,,LIB,Ken Krawchuk,6,6,0,0
+Schuylkill,Blythe Twp.,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Blythe Twp.,Governor,,,Overvotes,2,1,1,0
+Schuylkill,Blythe Twp.,Governor,,,Undervotes,2,1,1,0
+Schuylkill,Blythe Twp.,U.S. House,,DEM,Rachel Wallace,123,83,40,0
+Schuylkill,Blythe Twp.,U.S. House,,REP,Dan Meuser,186,174,12,0
+Schuylkill,Blythe Twp.,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Blythe Twp.,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Blythe Twp.,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Blythe Twp.,State House,123,DEM,John Deatrich,115,78,37,0
+Schuylkill,Blythe Twp.,State House,123,REP,Tim Twardzik,192,178,14,0
+Schuylkill,Blythe Twp.,State House,123,,Write-ins,1,1,0,0
+Schuylkill,Blythe Twp.,State House,123,,Overvotes,1,1,0,0
+Schuylkill,Blythe Twp.,State House,123,,Undervotes,2,1,1,0
+Schuylkill,Branch Twp.,Registered Voters,,,,1277,,,
+Schuylkill,Branch Twp.,Ballots Cast,,,,742,610,130,2
+Schuylkill,Branch Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Branch Twp.,Governor,,DEM,Josh Shapiro,384,272,110,2
+Schuylkill,Branch Twp.,Governor,,REP,Stacy Garrity,334,316,18,0
+Schuylkill,Branch Twp.,Governor,,LIB,Ken Krawchuk,14,13,1,0
+Schuylkill,Branch Twp.,Governor,,,Write-ins,2,1,1,0
+Schuylkill,Branch Twp.,Governor,,,Overvotes,5,5,0,0
+Schuylkill,Branch Twp.,Governor,,,Undervotes,3,3,0,0
+Schuylkill,Branch Twp.,U.S. House,,DEM,Rachel Wallace,377,270,105,2
+Schuylkill,Branch Twp.,U.S. House,,REP,Dan Meuser,361,337,24,0
+Schuylkill,Branch Twp.,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Branch Twp.,U.S. House,,,Overvotes,1,1,0,0
+Schuylkill,Branch Twp.,U.S. House,,,Undervotes,2,1,1,0
+Schuylkill,Branch Twp.,State House,123,DEM,John Deatrich,313,213,99,1
+Schuylkill,Branch Twp.,State House,123,REP,Tim Twardzik,428,396,31,1
+Schuylkill,Branch Twp.,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Branch Twp.,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Branch Twp.,State House,123,,Undervotes,1,1,0,0
+Schuylkill,Butler Twp. - Englewood,Registered Voters,,,,402,,,
+Schuylkill,Butler Twp. - Englewood,Ballots Cast,,,,244,199,45,0
+Schuylkill,Butler Twp. - Englewood,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Butler Twp. - Englewood,Governor,,DEM,Josh Shapiro,122,91,31,0
+Schuylkill,Butler Twp. - Englewood,Governor,,REP,Stacy Garrity,116,103,13,0
+Schuylkill,Butler Twp. - Englewood,Governor,,LIB,Ken Krawchuk,0,0,0,0
+Schuylkill,Butler Twp. - Englewood,Governor,,,Write-ins,3,2,1,0
+Schuylkill,Butler Twp. - Englewood,Governor,,,Overvotes,1,1,0,0
+Schuylkill,Butler Twp. - Englewood,Governor,,,Undervotes,2,2,0,0
+Schuylkill,Butler Twp. - Englewood,U.S. House,,DEM,Rachel Wallace,114,87,27,0
+Schuylkill,Butler Twp. - Englewood,U.S. House,,REP,Dan Meuser,126,108,18,0
+Schuylkill,Butler Twp. - Englewood,U.S. House,,,Write-ins,2,2,0,0
+Schuylkill,Butler Twp. - Englewood,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Butler Twp. - Englewood,U.S. House,,,Undervotes,2,2,0,0
+Schuylkill,Butler Twp. - Englewood,State House,123,DEM,John Deatrich,64,47,17,0
+Schuylkill,Butler Twp. - Englewood,State House,123,REP,Tim Twardzik,177,149,28,0
+Schuylkill,Butler Twp. - Englewood,State House,123,,Write-ins,1,1,0,0
+Schuylkill,Butler Twp. - Englewood,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Butler Twp. - Englewood,State House,123,,Undervotes,2,2,0,0
+Schuylkill,Butler Twp. - Fountain Springs,Registered Voters,,,,1116,,,
+Schuylkill,Butler Twp. - Fountain Springs,Ballots Cast,,,,677,576,101,0
+Schuylkill,Butler Twp. - Fountain Springs,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Butler Twp. - Fountain Springs,Governor,,DEM,Josh Shapiro,257,181,76,0
+Schuylkill,Butler Twp. - Fountain Springs,Governor,,REP,Stacy Garrity,404,382,22,0
+Schuylkill,Butler Twp. - Fountain Springs,Governor,,LIB,Ken Krawchuk,12,11,1,0
+Schuylkill,Butler Twp. - Fountain Springs,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Butler Twp. - Fountain Springs,Governor,,,Overvotes,1,0,1,0
+Schuylkill,Butler Twp. - Fountain Springs,Governor,,,Undervotes,2,1,1,0
+Schuylkill,Butler Twp. - Fountain Springs,U.S. House,,DEM,Rachel Wallace,227,157,70,0
+Schuylkill,Butler Twp. - Fountain Springs,U.S. House,,REP,Dan Meuser,446,415,31,0
+Schuylkill,Butler Twp. - Fountain Springs,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Butler Twp. - Fountain Springs,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Butler Twp. - Fountain Springs,U.S. House,,,Undervotes,3,3,0,0
+Schuylkill,Butler Twp. - Fountain Springs,State House,123,DEM,John Deatrich,170,113,57,0
+Schuylkill,Butler Twp. - Fountain Springs,State House,123,REP,Tim Twardzik,501,457,44,0
+Schuylkill,Butler Twp. - Fountain Springs,State House,123,,Write-ins,2,2,0,0
+Schuylkill,Butler Twp. - Fountain Springs,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Butler Twp. - Fountain Springs,State House,123,,Undervotes,4,4,0,0
+Schuylkill,Butler Twp. - Lavelle,Registered Voters,,,,946,,,
+Schuylkill,Butler Twp. - Lavelle,Ballots Cast,,,,550,471,78,1
+Schuylkill,Butler Twp. - Lavelle,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Butler Twp. - Lavelle,Governor,,DEM,Josh Shapiro,191,147,44,0
+Schuylkill,Butler Twp. - Lavelle,Governor,,REP,Stacy Garrity,348,318,29,1
+Schuylkill,Butler Twp. - Lavelle,Governor,,LIB,Ken Krawchuk,7,4,3,0
+Schuylkill,Butler Twp. - Lavelle,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Butler Twp. - Lavelle,Governor,,,Overvotes,3,1,2,0
+Schuylkill,Butler Twp. - Lavelle,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Butler Twp. - Lavelle,U.S. House,,DEM,Rachel Wallace,169,129,40,0
+Schuylkill,Butler Twp. - Lavelle,U.S. House,,REP,Dan Meuser,381,342,38,1
+Schuylkill,Butler Twp. - Lavelle,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Butler Twp. - Lavelle,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Butler Twp. - Lavelle,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Butler Twp. - Lavelle,State House,123,DEM,John Deatrich,132,98,34,0
+Schuylkill,Butler Twp. - Lavelle,State House,123,REP,Tim Twardzik,418,373,44,1
+Schuylkill,Butler Twp. - Lavelle,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Butler Twp. - Lavelle,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Butler Twp. - Lavelle,State House,123,,Undervotes,0,0,0,0
+Schuylkill,Butler Twp. - Northeast,Registered Voters,,,,201,,,
+Schuylkill,Butler Twp. - Northeast,Ballots Cast,,,,93,72,21,0
+Schuylkill,Butler Twp. - Northeast,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Butler Twp. - Northeast,Governor,,DEM,Josh Shapiro,46,33,13,0
+Schuylkill,Butler Twp. - Northeast,Governor,,REP,Stacy Garrity,44,36,8,0
+Schuylkill,Butler Twp. - Northeast,Governor,,LIB,Ken Krawchuk,1,1,0,0
+Schuylkill,Butler Twp. - Northeast,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Butler Twp. - Northeast,Governor,,,Overvotes,1,1,0,0
+Schuylkill,Butler Twp. - Northeast,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Butler Twp. - Northeast,U.S. House,,DEM,Rachel Wallace,42,30,12,0
+Schuylkill,Butler Twp. - Northeast,U.S. House,,REP,Dan Meuser,51,42,9,0
+Schuylkill,Butler Twp. - Northeast,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Butler Twp. - Northeast,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Butler Twp. - Northeast,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Butler Twp. - Northeast,State House,123,DEM,John Deatrich,31,21,10,0
+Schuylkill,Butler Twp. - Northeast,State House,123,REP,Tim Twardzik,61,50,11,0
+Schuylkill,Butler Twp. - Northeast,State House,123,,Write-ins,1,1,0,0
+Schuylkill,Butler Twp. - Northeast,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Butler Twp. - Northeast,State House,123,,Undervotes,0,0,0,0
+Schuylkill,Cass Twp. - North,Registered Voters,,,,242,,,
+Schuylkill,Cass Twp. - North,Ballots Cast,,,,110,82,28,0
+Schuylkill,Cass Twp. - North,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Cass Twp. - North,Governor,,DEM,Josh Shapiro,55,36,19,0
+Schuylkill,Cass Twp. - North,Governor,,REP,Stacy Garrity,51,42,9,0
+Schuylkill,Cass Twp. - North,Governor,,LIB,Ken Krawchuk,3,3,0,0
+Schuylkill,Cass Twp. - North,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Cass Twp. - North,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Cass Twp. - North,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Cass Twp. - North,U.S. House,,DEM,Rachel Wallace,58,39,19,0
+Schuylkill,Cass Twp. - North,U.S. House,,REP,Dan Meuser,51,43,8,0
+Schuylkill,Cass Twp. - North,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Cass Twp. - North,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Cass Twp. - North,U.S. House,,,Undervotes,1,0,1,0
+Schuylkill,Cass Twp. - North,State House,123,DEM,John Deatrich,44,31,13,0
+Schuylkill,Cass Twp. - North,State House,123,REP,Tim Twardzik,66,51,15,0
+Schuylkill,Cass Twp. - North,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Cass Twp. - North,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Cass Twp. - North,State House,123,,Undervotes,0,0,0,0
+Schuylkill,Cass Twp. - South,Registered Voters,,,,906,,,
+Schuylkill,Cass Twp. - South,Ballots Cast,,,,496,415,81,0
+Schuylkill,Cass Twp. - South,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Cass Twp. - South,Governor,,DEM,Josh Shapiro,216,155,61,0
+Schuylkill,Cass Twp. - South,Governor,,REP,Stacy Garrity,266,247,19,0
+Schuylkill,Cass Twp. - South,Governor,,LIB,Ken Krawchuk,7,6,1,0
+Schuylkill,Cass Twp. - South,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Cass Twp. - South,Governor,,,Overvotes,7,7,0,0
+Schuylkill,Cass Twp. - South,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Cass Twp. - South,U.S. House,,DEM,Rachel Wallace,201,147,54,0
+Schuylkill,Cass Twp. - South,U.S. House,,REP,Dan Meuser,293,267,26,0
+Schuylkill,Cass Twp. - South,U.S. House,,,Write-ins,1,0,1,0
+Schuylkill,Cass Twp. - South,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Cass Twp. - South,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Cass Twp. - South,State House,123,DEM,John Deatrich,165,116,49,0
+Schuylkill,Cass Twp. - South,State House,123,REP,Tim Twardzik,329,298,31,0
+Schuylkill,Cass Twp. - South,State House,123,,Write-ins,1,0,1,0
+Schuylkill,Cass Twp. - South,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Cass Twp. - South,State House,123,,Undervotes,1,1,0,0
+Schuylkill,Delano Twp.,Registered Voters,,,,266,,,
+Schuylkill,Delano Twp.,Ballots Cast,,,,135,108,27,0
+Schuylkill,Delano Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Delano Twp.,Governor,,DEM,Josh Shapiro,61,41,20,0
+Schuylkill,Delano Twp.,Governor,,REP,Stacy Garrity,67,60,7,0
+Schuylkill,Delano Twp.,Governor,,LIB,Ken Krawchuk,6,6,0,0
+Schuylkill,Delano Twp.,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Delano Twp.,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Delano Twp.,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Delano Twp.,U.S. House,,DEM,Rachel Wallace,60,40,20,0
+Schuylkill,Delano Twp.,U.S. House,,REP,Dan Meuser,72,65,7,0
+Schuylkill,Delano Twp.,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Delano Twp.,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Delano Twp.,U.S. House,,,Undervotes,3,3,0,0
+Schuylkill,Delano Twp.,State House,124,DEM,Tina Burns,56,36,20,0
+Schuylkill,Delano Twp.,State House,124,REP,Jamie Barton,78,71,7,0
+Schuylkill,Delano Twp.,State House,124,,Write-ins,0,0,0,0
+Schuylkill,Delano Twp.,State House,124,,Overvotes,0,0,0,0
+Schuylkill,Delano Twp.,State House,124,,Undervotes,1,1,0,0
+Schuylkill,East Norwegian Twp.,Registered Voters,,,,717,,,
+Schuylkill,East Norwegian Twp.,Ballots Cast,,,,403,309,94,0
+Schuylkill,East Norwegian Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,East Norwegian Twp.,Governor,,DEM,Josh Shapiro,196,132,64,0
+Schuylkill,East Norwegian Twp.,Governor,,REP,Stacy Garrity,198,170,28,0
+Schuylkill,East Norwegian Twp.,Governor,,LIB,Ken Krawchuk,7,5,2,0
+Schuylkill,East Norwegian Twp.,Governor,,,Write-ins,0,0,0,0
+Schuylkill,East Norwegian Twp.,Governor,,,Overvotes,1,1,0,0
+Schuylkill,East Norwegian Twp.,Governor,,,Undervotes,1,1,0,0
+Schuylkill,East Norwegian Twp.,U.S. House,,DEM,Rachel Wallace,186,126,60,0
+Schuylkill,East Norwegian Twp.,U.S. House,,REP,Dan Meuser,213,181,32,0
+Schuylkill,East Norwegian Twp.,U.S. House,,,Write-ins,2,0,2,0
+Schuylkill,East Norwegian Twp.,U.S. House,,,Overvotes,1,1,0,0
+Schuylkill,East Norwegian Twp.,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,East Norwegian Twp.,State House,123,DEM,John Deatrich,152,98,54,0
+Schuylkill,East Norwegian Twp.,State House,123,REP,Tim Twardzik,247,207,40,0
+Schuylkill,East Norwegian Twp.,State House,123,,Write-ins,2,2,0,0
+Schuylkill,East Norwegian Twp.,State House,123,,Overvotes,0,0,0,0
+Schuylkill,East Norwegian Twp.,State House,123,,Undervotes,2,2,0,0
+Schuylkill,Frackville - North,Registered Voters,,,,805,,,
+Schuylkill,Frackville - North,Ballots Cast,,,,373,312,61,0
+Schuylkill,Frackville - North,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Frackville - North,Governor,,DEM,Josh Shapiro,177,129,48,0
+Schuylkill,Frackville - North,Governor,,REP,Stacy Garrity,187,176,11,0
+Schuylkill,Frackville - North,Governor,,LIB,Ken Krawchuk,6,5,1,0
+Schuylkill,Frackville - North,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Frackville - North,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Frackville - North,Governor,,,Undervotes,2,1,1,0
+Schuylkill,Frackville - North,U.S. House,,DEM,Rachel Wallace,157,114,43,0
+Schuylkill,Frackville - North,U.S. House,,REP,Dan Meuser,211,193,18,0
+Schuylkill,Frackville - North,U.S. House,,,Write-ins,3,3,0,0
+Schuylkill,Frackville - North,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Frackville - North,U.S. House,,,Undervotes,2,2,0,0
+Schuylkill,Frackville - North,State House,123,DEM,John Deatrich,124,87,37,0
+Schuylkill,Frackville - North,State House,123,REP,Tim Twardzik,246,222,24,0
+Schuylkill,Frackville - North,State House,123,,Write-ins,1,1,0,0
+Schuylkill,Frackville - North,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Frackville - North,State House,123,,Undervotes,2,2,0,0
+Schuylkill,Frackville - Middle,Registered Voters,,,,616,,,
+Schuylkill,Frackville - Middle,Ballots Cast,,,,301,247,54,0
+Schuylkill,Frackville - Middle,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Frackville - Middle,Governor,,DEM,Josh Shapiro,148,109,39,0
+Schuylkill,Frackville - Middle,Governor,,REP,Stacy Garrity,145,131,14,0
+Schuylkill,Frackville - Middle,Governor,,LIB,Ken Krawchuk,5,5,0,0
+Schuylkill,Frackville - Middle,Governor,,,Write-ins,2,1,1,0
+Schuylkill,Frackville - Middle,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Frackville - Middle,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Frackville - Middle,U.S. House,,DEM,Rachel Wallace,132,98,34,0
+Schuylkill,Frackville - Middle,U.S. House,,REP,Dan Meuser,169,149,20,0
+Schuylkill,Frackville - Middle,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Frackville - Middle,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Frackville - Middle,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Frackville - Middle,State House,123,DEM,John Deatrich,88,67,21,0
+Schuylkill,Frackville - Middle,State House,123,REP,Tim Twardzik,210,178,32,0
+Schuylkill,Frackville - Middle,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Frackville - Middle,State House,123,,Overvotes,1,0,1,0
+Schuylkill,Frackville - Middle,State House,123,,Undervotes,2,2,0,0
+Schuylkill,Frackville - South,Registered Voters,,,,1124,,,
+Schuylkill,Frackville - South,Ballots Cast,,,,576,471,103,2
+Schuylkill,Frackville - South,Ballots Cast Blank,,,,2,0,2,0
+Schuylkill,Frackville - South,Governor,,DEM,Josh Shapiro,268,191,75,2
+Schuylkill,Frackville - South,Governor,,REP,Stacy Garrity,289,266,23,0
+Schuylkill,Frackville - South,Governor,,LIB,Ken Krawchuk,11,11,0,0
+Schuylkill,Frackville - South,Governor,,,Write-ins,2,1,1,0
+Schuylkill,Frackville - South,Governor,,,Overvotes,1,0,1,0
+Schuylkill,Frackville - South,Governor,,,Undervotes,5,2,3,0
+Schuylkill,Frackville - South,U.S. House,,DEM,Rachel Wallace,235,176,57,2
+Schuylkill,Frackville - South,U.S. House,,REP,Dan Meuser,336,293,43,0
+Schuylkill,Frackville - South,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Frackville - South,U.S. House,,,Overvotes,1,0,1,0
+Schuylkill,Frackville - South,U.S. House,,,Undervotes,3,1,2,0
+Schuylkill,Frackville - South,State House,123,DEM,John Deatrich,184,137,45,2
+Schuylkill,Frackville - South,State House,123,REP,Tim Twardzik,386,332,54,0
+Schuylkill,Frackville - South,State House,123,,Write-ins,1,1,0,0
+Schuylkill,Frackville - South,State House,123,,Overvotes,1,0,1,0
+Schuylkill,Frackville - South,State House,123,,Undervotes,4,1,3,0
+Schuylkill,Gilberton,Registered Voters,,,,340,,,
+Schuylkill,Gilberton,Ballots Cast,,,,175,139,36,0
+Schuylkill,Gilberton,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Gilberton,Governor,,DEM,Josh Shapiro,85,58,27,0
+Schuylkill,Gilberton,Governor,,REP,Stacy Garrity,85,79,6,0
+Schuylkill,Gilberton,Governor,,LIB,Ken Krawchuk,3,2,1,0
+Schuylkill,Gilberton,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Gilberton,Governor,,,Overvotes,2,0,2,0
+Schuylkill,Gilberton,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Gilberton,U.S. House,,DEM,Rachel Wallace,79,55,24,0
+Schuylkill,Gilberton,U.S. House,,REP,Dan Meuser,95,83,12,0
+Schuylkill,Gilberton,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Gilberton,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Gilberton,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Gilberton,State House,123,DEM,John Deatrich,67,46,21,0
+Schuylkill,Gilberton,State House,123,REP,Tim Twardzik,107,92,15,0
+Schuylkill,Gilberton,State House,123,,Write-ins,1,1,0,0
+Schuylkill,Gilberton,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Gilberton,State House,123,,Undervotes,0,0,0,0
+Schuylkill,Girardville,Registered Voters,,,,744,,,
+Schuylkill,Girardville,Ballots Cast,,,,345,288,57,0
+Schuylkill,Girardville,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Girardville,Governor,,DEM,Josh Shapiro,171,127,44,0
+Schuylkill,Girardville,Governor,,REP,Stacy Garrity,164,152,12,0
+Schuylkill,Girardville,Governor,,LIB,Ken Krawchuk,4,4,0,0
+Schuylkill,Girardville,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Girardville,Governor,,,Overvotes,5,5,0,0
+Schuylkill,Girardville,Governor,,,Undervotes,1,0,1,0
+Schuylkill,Girardville,U.S. House,,DEM,Rachel Wallace,154,114,40,0
+Schuylkill,Girardville,U.S. House,,REP,Dan Meuser,186,171,15,0
+Schuylkill,Girardville,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Girardville,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Girardville,U.S. House,,,Undervotes,5,3,2,0
+Schuylkill,Girardville,State House,123,DEM,John Deatrich,114,86,28,0
+Schuylkill,Girardville,State House,123,REP,Tim Twardzik,229,200,29,0
+Schuylkill,Girardville,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Girardville,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Girardville,State House,123,,Undervotes,2,2,0,0
+Schuylkill,Gordon,Registered Voters,,,,541,,,
+Schuylkill,Gordon,Ballots Cast,,,,317,276,41,0
+Schuylkill,Gordon,Ballots Cast Blank,,,,1,1,0,0
+Schuylkill,Gordon,Governor,,DEM,Josh Shapiro,140,113,27,0
+Schuylkill,Gordon,Governor,,REP,Stacy Garrity,165,152,13,0
+Schuylkill,Gordon,Governor,,LIB,Ken Krawchuk,7,6,1,0
+Schuylkill,Gordon,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Gordon,Governor,,,Overvotes,1,1,0,0
+Schuylkill,Gordon,Governor,,,Undervotes,3,3,0,0
+Schuylkill,Gordon,U.S. House,,DEM,Rachel Wallace,140,113,27,0
+Schuylkill,Gordon,U.S. House,,REP,Dan Meuser,176,162,14,0
+Schuylkill,Gordon,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Gordon,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Gordon,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Gordon,State House,123,DEM,John Deatrich,117,96,21,0
+Schuylkill,Gordon,State House,123,REP,Tim Twardzik,196,176,20,0
+Schuylkill,Gordon,State House,123,,Write-ins,2,2,0,0
+Schuylkill,Gordon,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Gordon,State House,123,,Undervotes,2,2,0,0
+Schuylkill,Mahanoy City 1st,Registered Voters,,,,258,,,
+Schuylkill,Mahanoy City 1st,Ballots Cast,,,,90,72,16,2
+Schuylkill,Mahanoy City 1st,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Mahanoy City 1st,Governor,,DEM,Josh Shapiro,49,32,15,2
+Schuylkill,Mahanoy City 1st,Governor,,REP,Stacy Garrity,39,38,1,0
+Schuylkill,Mahanoy City 1st,Governor,,LIB,Ken Krawchuk,1,1,0,0
+Schuylkill,Mahanoy City 1st,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Mahanoy City 1st,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Mahanoy City 1st,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Mahanoy City 1st,U.S. House,,DEM,Rachel Wallace,43,30,11,2
+Schuylkill,Mahanoy City 1st,U.S. House,,REP,Dan Meuser,46,42,4,0
+Schuylkill,Mahanoy City 1st,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Mahanoy City 1st,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Mahanoy City 1st,U.S. House,,,Undervotes,1,0,1,0
+Schuylkill,Mahanoy City 1st,State House,116,REP,Dane Watro,57,53,4,0
+Schuylkill,Mahanoy City 1st,State House,116,,Write-ins,11,7,3,1
+Schuylkill,Mahanoy City 1st,State House,116,,Overvotes,0,0,0,0
+Schuylkill,Mahanoy City 1st,State House,116,,Undervotes,22,12,9,1
+Schuylkill,Mahanoy City 2nd,Registered Voters,,,,575,,,
+Schuylkill,Mahanoy City 2nd,Ballots Cast,,,,246,191,55,0
+Schuylkill,Mahanoy City 2nd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Mahanoy City 2nd,Governor,,DEM,Josh Shapiro,130,87,43,0
+Schuylkill,Mahanoy City 2nd,Governor,,REP,Stacy Garrity,107,99,8,0
+Schuylkill,Mahanoy City 2nd,Governor,,LIB,Ken Krawchuk,8,5,3,0
+Schuylkill,Mahanoy City 2nd,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Mahanoy City 2nd,Governor,,,Overvotes,1,0,1,0
+Schuylkill,Mahanoy City 2nd,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Mahanoy City 2nd,U.S. House,,DEM,Rachel Wallace,116,73,43,0
+Schuylkill,Mahanoy City 2nd,U.S. House,,REP,Dan Meuser,126,115,11,0
+Schuylkill,Mahanoy City 2nd,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Mahanoy City 2nd,U.S. House,,,Overvotes,1,1,0,0
+Schuylkill,Mahanoy City 2nd,U.S. House,,,Undervotes,3,2,1,0
+Schuylkill,Mahanoy City 2nd,State House,116,REP,Dane Watro,179,146,33,0
+Schuylkill,Mahanoy City 2nd,State House,116,,Write-ins,11,6,5,0
+Schuylkill,Mahanoy City 2nd,State House,116,,Overvotes,0,0,0,0
+Schuylkill,Mahanoy City 2nd,State House,116,,Undervotes,56,39,17,0
+Schuylkill,Mahanoy City 3rd,Registered Voters,,,,417,,,
+Schuylkill,Mahanoy City 3rd,Ballots Cast,,,,152,124,26,2
+Schuylkill,Mahanoy City 3rd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Mahanoy City 3rd,Governor,,DEM,Josh Shapiro,83,60,21,2
+Schuylkill,Mahanoy City 3rd,Governor,,REP,Stacy Garrity,68,63,5,0
+Schuylkill,Mahanoy City 3rd,Governor,,LIB,Ken Krawchuk,1,1,0,0
+Schuylkill,Mahanoy City 3rd,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Mahanoy City 3rd,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Mahanoy City 3rd,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Mahanoy City 3rd,U.S. House,,DEM,Rachel Wallace,66,48,17,1
+Schuylkill,Mahanoy City 3rd,U.S. House,,REP,Dan Meuser,84,75,9,0
+Schuylkill,Mahanoy City 3rd,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Mahanoy City 3rd,U.S. House,,,Overvotes,1,0,0,1
+Schuylkill,Mahanoy City 3rd,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Mahanoy City 3rd,State House,116,REP,Dane Watro,110,96,14,0
+Schuylkill,Mahanoy City 3rd,State House,116,,Write-ins,9,5,4,0
+Schuylkill,Mahanoy City 3rd,State House,116,,Overvotes,0,0,0,0
+Schuylkill,Mahanoy City 3rd,State House,116,,Undervotes,33,23,8,2
+Schuylkill,Mahanoy City 4th,Registered Voters,,,,726,,,
+Schuylkill,Mahanoy City 4th,Ballots Cast,,,,286,232,54,0
+Schuylkill,Mahanoy City 4th,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Mahanoy City 4th,Governor,,DEM,Josh Shapiro,151,104,47,0
+Schuylkill,Mahanoy City 4th,Governor,,REP,Stacy Garrity,127,122,5,0
+Schuylkill,Mahanoy City 4th,Governor,,LIB,Ken Krawchuk,4,2,2,0
+Schuylkill,Mahanoy City 4th,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Mahanoy City 4th,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Mahanoy City 4th,Governor,,,Undervotes,3,3,0,0
+Schuylkill,Mahanoy City 4th,U.S. House,,DEM,Rachel Wallace,132,87,45,0
+Schuylkill,Mahanoy City 4th,U.S. House,,REP,Dan Meuser,152,143,9,0
+Schuylkill,Mahanoy City 4th,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Mahanoy City 4th,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Mahanoy City 4th,U.S. House,,,Undervotes,2,2,0,0
+Schuylkill,Mahanoy City 4th,State House,116,REP,Dane Watro,203,177,26,0
+Schuylkill,Mahanoy City 4th,State House,116,,Write-ins,20,12,8,0
+Schuylkill,Mahanoy City 4th,State House,116,,Overvotes,0,0,0,0
+Schuylkill,Mahanoy City 4th,State House,116,,Undervotes,63,43,20,0
+Schuylkill,Mahanoy Twp.,Registered Voters,,,,584,,,
+Schuylkill,Mahanoy Twp.,Ballots Cast,,,,334,268,66,0
+Schuylkill,Mahanoy Twp.,Ballots Cast Blank,,,,1,1,0,0
+Schuylkill,Mahanoy Twp.,Governor,,DEM,Josh Shapiro,132,83,49,0
+Schuylkill,Mahanoy Twp.,Governor,,REP,Stacy Garrity,181,168,13,0
+Schuylkill,Mahanoy Twp.,Governor,,LIB,Ken Krawchuk,10,9,1,0
+Schuylkill,Mahanoy Twp.,Governor,,,Write-ins,2,2,0,0
+Schuylkill,Mahanoy Twp.,Governor,,,Overvotes,5,4,1,0
+Schuylkill,Mahanoy Twp.,Governor,,,Undervotes,4,2,2,0
+Schuylkill,Mahanoy Twp.,U.S. House,,DEM,Rachel Wallace,123,82,41,0
+Schuylkill,Mahanoy Twp.,U.S. House,,REP,Dan Meuser,206,182,24,0
+Schuylkill,Mahanoy Twp.,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Mahanoy Twp.,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Mahanoy Twp.,U.S. House,,,Undervotes,4,3,1,0
+Schuylkill,Mahanoy Twp.,State House,116,REP,Dane Watro,268,230,38,0
+Schuylkill,Mahanoy Twp.,State House,116,,Write-ins,14,9,5,0
+Schuylkill,Mahanoy Twp.,State House,116,,Overvotes,0,0,0,0
+Schuylkill,Mahanoy Twp.,State House,116,,Undervotes,52,29,23,0
+Schuylkill,Middleport,Registered Voters,,,,259,,,
+Schuylkill,Middleport,Ballots Cast,,,,129,108,21,0
+Schuylkill,Middleport,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Middleport,Governor,,DEM,Josh Shapiro,50,34,16,0
+Schuylkill,Middleport,Governor,,REP,Stacy Garrity,76,71,5,0
+Schuylkill,Middleport,Governor,,LIB,Ken Krawchuk,1,1,0,0
+Schuylkill,Middleport,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Middleport,Governor,,,Overvotes,1,1,0,0
+Schuylkill,Middleport,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Middleport,U.S. House,,DEM,Rachel Wallace,43,29,14,0
+Schuylkill,Middleport,U.S. House,,REP,Dan Meuser,85,78,7,0
+Schuylkill,Middleport,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Middleport,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Middleport,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Middleport,State House,123,DEM,John Deatrich,41,30,11,0
+Schuylkill,Middleport,State House,123,REP,Tim Twardzik,87,77,10,0
+Schuylkill,Middleport,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Middleport,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Middleport,State House,123,,Undervotes,1,1,0,0
+Schuylkill,Minersville 1st,Registered Voters,,,,586,,,
+Schuylkill,Minersville 1st,Ballots Cast,,,,274,204,70,0
+Schuylkill,Minersville 1st,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Minersville 1st,Governor,,DEM,Josh Shapiro,134,86,48,0
+Schuylkill,Minersville 1st,Governor,,REP,Stacy Garrity,133,111,22,0
+Schuylkill,Minersville 1st,Governor,,LIB,Ken Krawchuk,7,7,0,0
+Schuylkill,Minersville 1st,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Minersville 1st,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Minersville 1st,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Minersville 1st,U.S. House,,DEM,Rachel Wallace,131,87,44,0
+Schuylkill,Minersville 1st,U.S. House,,REP,Dan Meuser,140,116,24,0
+Schuylkill,Minersville 1st,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Minersville 1st,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Minersville 1st,U.S. House,,,Undervotes,3,1,2,0
+Schuylkill,Minersville 1st,State House,123,DEM,John Deatrich,100,65,35,0
+Schuylkill,Minersville 1st,State House,123,REP,Tim Twardzik,174,139,35,0
+Schuylkill,Minersville 1st,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Minersville 1st,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Minersville 1st,State House,123,,Undervotes,0,0,0,0
+Schuylkill,Minersville 2nd,Registered Voters,,,,832,,,
+Schuylkill,Minersville 2nd,Ballots Cast,,,,316,257,59,0
+Schuylkill,Minersville 2nd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Minersville 2nd,Governor,,DEM,Josh Shapiro,173,123,50,0
+Schuylkill,Minersville 2nd,Governor,,REP,Stacy Garrity,137,128,9,0
+Schuylkill,Minersville 2nd,Governor,,LIB,Ken Krawchuk,5,5,0,0
+Schuylkill,Minersville 2nd,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Minersville 2nd,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Minersville 2nd,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Minersville 2nd,U.S. House,,DEM,Rachel Wallace,156,111,45,0
+Schuylkill,Minersville 2nd,U.S. House,,REP,Dan Meuser,157,144,13,0
+Schuylkill,Minersville 2nd,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Minersville 2nd,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Minersville 2nd,U.S. House,,,Undervotes,2,1,1,0
+Schuylkill,Minersville 2nd,State House,123,DEM,John Deatrich,139,96,43,0
+Schuylkill,Minersville 2nd,State House,123,REP,Tim Twardzik,175,160,15,0
+Schuylkill,Minersville 2nd,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Minersville 2nd,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Minersville 2nd,State House,123,,Undervotes,2,1,1,0
+Schuylkill,Minersville 3rd,Registered Voters,,,,668,,,
+Schuylkill,Minersville 3rd,Ballots Cast,,,,286,241,42,3
+Schuylkill,Minersville 3rd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Minersville 3rd,Governor,,DEM,Josh Shapiro,168,130,37,1
+Schuylkill,Minersville 3rd,Governor,,REP,Stacy Garrity,112,105,5,2
+Schuylkill,Minersville 3rd,Governor,,LIB,Ken Krawchuk,3,3,0,0
+Schuylkill,Minersville 3rd,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Minersville 3rd,Governor,,,Overvotes,1,1,0,0
+Schuylkill,Minersville 3rd,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Minersville 3rd,U.S. House,,DEM,Rachel Wallace,158,125,32,1
+Schuylkill,Minersville 3rd,U.S. House,,REP,Dan Meuser,128,116,10,2
+Schuylkill,Minersville 3rd,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Minersville 3rd,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Minersville 3rd,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Minersville 3rd,State House,123,DEM,John Deatrich,141,111,29,1
+Schuylkill,Minersville 3rd,State House,123,REP,Tim Twardzik,144,129,13,2
+Schuylkill,Minersville 3rd,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Minersville 3rd,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Minersville 3rd,State House,123,,Undervotes,1,1,0,0
+Schuylkill,Minersville 4th,Registered Voters,,,,555,,,
+Schuylkill,Minersville 4th,Ballots Cast,,,,248,209,36,3
+Schuylkill,Minersville 4th,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Minersville 4th,Governor,,DEM,Josh Shapiro,123,92,29,2
+Schuylkill,Minersville 4th,Governor,,REP,Stacy Garrity,118,111,6,1
+Schuylkill,Minersville 4th,Governor,,LIB,Ken Krawchuk,5,4,1,0
+Schuylkill,Minersville 4th,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Minersville 4th,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Minersville 4th,Governor,,,Undervotes,2,2,0,0
+Schuylkill,Minersville 4th,U.S. House,,DEM,Rachel Wallace,127,97,28,2
+Schuylkill,Minersville 4th,U.S. House,,REP,Dan Meuser,119,110,8,1
+Schuylkill,Minersville 4th,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Minersville 4th,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Minersville 4th,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Minersville 4th,State House,123,DEM,John Deatrich,107,78,27,2
+Schuylkill,Minersville 4th,State House,123,REP,Tim Twardzik,141,131,9,1
+Schuylkill,Minersville 4th,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Minersville 4th,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Minersville 4th,State House,123,,Undervotes,0,0,0,0
+Schuylkill,New Castle Twp.,Registered Voters,,,,219,,,
+Schuylkill,New Castle Twp.,Ballots Cast,,,,105,87,18,0
+Schuylkill,New Castle Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,New Castle Twp.,Governor,,DEM,Josh Shapiro,53,36,17,0
+Schuylkill,New Castle Twp.,Governor,,REP,Stacy Garrity,43,42,1,0
+Schuylkill,New Castle Twp.,Governor,,LIB,Ken Krawchuk,7,7,0,0
+Schuylkill,New Castle Twp.,Governor,,,Write-ins,0,0,0,0
+Schuylkill,New Castle Twp.,Governor,,,Overvotes,1,1,0,0
+Schuylkill,New Castle Twp.,Governor,,,Undervotes,1,1,0,0
+Schuylkill,New Castle Twp.,U.S. House,,DEM,Rachel Wallace,55,39,16,0
+Schuylkill,New Castle Twp.,U.S. House,,REP,Dan Meuser,48,46,2,0
+Schuylkill,New Castle Twp.,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,New Castle Twp.,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,New Castle Twp.,U.S. House,,,Undervotes,2,2,0,0
+Schuylkill,New Castle Twp.,State House,123,DEM,John Deatrich,50,36,14,0
+Schuylkill,New Castle Twp.,State House,123,REP,Tim Twardzik,55,51,4,0
+Schuylkill,New Castle Twp.,State House,123,,Write-ins,0,0,0,0
+Schuylkill,New Castle Twp.,State House,123,,Overvotes,0,0,0,0
+Schuylkill,New Castle Twp.,State House,123,,Undervotes,0,0,0,0
+Schuylkill,New Philadelphia,Registered Voters,,,,670,,,
+Schuylkill,New Philadelphia,Ballots Cast,,,,352,296,56,0
+Schuylkill,New Philadelphia,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,New Philadelphia,Governor,,DEM,Josh Shapiro,185,143,42,0
+Schuylkill,New Philadelphia,Governor,,REP,Stacy Garrity,152,139,13,0
+Schuylkill,New Philadelphia,Governor,,LIB,Ken Krawchuk,11,11,0,0
+Schuylkill,New Philadelphia,Governor,,,Write-ins,1,1,0,0
+Schuylkill,New Philadelphia,Governor,,,Overvotes,0,0,0,0
+Schuylkill,New Philadelphia,Governor,,,Undervotes,3,2,1,0
+Schuylkill,New Philadelphia,U.S. House,,DEM,Rachel Wallace,191,148,43,0
+Schuylkill,New Philadelphia,U.S. House,,REP,Dan Meuser,159,146,13,0
+Schuylkill,New Philadelphia,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,New Philadelphia,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,New Philadelphia,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,New Philadelphia,State House,123,DEM,John Deatrich,179,141,38,0
+Schuylkill,New Philadelphia,State House,123,REP,Tim Twardzik,169,151,18,0
+Schuylkill,New Philadelphia,State House,123,,Write-ins,1,1,0,0
+Schuylkill,New Philadelphia,State House,123,,Overvotes,1,1,0,0
+Schuylkill,New Philadelphia,State House,123,,Undervotes,2,2,0,0
+Schuylkill,Norwegian Twp. - Currans,Registered Voters,,,,1223,,,
+Schuylkill,Norwegian Twp. - Currans,Ballots Cast,,,,734,622,110,2
+Schuylkill,Norwegian Twp. - Currans,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Norwegian Twp. - Currans,Governor,,DEM,Josh Shapiro,356,269,86,1
+Schuylkill,Norwegian Twp. - Currans,Governor,,REP,Stacy Garrity,366,343,22,1
+Schuylkill,Norwegian Twp. - Currans,Governor,,LIB,Ken Krawchuk,8,7,1,0
+Schuylkill,Norwegian Twp. - Currans,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Norwegian Twp. - Currans,Governor,,,Overvotes,1,1,0,0
+Schuylkill,Norwegian Twp. - Currans,Governor,,,Undervotes,3,2,1,0
+Schuylkill,Norwegian Twp. - Currans,U.S. House,,DEM,Rachel Wallace,357,272,84,1
+Schuylkill,Norwegian Twp. - Currans,U.S. House,,REP,Dan Meuser,375,348,26,1
+Schuylkill,Norwegian Twp. - Currans,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Norwegian Twp. - Currans,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Norwegian Twp. - Currans,U.S. House,,,Undervotes,2,2,0,0
+Schuylkill,Norwegian Twp. - Currans,State House,123,DEM,John Deatrich,284,212,72,0
+Schuylkill,Norwegian Twp. - Currans,State House,123,REP,Tim Twardzik,448,408,38,2
+Schuylkill,Norwegian Twp. - Currans,State House,123,,Write-ins,1,1,0,0
+Schuylkill,Norwegian Twp. - Currans,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Norwegian Twp. - Currans,State House,123,,Undervotes,1,1,0,0
+Schuylkill,Norwegian Twp. - Marlin,Registered Voters,,,,588,,,
+Schuylkill,Norwegian Twp. - Marlin,Ballots Cast,,,,402,359,43,0
+Schuylkill,Norwegian Twp. - Marlin,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Norwegian Twp. - Marlin,Governor,,DEM,Josh Shapiro,184,161,23,0
+Schuylkill,Norwegian Twp. - Marlin,Governor,,REP,Stacy Garrity,209,191,18,0
+Schuylkill,Norwegian Twp. - Marlin,Governor,,LIB,Ken Krawchuk,5,4,1,0
+Schuylkill,Norwegian Twp. - Marlin,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Norwegian Twp. - Marlin,Governor,,,Overvotes,2,1,1,0
+Schuylkill,Norwegian Twp. - Marlin,Governor,,,Undervotes,2,2,0,0
+Schuylkill,Norwegian Twp. - Marlin,U.S. House,,DEM,Rachel Wallace,171,151,20,0
+Schuylkill,Norwegian Twp. - Marlin,U.S. House,,REP,Dan Meuser,230,208,22,0
+Schuylkill,Norwegian Twp. - Marlin,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Norwegian Twp. - Marlin,U.S. House,,,Overvotes,1,0,1,0
+Schuylkill,Norwegian Twp. - Marlin,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Norwegian Twp. - Marlin,State House,123,DEM,John Deatrich,129,116,13,0
+Schuylkill,Norwegian Twp. - Marlin,State House,123,REP,Tim Twardzik,271,241,30,0
+Schuylkill,Norwegian Twp. - Marlin,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Norwegian Twp. - Marlin,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Norwegian Twp. - Marlin,State House,123,,Undervotes,2,2,0,0
+Schuylkill,Palo Alto 1st,Registered Voters,,,,266,,,
+Schuylkill,Palo Alto 1st,Ballots Cast,,,,135,119,16,0
+Schuylkill,Palo Alto 1st,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Palo Alto 1st,Governor,,DEM,Josh Shapiro,63,50,13,0
+Schuylkill,Palo Alto 1st,Governor,,REP,Stacy Garrity,66,63,3,0
+Schuylkill,Palo Alto 1st,Governor,,LIB,Ken Krawchuk,4,4,0,0
+Schuylkill,Palo Alto 1st,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Palo Alto 1st,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Palo Alto 1st,Governor,,,Undervotes,2,2,0,0
+Schuylkill,Palo Alto 1st,U.S. House,,DEM,Rachel Wallace,63,52,11,0
+Schuylkill,Palo Alto 1st,U.S. House,,REP,Dan Meuser,70,65,5,0
+Schuylkill,Palo Alto 1st,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Palo Alto 1st,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Palo Alto 1st,U.S. House,,,Undervotes,2,2,0,0
+Schuylkill,Palo Alto 1st,State House,123,DEM,John Deatrich,68,56,12,0
+Schuylkill,Palo Alto 1st,State House,123,REP,Tim Twardzik,66,62,4,0
+Schuylkill,Palo Alto 1st,State House,123,,Write-ins,1,1,0,0
+Schuylkill,Palo Alto 1st,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Palo Alto 1st,State House,123,,Undervotes,0,0,0,0
+Schuylkill,Palo Alto 2nd,Registered Voters,,,,372,,,
+Schuylkill,Palo Alto 2nd,Ballots Cast,,,,192,160,29,3
+Schuylkill,Palo Alto 2nd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Palo Alto 2nd,Governor,,DEM,Josh Shapiro,100,77,22,1
+Schuylkill,Palo Alto 2nd,Governor,,REP,Stacy Garrity,86,81,5,0
+Schuylkill,Palo Alto 2nd,Governor,,LIB,Ken Krawchuk,3,1,0,2
+Schuylkill,Palo Alto 2nd,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Palo Alto 2nd,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Palo Alto 2nd,Governor,,,Undervotes,3,1,2,0
+Schuylkill,Palo Alto 2nd,U.S. House,,DEM,Rachel Wallace,102,77,22,3
+Schuylkill,Palo Alto 2nd,U.S. House,,REP,Dan Meuser,90,83,7,0
+Schuylkill,Palo Alto 2nd,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Palo Alto 2nd,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Palo Alto 2nd,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Palo Alto 2nd,State House,123,DEM,John Deatrich,103,78,22,3
+Schuylkill,Palo Alto 2nd,State House,123,REP,Tim Twardzik,87,81,6,0
+Schuylkill,Palo Alto 2nd,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Palo Alto 2nd,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Palo Alto 2nd,State House,123,,Undervotes,2,1,1,0
+Schuylkill,Port Carbon 1st,Registered Voters,,,,391,,,
+Schuylkill,Port Carbon 1st,Ballots Cast,,,,175,148,26,1
+Schuylkill,Port Carbon 1st,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Port Carbon 1st,Governor,,DEM,Josh Shapiro,84,61,22,1
+Schuylkill,Port Carbon 1st,Governor,,REP,Stacy Garrity,83,80,3,0
+Schuylkill,Port Carbon 1st,Governor,,LIB,Ken Krawchuk,5,5,0,0
+Schuylkill,Port Carbon 1st,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Port Carbon 1st,Governor,,,Overvotes,2,1,1,0
+Schuylkill,Port Carbon 1st,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Port Carbon 1st,U.S. House,,DEM,Rachel Wallace,89,66,22,1
+Schuylkill,Port Carbon 1st,U.S. House,,REP,Dan Meuser,86,82,4,0
+Schuylkill,Port Carbon 1st,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Port Carbon 1st,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Port Carbon 1st,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Port Carbon 1st,State House,123,DEM,John Deatrich,75,54,20,1
+Schuylkill,Port Carbon 1st,State House,123,REP,Tim Twardzik,99,93,6,0
+Schuylkill,Port Carbon 1st,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Port Carbon 1st,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Port Carbon 1st,State House,123,,Undervotes,1,1,0,0
+Schuylkill,Port Carbon 2nd,Registered Voters,,,,791,,,
+Schuylkill,Port Carbon 2nd,Ballots Cast,,,,428,345,80,3
+Schuylkill,Port Carbon 2nd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Port Carbon 2nd,Governor,,DEM,Josh Shapiro,200,136,62,2
+Schuylkill,Port Carbon 2nd,Governor,,REP,Stacy Garrity,212,196,16,0
+Schuylkill,Port Carbon 2nd,Governor,,LIB,Ken Krawchuk,12,9,2,1
+Schuylkill,Port Carbon 2nd,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Port Carbon 2nd,Governor,,,Overvotes,3,3,0,0
+Schuylkill,Port Carbon 2nd,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Port Carbon 2nd,U.S. House,,DEM,Rachel Wallace,193,135,56,2
+Schuylkill,Port Carbon 2nd,U.S. House,,REP,Dan Meuser,233,208,24,1
+Schuylkill,Port Carbon 2nd,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Port Carbon 2nd,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Port Carbon 2nd,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Port Carbon 2nd,State House,123,DEM,John Deatrich,173,123,50,0
+Schuylkill,Port Carbon 2nd,State House,123,REP,Tim Twardzik,255,222,30,3
+Schuylkill,Port Carbon 2nd,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Port Carbon 2nd,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Port Carbon 2nd,State House,123,,Undervotes,0,0,0,0
+Schuylkill,Reilly Twp.,Registered Voters,,,,435,,,
+Schuylkill,Reilly Twp.,Ballots Cast,,,,237,217,20,0
+Schuylkill,Reilly Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Reilly Twp.,Governor,,DEM,Josh Shapiro,70,59,11,0
+Schuylkill,Reilly Twp.,Governor,,REP,Stacy Garrity,159,150,9,0
+Schuylkill,Reilly Twp.,Governor,,LIB,Ken Krawchuk,4,4,0,0
+Schuylkill,Reilly Twp.,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Reilly Twp.,Governor,,,Overvotes,1,1,0,0
+Schuylkill,Reilly Twp.,Governor,,,Undervotes,3,3,0,0
+Schuylkill,Reilly Twp.,U.S. House,,DEM,Rachel Wallace,63,54,9,0
+Schuylkill,Reilly Twp.,U.S. House,,REP,Dan Meuser,170,160,10,0
+Schuylkill,Reilly Twp.,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Reilly Twp.,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Reilly Twp.,U.S. House,,,Undervotes,4,3,1,0
+Schuylkill,Reilly Twp.,State House,107,DEM,Ryan T. Coleman,51,42,9,0
+Schuylkill,Reilly Twp.,State House,107,REP,Joanne Stehr,184,174,10,0
+Schuylkill,Reilly Twp.,State House,107,,Write-ins,0,0,0,0
+Schuylkill,Reilly Twp.,State House,107,,Overvotes,0,0,0,0
+Schuylkill,Reilly Twp.,State House,107,,Undervotes,2,1,1,0
+Schuylkill,Ryan Twp.,Registered Voters,,,,1117,,,
+Schuylkill,Ryan Twp.,Ballots Cast,,,,666,574,91,1
+Schuylkill,Ryan Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Ryan Twp.,Governor,,DEM,Josh Shapiro,259,198,61,0
+Schuylkill,Ryan Twp.,Governor,,REP,Stacy Garrity,393,363,29,1
+Schuylkill,Ryan Twp.,Governor,,LIB,Ken Krawchuk,7,7,0,0
+Schuylkill,Ryan Twp.,Governor,,,Write-ins,4,4,0,0
+Schuylkill,Ryan Twp.,Governor,,,Overvotes,3,2,1,0
+Schuylkill,Ryan Twp.,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Ryan Twp.,U.S. House,,DEM,Rachel Wallace,207,154,53,0
+Schuylkill,Ryan Twp.,U.S. House,,REP,Dan Meuser,455,418,36,1
+Schuylkill,Ryan Twp.,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Ryan Twp.,U.S. House,,,Overvotes,1,0,1,0
+Schuylkill,Ryan Twp.,U.S. House,,,Undervotes,2,1,1,0
+Schuylkill,Ryan Twp.,State House,124,DEM,Tina Burns,192,145,47,0
+Schuylkill,Ryan Twp.,State House,124,REP,Jamie Barton,467,425,41,1
+Schuylkill,Ryan Twp.,State House,124,,Write-ins,2,2,0,0
+Schuylkill,Ryan Twp.,State House,124,,Overvotes,1,0,1,0
+Schuylkill,Ryan Twp.,State House,124,,Undervotes,4,2,2,0
+Schuylkill,St. Clair - Middle,Registered Voters,,,,529,,,
+Schuylkill,St. Clair - Middle,Ballots Cast,,,,238,183,55,0
+Schuylkill,St. Clair - Middle,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,St. Clair - Middle,Governor,,DEM,Josh Shapiro,137,99,38,0
+Schuylkill,St. Clair - Middle,Governor,,REP,Stacy Garrity,95,80,15,0
+Schuylkill,St. Clair - Middle,Governor,,LIB,Ken Krawchuk,3,3,0,0
+Schuylkill,St. Clair - Middle,Governor,,,Write-ins,0,0,0,0
+Schuylkill,St. Clair - Middle,Governor,,,Overvotes,3,1,2,0
+Schuylkill,St. Clair - Middle,Governor,,,Undervotes,0,0,0,0
+Schuylkill,St. Clair - Middle,U.S. House,,DEM,Rachel Wallace,147,106,41,0
+Schuylkill,St. Clair - Middle,U.S. House,,REP,Dan Meuser,89,75,14,0
+Schuylkill,St. Clair - Middle,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,St. Clair - Middle,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,St. Clair - Middle,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,St. Clair - Middle,State House,123,DEM,John Deatrich,128,92,36,0
+Schuylkill,St. Clair - Middle,State House,123,REP,Tim Twardzik,107,89,18,0
+Schuylkill,St. Clair - Middle,State House,123,,Write-ins,0,0,0,0
+Schuylkill,St. Clair - Middle,State House,123,,Overvotes,0,0,0,0
+Schuylkill,St. Clair - Middle,State House,123,,Undervotes,3,2,1,0
+Schuylkill,St. Clair - South,Registered Voters,,,,756,,,
+Schuylkill,St. Clair - South,Ballots Cast,,,,368,302,66,0
+Schuylkill,St. Clair - South,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,St. Clair - South,Governor,,DEM,Josh Shapiro,203,149,54,0
+Schuylkill,St. Clair - South,Governor,,REP,Stacy Garrity,159,149,10,0
+Schuylkill,St. Clair - South,Governor,,LIB,Ken Krawchuk,4,2,2,0
+Schuylkill,St. Clair - South,Governor,,,Write-ins,0,0,0,0
+Schuylkill,St. Clair - South,Governor,,,Overvotes,0,0,0,0
+Schuylkill,St. Clair - South,Governor,,,Undervotes,2,2,0,0
+Schuylkill,St. Clair - South,U.S. House,,DEM,Rachel Wallace,200,150,50,0
+Schuylkill,St. Clair - South,U.S. House,,REP,Dan Meuser,167,151,16,0
+Schuylkill,St. Clair - South,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,St. Clair - South,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,St. Clair - South,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,St. Clair - South,State House,123,DEM,John Deatrich,174,128,46,0
+Schuylkill,St. Clair - South,State House,123,REP,Tim Twardzik,193,173,20,0
+Schuylkill,St. Clair - South,State House,123,,Write-ins,1,1,0,0
+Schuylkill,St. Clair - South,State House,123,,Overvotes,0,0,0,0
+Schuylkill,St. Clair - South,State House,123,,Undervotes,0,0,0,0
+Schuylkill,St. Clair - North,Registered Voters,,,,592,,,
+Schuylkill,St. Clair - North,Ballots Cast,,,,308,247,61,0
+Schuylkill,St. Clair - North,Ballots Cast Blank,,,,1,0,1,0
+Schuylkill,St. Clair - North,Governor,,DEM,Josh Shapiro,160,112,48,0
+Schuylkill,St. Clair - North,Governor,,REP,Stacy Garrity,139,129,10,0
+Schuylkill,St. Clair - North,Governor,,LIB,Ken Krawchuk,6,5,1,0
+Schuylkill,St. Clair - North,Governor,,,Write-ins,0,0,0,0
+Schuylkill,St. Clair - North,Governor,,,Overvotes,0,0,0,0
+Schuylkill,St. Clair - North,Governor,,,Undervotes,3,1,2,0
+Schuylkill,St. Clair - North,U.S. House,,DEM,Rachel Wallace,165,121,44,0
+Schuylkill,St. Clair - North,U.S. House,,REP,Dan Meuser,142,126,16,0
+Schuylkill,St. Clair - North,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,St. Clair - North,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,St. Clair - North,U.S. House,,,Undervotes,1,0,1,0
+Schuylkill,St. Clair - North,State House,123,DEM,John Deatrich,132,95,37,0
+Schuylkill,St. Clair - North,State House,123,REP,Tim Twardzik,173,152,21,0
+Schuylkill,St. Clair - North,State House,123,,Write-ins,0,0,0,0
+Schuylkill,St. Clair - North,State House,123,,Overvotes,0,0,0,0
+Schuylkill,St. Clair - North,State House,123,,Undervotes,3,0,3,0
+Schuylkill,Shenandoah 1st,Registered Voters,,,,139,,,
+Schuylkill,Shenandoah 1st,Ballots Cast,,,,64,54,10,0
+Schuylkill,Shenandoah 1st,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Shenandoah 1st,Governor,,DEM,Josh Shapiro,26,19,7,0
+Schuylkill,Shenandoah 1st,Governor,,REP,Stacy Garrity,36,33,3,0
+Schuylkill,Shenandoah 1st,Governor,,LIB,Ken Krawchuk,2,2,0,0
+Schuylkill,Shenandoah 1st,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Shenandoah 1st,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Shenandoah 1st,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Shenandoah 1st,U.S. House,,DEM,Rachel Wallace,22,17,5,0
+Schuylkill,Shenandoah 1st,U.S. House,,REP,Dan Meuser,41,37,4,0
+Schuylkill,Shenandoah 1st,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Shenandoah 1st,U.S. House,,,Overvotes,1,0,1,0
+Schuylkill,Shenandoah 1st,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Shenandoah 1st,State House,116,REP,Dane Watro,55,46,9,0
+Schuylkill,Shenandoah 1st,State House,116,,Write-ins,3,3,0,0
+Schuylkill,Shenandoah 1st,State House,116,,Overvotes,0,0,0,0
+Schuylkill,Shenandoah 1st,State House,116,,Undervotes,6,5,1,0
+Schuylkill,Shenandoah 2nd,Registered Voters,,,,380,,,
+Schuylkill,Shenandoah 2nd,Ballots Cast,,,,131,111,19,1
+Schuylkill,Shenandoah 2nd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Shenandoah 2nd,Governor,,DEM,Josh Shapiro,64,53,10,1
+Schuylkill,Shenandoah 2nd,Governor,,REP,Stacy Garrity,56,50,6,0
+Schuylkill,Shenandoah 2nd,Governor,,LIB,Ken Krawchuk,3,2,1,0
+Schuylkill,Shenandoah 2nd,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Shenandoah 2nd,Governor,,,Overvotes,5,4,1,0
+Schuylkill,Shenandoah 2nd,Governor,,,Undervotes,2,1,1,0
+Schuylkill,Shenandoah 2nd,U.S. House,,DEM,Rachel Wallace,60,51,8,1
+Schuylkill,Shenandoah 2nd,U.S. House,,REP,Dan Meuser,67,56,11,0
+Schuylkill,Shenandoah 2nd,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Shenandoah 2nd,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Shenandoah 2nd,U.S. House,,,Undervotes,3,3,0,0
+Schuylkill,Shenandoah 2nd,State House,116,REP,Dane Watro,86,75,11,0
+Schuylkill,Shenandoah 2nd,State House,116,,Write-ins,5,4,1,0
+Schuylkill,Shenandoah 2nd,State House,116,,Overvotes,0,0,0,0
+Schuylkill,Shenandoah 2nd,State House,116,,Undervotes,40,32,7,1
+Schuylkill,Shenandoah 3rd,Registered Voters,,,,699,,,
+Schuylkill,Shenandoah 3rd,Ballots Cast,,,,255,213,41,1
+Schuylkill,Shenandoah 3rd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Shenandoah 3rd,Governor,,DEM,Josh Shapiro,137,107,29,1
+Schuylkill,Shenandoah 3rd,Governor,,REP,Stacy Garrity,104,94,10,0
+Schuylkill,Shenandoah 3rd,Governor,,LIB,Ken Krawchuk,5,5,0,0
+Schuylkill,Shenandoah 3rd,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Shenandoah 3rd,Governor,,,Overvotes,6,5,1,0
+Schuylkill,Shenandoah 3rd,Governor,,,Undervotes,2,1,1,0
+Schuylkill,Shenandoah 3rd,U.S. House,,DEM,Rachel Wallace,120,95,24,1
+Schuylkill,Shenandoah 3rd,U.S. House,,REP,Dan Meuser,134,117,17,0
+Schuylkill,Shenandoah 3rd,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Shenandoah 3rd,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Shenandoah 3rd,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Shenandoah 3rd,State House,116,REP,Dane Watro,189,161,28,0
+Schuylkill,Shenandoah 3rd,State House,116,,Write-ins,19,16,3,0
+Schuylkill,Shenandoah 3rd,State House,116,,Overvotes,0,0,0,0
+Schuylkill,Shenandoah 3rd,State House,116,,Undervotes,47,36,10,1
+Schuylkill,Shenandoah 4th,Registered Voters,,,,400,,,
+Schuylkill,Shenandoah 4th,Ballots Cast,,,,143,125,18,0
+Schuylkill,Shenandoah 4th,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Shenandoah 4th,Governor,,DEM,Josh Shapiro,81,67,14,0
+Schuylkill,Shenandoah 4th,Governor,,REP,Stacy Garrity,58,54,4,0
+Schuylkill,Shenandoah 4th,Governor,,LIB,Ken Krawchuk,2,2,0,0
+Schuylkill,Shenandoah 4th,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Shenandoah 4th,Governor,,,Overvotes,1,1,0,0
+Schuylkill,Shenandoah 4th,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Shenandoah 4th,U.S. House,,DEM,Rachel Wallace,80,63,17,0
+Schuylkill,Shenandoah 4th,U.S. House,,REP,Dan Meuser,62,61,1,0
+Schuylkill,Shenandoah 4th,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Shenandoah 4th,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Shenandoah 4th,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Shenandoah 4th,State House,116,REP,Dane Watro,103,93,10,0
+Schuylkill,Shenandoah 4th,State House,116,,Write-ins,11,11,0,0
+Schuylkill,Shenandoah 4th,State House,116,,Overvotes,0,0,0,0
+Schuylkill,Shenandoah 4th,State House,116,,Undervotes,29,21,8,0
+Schuylkill,Shenandoah 5th,Registered Voters,,,,382,,,
+Schuylkill,Shenandoah 5th,Ballots Cast,,,,149,118,31,0
+Schuylkill,Shenandoah 5th,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Shenandoah 5th,Governor,,DEM,Josh Shapiro,75,54,21,0
+Schuylkill,Shenandoah 5th,Governor,,REP,Stacy Garrity,66,59,7,0
+Schuylkill,Shenandoah 5th,Governor,,LIB,Ken Krawchuk,4,2,2,0
+Schuylkill,Shenandoah 5th,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Shenandoah 5th,Governor,,,Overvotes,3,3,0,0
+Schuylkill,Shenandoah 5th,Governor,,,Undervotes,1,0,1,0
+Schuylkill,Shenandoah 5th,U.S. House,,DEM,Rachel Wallace,71,53,18,0
+Schuylkill,Shenandoah 5th,U.S. House,,REP,Dan Meuser,77,65,12,0
+Schuylkill,Shenandoah 5th,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Shenandoah 5th,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Shenandoah 5th,U.S. House,,,Undervotes,1,0,1,0
+Schuylkill,Shenandoah 5th,State House,116,REP,Dane Watro,111,92,19,0
+Schuylkill,Shenandoah 5th,State House,116,,Write-ins,4,3,1,0
+Schuylkill,Shenandoah 5th,State House,116,,Overvotes,0,0,0,0
+Schuylkill,Shenandoah 5th,State House,116,,Undervotes,34,23,11,0
+Schuylkill,Shenandoah 6th,Registered Voters,,,,140,,,
+Schuylkill,Shenandoah 6th,Ballots Cast,,,,59,44,15,0
+Schuylkill,Shenandoah 6th,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Shenandoah 6th,Governor,,DEM,Josh Shapiro,23,15,8,0
+Schuylkill,Shenandoah 6th,Governor,,REP,Stacy Garrity,34,28,6,0
+Schuylkill,Shenandoah 6th,Governor,,LIB,Ken Krawchuk,1,0,1,0
+Schuylkill,Shenandoah 6th,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Shenandoah 6th,Governor,,,Overvotes,1,1,0,0
+Schuylkill,Shenandoah 6th,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Shenandoah 6th,U.S. House,,DEM,Rachel Wallace,23,18,5,0
+Schuylkill,Shenandoah 6th,U.S. House,,REP,Dan Meuser,35,26,9,0
+Schuylkill,Shenandoah 6th,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Shenandoah 6th,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Shenandoah 6th,U.S. House,,,Undervotes,1,0,1,0
+Schuylkill,Shenandoah 6th,State House,116,REP,Dane Watro,45,33,12,0
+Schuylkill,Shenandoah 6th,State House,116,,Write-ins,3,3,0,0
+Schuylkill,Shenandoah 6th,State House,116,,Overvotes,0,0,0,0
+Schuylkill,Shenandoah 6th,State House,116,,Undervotes,11,8,3,0
+Schuylkill,West Mahanoy Twp. - Altamont,Registered Voters,,,,566,,,
+Schuylkill,West Mahanoy Twp. - Altamont,Ballots Cast,,,,306,260,45,1
+Schuylkill,West Mahanoy Twp. - Altamont,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,West Mahanoy Twp. - Altamont,Governor,,DEM,Josh Shapiro,107,78,29,0
+Schuylkill,West Mahanoy Twp. - Altamont,Governor,,REP,Stacy Garrity,192,176,15,1
+Schuylkill,West Mahanoy Twp. - Altamont,Governor,,LIB,Ken Krawchuk,7,6,1,0
+Schuylkill,West Mahanoy Twp. - Altamont,Governor,,,Write-ins,0,0,0,0
+Schuylkill,West Mahanoy Twp. - Altamont,Governor,,,Overvotes,0,0,0,0
+Schuylkill,West Mahanoy Twp. - Altamont,Governor,,,Undervotes,0,0,0,0
+Schuylkill,West Mahanoy Twp. - Altamont,U.S. House,,DEM,Rachel Wallace,95,67,27,1
+Schuylkill,West Mahanoy Twp. - Altamont,U.S. House,,REP,Dan Meuser,210,192,18,0
+Schuylkill,West Mahanoy Twp. - Altamont,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,West Mahanoy Twp. - Altamont,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,West Mahanoy Twp. - Altamont,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,West Mahanoy Twp. - Altamont,State House,123,DEM,John Deatrich,72,45,26,1
+Schuylkill,West Mahanoy Twp. - Altamont,State House,123,REP,Tim Twardzik,233,214,19,0
+Schuylkill,West Mahanoy Twp. - Altamont,State House,123,,Write-ins,0,0,0,0
+Schuylkill,West Mahanoy Twp. - Altamont,State House,123,,Overvotes,0,0,0,0
+Schuylkill,West Mahanoy Twp. - Altamont,State House,123,,Undervotes,1,1,0,0
+Schuylkill,West Mahanoy Twp. 2nd,Registered Voters,,,,876,,,
+Schuylkill,West Mahanoy Twp. 2nd,Ballots Cast,,,,459,359,98,2
+Schuylkill,West Mahanoy Twp. 2nd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,West Mahanoy Twp. 2nd,Governor,,DEM,Josh Shapiro,209,145,63,1
+Schuylkill,West Mahanoy Twp. 2nd,Governor,,REP,Stacy Garrity,231,201,29,1
+Schuylkill,West Mahanoy Twp. 2nd,Governor,,LIB,Ken Krawchuk,10,7,3,0
+Schuylkill,West Mahanoy Twp. 2nd,Governor,,,Write-ins,1,1,0,0
+Schuylkill,West Mahanoy Twp. 2nd,Governor,,,Overvotes,5,3,2,0
+Schuylkill,West Mahanoy Twp. 2nd,Governor,,,Undervotes,3,2,1,0
+Schuylkill,West Mahanoy Twp. 2nd,U.S. House,,DEM,Rachel Wallace,184,127,56,1
+Schuylkill,West Mahanoy Twp. 2nd,U.S. House,,REP,Dan Meuser,270,228,41,1
+Schuylkill,West Mahanoy Twp. 2nd,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,West Mahanoy Twp. 2nd,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,West Mahanoy Twp. 2nd,U.S. House,,,Undervotes,4,3,1,0
+Schuylkill,West Mahanoy Twp. 2nd,State House,123,DEM,John Deatrich,135,92,42,1
+Schuylkill,West Mahanoy Twp. 2nd,State House,123,REP,Tim Twardzik,317,264,53,0
+Schuylkill,West Mahanoy Twp. 2nd,State House,123,,Write-ins,1,1,0,0
+Schuylkill,West Mahanoy Twp. 2nd,State House,123,,Overvotes,0,0,0,0
+Schuylkill,West Mahanoy Twp. 2nd,State House,123,,Undervotes,6,2,3,1
+Schuylkill,West Mahanoy Twp. 1st,Registered Voters,,,,294,,,
+Schuylkill,West Mahanoy Twp. 1st,Ballots Cast,,,,122,103,18,1
+Schuylkill,West Mahanoy Twp. 1st,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,West Mahanoy Twp. 1st,Governor,,DEM,Josh Shapiro,55,41,14,0
+Schuylkill,West Mahanoy Twp. 1st,Governor,,REP,Stacy Garrity,63,58,4,1
+Schuylkill,West Mahanoy Twp. 1st,Governor,,LIB,Ken Krawchuk,2,2,0,0
+Schuylkill,West Mahanoy Twp. 1st,Governor,,,Write-ins,0,0,0,0
+Schuylkill,West Mahanoy Twp. 1st,Governor,,,Overvotes,2,2,0,0
+Schuylkill,West Mahanoy Twp. 1st,Governor,,,Undervotes,0,0,0,0
+Schuylkill,West Mahanoy Twp. 1st,U.S. House,,DEM,Rachel Wallace,44,37,7,0
+Schuylkill,West Mahanoy Twp. 1st,U.S. House,,REP,Dan Meuser,77,66,10,1
+Schuylkill,West Mahanoy Twp. 1st,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,West Mahanoy Twp. 1st,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,West Mahanoy Twp. 1st,U.S. House,,,Undervotes,1,0,1,0
+Schuylkill,West Mahanoy Twp. 1st,State House,123,DEM,John Deatrich,34,27,7,0
+Schuylkill,West Mahanoy Twp. 1st,State House,123,REP,Tim Twardzik,85,74,10,1
+Schuylkill,West Mahanoy Twp. 1st,State House,123,,Write-ins,0,0,0,0
+Schuylkill,West Mahanoy Twp. 1st,State House,123,,Overvotes,0,0,0,0
+Schuylkill,West Mahanoy Twp. 1st,State House,123,,Undervotes,3,2,1,0
+Schuylkill,Auburn,Registered Voters,,,,493,,,
+Schuylkill,Auburn,Ballots Cast,,,,251,227,24,0
+Schuylkill,Auburn,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Auburn,Governor,,DEM,Josh Shapiro,92,73,19,0
+Schuylkill,Auburn,Governor,,REP,Stacy Garrity,152,148,4,0
+Schuylkill,Auburn,Governor,,LIB,Ken Krawchuk,6,5,1,0
+Schuylkill,Auburn,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Auburn,Governor,,,Overvotes,1,1,0,0
+Schuylkill,Auburn,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Auburn,U.S. House,,DEM,Rachel Wallace,93,75,18,0
+Schuylkill,Auburn,U.S. House,,REP,Dan Meuser,157,151,6,0
+Schuylkill,Auburn,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Auburn,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Auburn,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Auburn,State House,124,DEM,Tina Burns,85,69,16,0
+Schuylkill,Auburn,State House,124,REP,Jamie Barton,165,157,8,0
+Schuylkill,Auburn,State House,124,,Write-ins,1,1,0,0
+Schuylkill,Auburn,State House,124,,Overvotes,0,0,0,0
+Schuylkill,Auburn,State House,124,,Undervotes,0,0,0,0
+Schuylkill,Coaldale - East,Registered Voters,,,,737,,,
+Schuylkill,Coaldale - East,Ballots Cast,,,,309,247,59,3
+Schuylkill,Coaldale - East,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Coaldale - East,Governor,,DEM,Josh Shapiro,150,107,42,1
+Schuylkill,Coaldale - East,Governor,,REP,Stacy Garrity,147,132,13,2
+Schuylkill,Coaldale - East,Governor,,LIB,Ken Krawchuk,7,4,3,0
+Schuylkill,Coaldale - East,Governor,,,Write-ins,2,2,0,0
+Schuylkill,Coaldale - East,Governor,,,Overvotes,1,0,1,0
+Schuylkill,Coaldale - East,Governor,,,Undervotes,2,2,0,0
+Schuylkill,Coaldale - East,U.S. House,,DEM,Rachel Wallace,133,95,37,1
+Schuylkill,Coaldale - East,U.S. House,,REP,Dan Meuser,174,151,21,2
+Schuylkill,Coaldale - East,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Coaldale - East,U.S. House,,,Overvotes,1,0,1,0
+Schuylkill,Coaldale - East,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Coaldale - East,State House,124,DEM,Tina Burns,136,97,38,1
+Schuylkill,Coaldale - East,State House,124,REP,Jamie Barton,170,148,20,2
+Schuylkill,Coaldale - East,State House,124,,Write-ins,1,1,0,0
+Schuylkill,Coaldale - East,State House,124,,Overvotes,1,0,1,0
+Schuylkill,Coaldale - East,State House,124,,Undervotes,1,1,0,0
+Schuylkill,Coaldale - West,Registered Voters,,,,726,,,
+Schuylkill,Coaldale - West,Ballots Cast,,,,314,254,60,0
+Schuylkill,Coaldale - West,Ballots Cast Blank,,,,1,0,1,0
+Schuylkill,Coaldale - West,Governor,,DEM,Josh Shapiro,134,91,43,0
+Schuylkill,Coaldale - West,Governor,,REP,Stacy Garrity,168,154,14,0
+Schuylkill,Coaldale - West,Governor,,LIB,Ken Krawchuk,6,5,1,0
+Schuylkill,Coaldale - West,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Coaldale - West,Governor,,,Overvotes,4,4,0,0
+Schuylkill,Coaldale - West,Governor,,,Undervotes,2,0,2,0
+Schuylkill,Coaldale - West,U.S. House,,DEM,Rachel Wallace,125,83,42,0
+Schuylkill,Coaldale - West,U.S. House,,REP,Dan Meuser,187,170,17,0
+Schuylkill,Coaldale - West,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Coaldale - West,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Coaldale - West,U.S. House,,,Undervotes,2,1,1,0
+Schuylkill,Coaldale - West,State House,124,DEM,Tina Burns,116,77,39,0
+Schuylkill,Coaldale - West,State House,124,REP,Jamie Barton,196,177,19,0
+Schuylkill,Coaldale - West,State House,124,,Write-ins,0,0,0,0
+Schuylkill,Coaldale - West,State House,124,,Overvotes,0,0,0,0
+Schuylkill,Coaldale - West,State House,124,,Undervotes,2,0,2,0
+Schuylkill,Deer Lake,Registered Voters,,,,536,,,
+Schuylkill,Deer Lake,Ballots Cast,,,,338,298,40,0
+Schuylkill,Deer Lake,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Deer Lake,Governor,,DEM,Josh Shapiro,141,112,29,0
+Schuylkill,Deer Lake,Governor,,REP,Stacy Garrity,190,180,10,0
+Schuylkill,Deer Lake,Governor,,LIB,Ken Krawchuk,6,5,1,0
+Schuylkill,Deer Lake,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Deer Lake,Governor,,,Overvotes,1,1,0,0
+Schuylkill,Deer Lake,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Deer Lake,U.S. House,,DEM,Rachel Wallace,136,112,24,0
+Schuylkill,Deer Lake,U.S. House,,REP,Dan Meuser,199,185,14,0
+Schuylkill,Deer Lake,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Deer Lake,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Deer Lake,U.S. House,,,Undervotes,3,1,2,0
+Schuylkill,Deer Lake,State House,124,DEM,Tina Burns,124,99,25,0
+Schuylkill,Deer Lake,State House,124,REP,Jamie Barton,211,198,13,0
+Schuylkill,Deer Lake,State House,124,,Write-ins,0,0,0,0
+Schuylkill,Deer Lake,State House,124,,Overvotes,0,0,0,0
+Schuylkill,Deer Lake,State House,124,,Undervotes,3,1,2,0
+Schuylkill,East Brunswick Twp.,Registered Voters,,,,1374,,,
+Schuylkill,East Brunswick Twp.,Ballots Cast,,,,845,724,121,0
+Schuylkill,East Brunswick Twp.,Ballots Cast Blank,,,,1,0,1,0
+Schuylkill,East Brunswick Twp.,Governor,,DEM,Josh Shapiro,283,206,77,0
+Schuylkill,East Brunswick Twp.,Governor,,REP,Stacy Garrity,546,508,38,0
+Schuylkill,East Brunswick Twp.,Governor,,LIB,Ken Krawchuk,11,9,2,0
+Schuylkill,East Brunswick Twp.,Governor,,,Write-ins,0,0,0,0
+Schuylkill,East Brunswick Twp.,Governor,,,Overvotes,0,0,0,0
+Schuylkill,East Brunswick Twp.,Governor,,,Undervotes,5,1,4,0
+Schuylkill,East Brunswick Twp.,U.S. House,,DEM,Rachel Wallace,258,191,67,0
+Schuylkill,East Brunswick Twp.,U.S. House,,REP,Dan Meuser,584,531,53,0
+Schuylkill,East Brunswick Twp.,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,East Brunswick Twp.,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,East Brunswick Twp.,U.S. House,,,Undervotes,3,2,1,0
+Schuylkill,East Brunswick Twp.,State House,124,DEM,Tina Burns,207,149,58,0
+Schuylkill,East Brunswick Twp.,State House,124,REP,Jamie Barton,634,573,61,0
+Schuylkill,East Brunswick Twp.,State House,124,,Write-ins,0,0,0,0
+Schuylkill,East Brunswick Twp.,State House,124,,Overvotes,1,1,0,0
+Schuylkill,East Brunswick Twp.,State House,124,,Undervotes,3,1,2,0
+Schuylkill,East Union Twp.,Registered Voters,,,,1345,,,
+Schuylkill,East Union Twp.,Ballots Cast,,,,722,588,133,1
+Schuylkill,East Union Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,East Union Twp.,Governor,,DEM,Josh Shapiro,247,171,75,1
+Schuylkill,East Union Twp.,Governor,,REP,Stacy Garrity,458,402,56,0
+Schuylkill,East Union Twp.,Governor,,LIB,Ken Krawchuk,10,9,1,0
+Schuylkill,East Union Twp.,Governor,,,Write-ins,3,2,1,0
+Schuylkill,East Union Twp.,Governor,,,Overvotes,3,3,0,0
+Schuylkill,East Union Twp.,Governor,,,Undervotes,1,1,0,0
+Schuylkill,East Union Twp.,U.S. House,,DEM,Rachel Wallace,227,163,63,1
+Schuylkill,East Union Twp.,U.S. House,,REP,Dan Meuser,490,421,69,0
+Schuylkill,East Union Twp.,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,East Union Twp.,U.S. House,,,Overvotes,1,0,1,0
+Schuylkill,East Union Twp.,U.S. House,,,Undervotes,3,3,0,0
+Schuylkill,East Union Twp.,State House,116,REP,Dane Watro,590,506,84,0
+Schuylkill,East Union Twp.,State House,116,,Write-ins,26,18,8,0
+Schuylkill,East Union Twp.,State House,116,,Overvotes,0,0,0,0
+Schuylkill,East Union Twp.,State House,116,,Undervotes,106,64,41,1
+Schuylkill,Kline Twp.,Registered Voters,,,,1029,,,
+Schuylkill,Kline Twp.,Ballots Cast,,,,564,490,73,1
+Schuylkill,Kline Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Kline Twp.,Governor,,DEM,Josh Shapiro,210,163,47,0
+Schuylkill,Kline Twp.,Governor,,REP,Stacy Garrity,329,307,22,0
+Schuylkill,Kline Twp.,Governor,,LIB,Ken Krawchuk,13,10,3,0
+Schuylkill,Kline Twp.,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Kline Twp.,Governor,,,Overvotes,6,6,0,0
+Schuylkill,Kline Twp.,Governor,,,Undervotes,5,3,1,1
+Schuylkill,Kline Twp.,U.S. House,,DEM,Rachel Wallace,199,154,44,1
+Schuylkill,Kline Twp.,U.S. House,,REP,Dan Meuser,360,333,27,0
+Schuylkill,Kline Twp.,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Kline Twp.,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Kline Twp.,U.S. House,,,Undervotes,5,3,2,0
+Schuylkill,Kline Twp.,State House,116,REP,Dane Watro,479,423,56,0
+Schuylkill,Kline Twp.,State House,116,,Write-ins,24,21,3,0
+Schuylkill,Kline Twp.,State House,116,,Overvotes,0,0,0,0
+Schuylkill,Kline Twp.,State House,116,,Undervotes,61,46,14,1
+Schuylkill,Landingville,Registered Voters,,,,117,,,
+Schuylkill,Landingville,Ballots Cast,,,,62,55,7,0
+Schuylkill,Landingville,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Landingville,Governor,,DEM,Josh Shapiro,19,13,6,0
+Schuylkill,Landingville,Governor,,REP,Stacy Garrity,43,42,1,0
+Schuylkill,Landingville,Governor,,LIB,Ken Krawchuk,0,0,0,0
+Schuylkill,Landingville,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Landingville,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Landingville,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Landingville,U.S. House,,DEM,Rachel Wallace,24,18,6,0
+Schuylkill,Landingville,U.S. House,,REP,Dan Meuser,38,37,1,0
+Schuylkill,Landingville,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Landingville,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Landingville,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Landingville,State House,124,DEM,Tina Burns,19,13,6,0
+Schuylkill,Landingville,State House,124,REP,Jamie Barton,43,42,1,0
+Schuylkill,Landingville,State House,124,,Write-ins,0,0,0,0
+Schuylkill,Landingville,State House,124,,Overvotes,0,0,0,0
+Schuylkill,Landingville,State House,124,,Undervotes,0,0,0,0
+Schuylkill,McAdoo 1st,Registered Voters,,,,641,,,
+Schuylkill,McAdoo 1st,Ballots Cast,,,,238,193,43,2
+Schuylkill,McAdoo 1st,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,McAdoo 1st,Governor,,DEM,Josh Shapiro,107,82,23,2
+Schuylkill,McAdoo 1st,Governor,,REP,Stacy Garrity,124,105,19,0
+Schuylkill,McAdoo 1st,Governor,,LIB,Ken Krawchuk,3,2,1,0
+Schuylkill,McAdoo 1st,Governor,,,Write-ins,0,0,0,0
+Schuylkill,McAdoo 1st,Governor,,,Overvotes,3,3,0,0
+Schuylkill,McAdoo 1st,Governor,,,Undervotes,1,1,0,0
+Schuylkill,McAdoo 1st,U.S. House,,DEM,Rachel Wallace,99,75,22,2
+Schuylkill,McAdoo 1st,U.S. House,,REP,Dan Meuser,138,117,21,0
+Schuylkill,McAdoo 1st,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,McAdoo 1st,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,McAdoo 1st,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,McAdoo 1st,State House,116,REP,Dane Watro,201,163,38,0
+Schuylkill,McAdoo 1st,State House,116,,Write-ins,9,8,0,1
+Schuylkill,McAdoo 1st,State House,116,,Overvotes,0,0,0,0
+Schuylkill,McAdoo 1st,State House,116,,Undervotes,28,22,5,1
+Schuylkill,McAdoo 2nd,Registered Voters,,,,771,,,
+Schuylkill,McAdoo 2nd,Ballots Cast,,,,308,256,51,1
+Schuylkill,McAdoo 2nd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,McAdoo 2nd,Governor,,DEM,Josh Shapiro,138,102,36,0
+Schuylkill,McAdoo 2nd,Governor,,REP,Stacy Garrity,159,146,12,1
+Schuylkill,McAdoo 2nd,Governor,,LIB,Ken Krawchuk,3,3,0,0
+Schuylkill,McAdoo 2nd,Governor,,,Write-ins,1,1,0,0
+Schuylkill,McAdoo 2nd,Governor,,,Overvotes,2,2,0,0
+Schuylkill,McAdoo 2nd,Governor,,,Undervotes,5,2,3,0
+Schuylkill,McAdoo 2nd,U.S. House,,DEM,Rachel Wallace,127,98,29,0
+Schuylkill,McAdoo 2nd,U.S. House,,REP,Dan Meuser,175,155,19,1
+Schuylkill,McAdoo 2nd,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,McAdoo 2nd,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,McAdoo 2nd,U.S. House,,,Undervotes,5,2,3,0
+Schuylkill,McAdoo 2nd,State House,116,REP,Dane Watro,251,209,41,1
+Schuylkill,McAdoo 2nd,State House,116,,Write-ins,17,13,4,0
+Schuylkill,McAdoo 2nd,State House,116,,Overvotes,0,0,0,0
+Schuylkill,McAdoo 2nd,State House,116,,Undervotes,40,34,6,0
+Schuylkill,New Ringgold,Registered Voters,,,,177,,,
+Schuylkill,New Ringgold,Ballots Cast,,,,89,84,5,0
+Schuylkill,New Ringgold,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,New Ringgold,Governor,,DEM,Josh Shapiro,31,26,5,0
+Schuylkill,New Ringgold,Governor,,REP,Stacy Garrity,57,57,0,0
+Schuylkill,New Ringgold,Governor,,LIB,Ken Krawchuk,1,1,0,0
+Schuylkill,New Ringgold,Governor,,,Write-ins,0,0,0,0
+Schuylkill,New Ringgold,Governor,,,Overvotes,0,0,0,0
+Schuylkill,New Ringgold,Governor,,,Undervotes,0,0,0,0
+Schuylkill,New Ringgold,U.S. House,,DEM,Rachel Wallace,26,23,3,0
+Schuylkill,New Ringgold,U.S. House,,REP,Dan Meuser,63,61,2,0
+Schuylkill,New Ringgold,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,New Ringgold,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,New Ringgold,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,New Ringgold,State House,124,DEM,Tina Burns,24,21,3,0
+Schuylkill,New Ringgold,State House,124,REP,Jamie Barton,65,63,2,0
+Schuylkill,New Ringgold,State House,124,,Write-ins,0,0,0,0
+Schuylkill,New Ringgold,State House,124,,Overvotes,0,0,0,0
+Schuylkill,New Ringgold,State House,124,,Undervotes,0,0,0,0
+Schuylkill,North Union Twp.,Registered Voters,,,,1028,,,
+Schuylkill,North Union Twp.,Ballots Cast,,,,558,473,82,3
+Schuylkill,North Union Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,North Union Twp.,Governor,,DEM,Josh Shapiro,188,133,53,2
+Schuylkill,North Union Twp.,Governor,,REP,Stacy Garrity,359,331,28,0
+Schuylkill,North Union Twp.,Governor,,LIB,Ken Krawchuk,9,8,1,0
+Schuylkill,North Union Twp.,Governor,,,Write-ins,0,0,0,0
+Schuylkill,North Union Twp.,Governor,,,Overvotes,2,1,0,1
+Schuylkill,North Union Twp.,Governor,,,Undervotes,0,0,0,0
+Schuylkill,North Union Twp.,U.S. House,,DEM,Rachel Wallace,171,117,52,2
+Schuylkill,North Union Twp.,U.S. House,,REP,Dan Meuser,385,354,30,1
+Schuylkill,North Union Twp.,U.S. House,,,Write-ins,2,2,0,0
+Schuylkill,North Union Twp.,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,North Union Twp.,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,North Union Twp.,State House,116,REP,Dane Watro,464,413,48,3
+Schuylkill,North Union Twp.,State House,116,,Write-ins,25,19,6,0
+Schuylkill,North Union Twp.,State House,116,,Overvotes,0,0,0,0
+Schuylkill,North Union Twp.,State House,116,,Undervotes,69,41,28,0
+Schuylkill,Port Clinton,Registered Voters,,,,181,,,
+Schuylkill,Port Clinton,Ballots Cast,,,,94,86,8,0
+Schuylkill,Port Clinton,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Port Clinton,Governor,,DEM,Josh Shapiro,35,29,6,0
+Schuylkill,Port Clinton,Governor,,REP,Stacy Garrity,56,54,2,0
+Schuylkill,Port Clinton,Governor,,LIB,Ken Krawchuk,3,3,0,0
+Schuylkill,Port Clinton,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Port Clinton,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Port Clinton,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Port Clinton,U.S. House,,DEM,Rachel Wallace,33,29,4,0
+Schuylkill,Port Clinton,U.S. House,,REP,Dan Meuser,59,55,4,0
+Schuylkill,Port Clinton,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Port Clinton,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Port Clinton,U.S. House,,,Undervotes,2,2,0,0
+Schuylkill,Port Clinton,State House,124,DEM,Tina Burns,33,29,4,0
+Schuylkill,Port Clinton,State House,124,REP,Jamie Barton,60,56,4,0
+Schuylkill,Port Clinton,State House,124,,Write-ins,0,0,0,0
+Schuylkill,Port Clinton,State House,124,,Overvotes,0,0,0,0
+Schuylkill,Port Clinton,State House,124,,Undervotes,1,1,0,0
+Schuylkill,Ringtown,Registered Voters,,,,522,,,
+Schuylkill,Ringtown,Ballots Cast,,,,273,232,41,0
+Schuylkill,Ringtown,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Ringtown,Governor,,DEM,Josh Shapiro,102,73,29,0
+Schuylkill,Ringtown,Governor,,REP,Stacy Garrity,160,151,9,0
+Schuylkill,Ringtown,Governor,,LIB,Ken Krawchuk,6,6,0,0
+Schuylkill,Ringtown,Governor,,,Write-ins,1,0,1,0
+Schuylkill,Ringtown,Governor,,,Overvotes,1,1,0,0
+Schuylkill,Ringtown,Governor,,,Undervotes,3,1,2,0
+Schuylkill,Ringtown,U.S. House,,DEM,Rachel Wallace,96,67,29,0
+Schuylkill,Ringtown,U.S. House,,REP,Dan Meuser,172,161,11,0
+Schuylkill,Ringtown,U.S. House,,,Write-ins,2,2,0,0
+Schuylkill,Ringtown,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Ringtown,U.S. House,,,Undervotes,3,2,1,0
+Schuylkill,Ringtown,State House,116,REP,Dane Watro,220,196,24,0
+Schuylkill,Ringtown,State House,116,,Write-ins,15,12,3,0
+Schuylkill,Ringtown,State House,116,,Overvotes,0,0,0,0
+Schuylkill,Ringtown,State House,116,,Undervotes,38,24,14,0
+Schuylkill,Rush Twp. - East,Registered Voters,,,,1156,,,
+Schuylkill,Rush Twp. - East,Ballots Cast,,,,735,580,154,1
+Schuylkill,Rush Twp. - East,Ballots Cast Blank,,,,1,0,1,0
+Schuylkill,Rush Twp. - East,Governor,,DEM,Josh Shapiro,312,204,107,1
+Schuylkill,Rush Twp. - East,Governor,,REP,Stacy Garrity,412,367,45,0
+Schuylkill,Rush Twp. - East,Governor,,LIB,Ken Krawchuk,5,5,0,0
+Schuylkill,Rush Twp. - East,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Rush Twp. - East,Governor,,,Overvotes,3,3,0,0
+Schuylkill,Rush Twp. - East,Governor,,,Undervotes,2,0,2,0
+Schuylkill,Rush Twp. - East,U.S. House,,DEM,Rachel Wallace,286,189,96,1
+Schuylkill,Rush Twp. - East,U.S. House,,REP,Dan Meuser,446,389,57,0
+Schuylkill,Rush Twp. - East,U.S. House,,,Write-ins,2,2,0,0
+Schuylkill,Rush Twp. - East,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Rush Twp. - East,U.S. House,,,Undervotes,1,0,1,0
+Schuylkill,Rush Twp. - East,State House,124,DEM,Tina Burns,260,170,89,1
+Schuylkill,Rush Twp. - East,State House,124,REP,Jamie Barton,472,409,63,0
+Schuylkill,Rush Twp. - East,State House,124,,Write-ins,0,0,0,0
+Schuylkill,Rush Twp. - East,State House,124,,Overvotes,1,1,0,0
+Schuylkill,Rush Twp. - East,State House,124,,Undervotes,2,0,2,0
+Schuylkill,Rush Twp. - West,Registered Voters,,,,1058,,,
+Schuylkill,Rush Twp. - West,Ballots Cast,,,,600,509,90,1
+Schuylkill,Rush Twp. - West,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Rush Twp. - West,Governor,,DEM,Josh Shapiro,222,155,67,0
+Schuylkill,Rush Twp. - West,Governor,,REP,Stacy Garrity,360,338,21,1
+Schuylkill,Rush Twp. - West,Governor,,LIB,Ken Krawchuk,9,9,0,0
+Schuylkill,Rush Twp. - West,Governor,,,Write-ins,1,0,1,0
+Schuylkill,Rush Twp. - West,Governor,,,Overvotes,5,5,0,0
+Schuylkill,Rush Twp. - West,Governor,,,Undervotes,3,2,1,0
+Schuylkill,Rush Twp. - West,U.S. House,,DEM,Rachel Wallace,208,146,62,0
+Schuylkill,Rush Twp. - West,U.S. House,,REP,Dan Meuser,387,359,27,1
+Schuylkill,Rush Twp. - West,U.S. House,,,Write-ins,2,2,0,0
+Schuylkill,Rush Twp. - West,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Rush Twp. - West,U.S. House,,,Undervotes,3,2,1,0
+Schuylkill,Rush Twp. - West,State House,124,DEM,Tina Burns,183,126,57,0
+Schuylkill,Rush Twp. - West,State House,124,REP,Jamie Barton,414,380,33,1
+Schuylkill,Rush Twp. - West,State House,124,,Write-ins,0,0,0,0
+Schuylkill,Rush Twp. - West,State House,124,,Overvotes,0,0,0,0
+Schuylkill,Rush Twp. - West,State House,124,,Undervotes,3,3,0,0
+Schuylkill,Rush Twp. - Elixir,Registered Voters,,,,364,,,
+Schuylkill,Rush Twp. - Elixir,Ballots Cast,,,,190,161,26,3
+Schuylkill,Rush Twp. - Elixir,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Rush Twp. - Elixir,Governor,,DEM,Josh Shapiro,72,52,17,3
+Schuylkill,Rush Twp. - Elixir,Governor,,REP,Stacy Garrity,115,106,9,0
+Schuylkill,Rush Twp. - Elixir,Governor,,LIB,Ken Krawchuk,2,2,0,0
+Schuylkill,Rush Twp. - Elixir,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Rush Twp. - Elixir,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Rush Twp. - Elixir,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Rush Twp. - Elixir,U.S. House,,DEM,Rachel Wallace,62,47,13,2
+Schuylkill,Rush Twp. - Elixir,U.S. House,,REP,Dan Meuser,127,113,13,1
+Schuylkill,Rush Twp. - Elixir,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Rush Twp. - Elixir,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Rush Twp. - Elixir,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Rush Twp. - Elixir,State House,124,DEM,Tina Burns,54,39,13,2
+Schuylkill,Rush Twp. - Elixir,State House,124,REP,Jamie Barton,135,121,13,1
+Schuylkill,Rush Twp. - Elixir,State House,124,,Write-ins,1,1,0,0
+Schuylkill,Rush Twp. - Elixir,State House,124,,Overvotes,0,0,0,0
+Schuylkill,Rush Twp. - Elixir,State House,124,,Undervotes,0,0,0,0
+Schuylkill,Schuylkill Twp.,Registered Voters,,,,782,,,
+Schuylkill,Schuylkill Twp.,Ballots Cast,,,,431,367,63,1
+Schuylkill,Schuylkill Twp.,Ballots Cast Blank,,,,1,1,0,0
+Schuylkill,Schuylkill Twp.,Governor,,DEM,Josh Shapiro,152,118,34,0
+Schuylkill,Schuylkill Twp.,Governor,,REP,Stacy Garrity,262,234,27,1
+Schuylkill,Schuylkill Twp.,Governor,,LIB,Ken Krawchuk,7,7,0,0
+Schuylkill,Schuylkill Twp.,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Schuylkill Twp.,Governor,,,Overvotes,7,6,1,0
+Schuylkill,Schuylkill Twp.,Governor,,,Undervotes,2,1,1,0
+Schuylkill,Schuylkill Twp.,U.S. House,,DEM,Rachel Wallace,153,120,33,0
+Schuylkill,Schuylkill Twp.,U.S. House,,REP,Dan Meuser,273,243,29,1
+Schuylkill,Schuylkill Twp.,U.S. House,,,Write-ins,2,2,0,0
+Schuylkill,Schuylkill Twp.,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Schuylkill Twp.,U.S. House,,,Undervotes,3,2,1,0
+Schuylkill,Schuylkill Twp.,State House,124,DEM,Tina Burns,137,109,28,0
+Schuylkill,Schuylkill Twp.,State House,124,REP,Jamie Barton,290,254,35,1
+Schuylkill,Schuylkill Twp.,State House,124,,Write-ins,2,2,0,0
+Schuylkill,Schuylkill Twp.,State House,124,,Overvotes,0,0,0,0
+Schuylkill,Schuylkill Twp.,State House,124,,Undervotes,2,2,0,0
+Schuylkill,Tamaqua 1st,Registered Voters,,,,1101,,,
+Schuylkill,Tamaqua 1st,Ballots Cast,,,,462,393,66,3
+Schuylkill,Tamaqua 1st,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Tamaqua 1st,Governor,,DEM,Josh Shapiro,201,152,47,2
+Schuylkill,Tamaqua 1st,Governor,,REP,Stacy Garrity,244,228,15,1
+Schuylkill,Tamaqua 1st,Governor,,LIB,Ken Krawchuk,10,8,2,0
+Schuylkill,Tamaqua 1st,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Tamaqua 1st,Governor,,,Overvotes,3,2,1,0
+Schuylkill,Tamaqua 1st,Governor,,,Undervotes,3,2,1,0
+Schuylkill,Tamaqua 1st,U.S. House,,DEM,Rachel Wallace,177,133,42,2
+Schuylkill,Tamaqua 1st,U.S. House,,REP,Dan Meuser,283,258,24,1
+Schuylkill,Tamaqua 1st,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Tamaqua 1st,U.S. House,,,Overvotes,1,1,0,0
+Schuylkill,Tamaqua 1st,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Tamaqua 1st,State House,124,DEM,Tina Burns,163,121,40,2
+Schuylkill,Tamaqua 1st,State House,124,REP,Jamie Barton,296,270,25,1
+Schuylkill,Tamaqua 1st,State House,124,,Write-ins,0,0,0,0
+Schuylkill,Tamaqua 1st,State House,124,,Overvotes,0,0,0,0
+Schuylkill,Tamaqua 1st,State House,124,,Undervotes,3,2,1,0
+Schuylkill,Tamaqua 2nd,Registered Voters,,,,1159,,,
+Schuylkill,Tamaqua 2nd,Ballots Cast,,,,443,350,91,2
+Schuylkill,Tamaqua 2nd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Tamaqua 2nd,Governor,,DEM,Josh Shapiro,206,138,66,2
+Schuylkill,Tamaqua 2nd,Governor,,REP,Stacy Garrity,224,201,23,0
+Schuylkill,Tamaqua 2nd,Governor,,LIB,Ken Krawchuk,8,7,1,0
+Schuylkill,Tamaqua 2nd,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Tamaqua 2nd,Governor,,,Overvotes,2,2,0,0
+Schuylkill,Tamaqua 2nd,Governor,,,Undervotes,2,1,1,0
+Schuylkill,Tamaqua 2nd,U.S. House,,DEM,Rachel Wallace,181,129,50,2
+Schuylkill,Tamaqua 2nd,U.S. House,,REP,Dan Meuser,255,217,38,0
+Schuylkill,Tamaqua 2nd,U.S. House,,,Write-ins,2,1,1,0
+Schuylkill,Tamaqua 2nd,U.S. House,,,Overvotes,1,0,1,0
+Schuylkill,Tamaqua 2nd,U.S. House,,,Undervotes,4,3,1,0
+Schuylkill,Tamaqua 2nd,State House,124,DEM,Tina Burns,165,116,47,2
+Schuylkill,Tamaqua 2nd,State House,124,REP,Jamie Barton,275,233,42,0
+Schuylkill,Tamaqua 2nd,State House,124,,Write-ins,2,1,1,0
+Schuylkill,Tamaqua 2nd,State House,124,,Overvotes,0,0,0,0
+Schuylkill,Tamaqua 2nd,State House,124,,Undervotes,1,0,1,0
+Schuylkill,Tamaqua 3rd,Registered Voters,,,,1105,,,
+Schuylkill,Tamaqua 3rd,Ballots Cast,,,,516,411,102,3
+Schuylkill,Tamaqua 3rd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Tamaqua 3rd,Governor,,DEM,Josh Shapiro,250,172,78,0
+Schuylkill,Tamaqua 3rd,Governor,,REP,Stacy Garrity,251,226,22,3
+Schuylkill,Tamaqua 3rd,Governor,,LIB,Ken Krawchuk,7,7,0,0
+Schuylkill,Tamaqua 3rd,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Tamaqua 3rd,Governor,,,Overvotes,7,5,2,0
+Schuylkill,Tamaqua 3rd,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Tamaqua 3rd,U.S. House,,DEM,Rachel Wallace,217,146,70,1
+Schuylkill,Tamaqua 3rd,U.S. House,,REP,Dan Meuser,296,263,31,2
+Schuylkill,Tamaqua 3rd,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Tamaqua 3rd,U.S. House,,,Overvotes,1,1,0,0
+Schuylkill,Tamaqua 3rd,U.S. House,,,Undervotes,2,1,1,0
+Schuylkill,Tamaqua 3rd,State House,124,DEM,Tina Burns,205,139,66,0
+Schuylkill,Tamaqua 3rd,State House,124,REP,Jamie Barton,309,271,35,3
+Schuylkill,Tamaqua 3rd,State House,124,,Write-ins,0,0,0,0
+Schuylkill,Tamaqua 3rd,State House,124,,Overvotes,0,0,0,0
+Schuylkill,Tamaqua 3rd,State House,124,,Undervotes,2,1,1,0
+Schuylkill,Tamaqua 4th,Registered Voters,,,,788,,,
+Schuylkill,Tamaqua 4th,Ballots Cast,,,,324,279,45,0
+Schuylkill,Tamaqua 4th,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Tamaqua 4th,Governor,,DEM,Josh Shapiro,124,96,28,0
+Schuylkill,Tamaqua 4th,Governor,,REP,Stacy Garrity,188,172,16,0
+Schuylkill,Tamaqua 4th,Governor,,LIB,Ken Krawchuk,10,10,0,0
+Schuylkill,Tamaqua 4th,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Tamaqua 4th,Governor,,,Overvotes,2,1,1,0
+Schuylkill,Tamaqua 4th,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Tamaqua 4th,U.S. House,,DEM,Rachel Wallace,107,82,25,0
+Schuylkill,Tamaqua 4th,U.S. House,,REP,Dan Meuser,216,196,20,0
+Schuylkill,Tamaqua 4th,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Tamaqua 4th,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Tamaqua 4th,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Tamaqua 4th,State House,124,DEM,Tina Burns,103,78,25,0
+Schuylkill,Tamaqua 4th,State House,124,REP,Jamie Barton,221,201,20,0
+Schuylkill,Tamaqua 4th,State House,124,,Write-ins,0,0,0,0
+Schuylkill,Tamaqua 4th,State House,124,,Overvotes,0,0,0,0
+Schuylkill,Tamaqua 4th,State House,124,,Undervotes,0,0,0,0
+Schuylkill,Union Twp.,Registered Voters,,,,917,,,
+Schuylkill,Union Twp.,Ballots Cast,,,,536,470,66,0
+Schuylkill,Union Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Union Twp.,Governor,,DEM,Josh Shapiro,195,149,46,0
+Schuylkill,Union Twp.,Governor,,REP,Stacy Garrity,327,310,17,0
+Schuylkill,Union Twp.,Governor,,LIB,Ken Krawchuk,9,6,3,0
+Schuylkill,Union Twp.,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Union Twp.,Governor,,,Overvotes,3,3,0,0
+Schuylkill,Union Twp.,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Union Twp.,U.S. House,,DEM,Rachel Wallace,171,129,42,0
+Schuylkill,Union Twp.,U.S. House,,REP,Dan Meuser,362,339,23,0
+Schuylkill,Union Twp.,U.S. House,,,Write-ins,2,2,0,0
+Schuylkill,Union Twp.,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Union Twp.,U.S. House,,,Undervotes,1,0,1,0
+Schuylkill,Union Twp.,State House,116,REP,Dane Watro,451,413,38,0
+Schuylkill,Union Twp.,State House,116,,Write-ins,13,8,5,0
+Schuylkill,Union Twp.,State House,116,,Overvotes,1,1,0,0
+Schuylkill,Union Twp.,State House,116,,Undervotes,71,48,23,0
+Schuylkill,Walker Twp.,Registered Voters,,,,698,,,
+Schuylkill,Walker Twp.,Ballots Cast,,,,425,375,50,0
+Schuylkill,Walker Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Walker Twp.,Governor,,DEM,Josh Shapiro,137,108,29,0
+Schuylkill,Walker Twp.,Governor,,REP,Stacy Garrity,276,255,21,0
+Schuylkill,Walker Twp.,Governor,,LIB,Ken Krawchuk,9,9,0,0
+Schuylkill,Walker Twp.,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Walker Twp.,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Walker Twp.,Governor,,,Undervotes,2,2,0,0
+Schuylkill,Walker Twp.,U.S. House,,DEM,Rachel Wallace,116,89,27,0
+Schuylkill,Walker Twp.,U.S. House,,REP,Dan Meuser,308,285,23,0
+Schuylkill,Walker Twp.,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Walker Twp.,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Walker Twp.,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Walker Twp.,State House,124,DEM,Tina Burns,102,77,25,0
+Schuylkill,Walker Twp.,State House,124,REP,Jamie Barton,323,298,25,0
+Schuylkill,Walker Twp.,State House,124,,Write-ins,0,0,0,0
+Schuylkill,Walker Twp.,State House,124,,Overvotes,0,0,0,0
+Schuylkill,Walker Twp.,State House,124,,Undervotes,0,0,0,0
+Schuylkill,West Brunswick Twp. - North,Registered Voters,,,,1594,,,
+Schuylkill,West Brunswick Twp. - North,Ballots Cast,,,,955,731,223,1
+Schuylkill,West Brunswick Twp. - North,Ballots Cast Blank,,,,1,0,1,0
+Schuylkill,West Brunswick Twp. - North,Governor,,DEM,Josh Shapiro,454,293,161,0
+Schuylkill,West Brunswick Twp. - North,Governor,,REP,Stacy Garrity,488,429,58,1
+Schuylkill,West Brunswick Twp. - North,Governor,,LIB,Ken Krawchuk,6,3,3,0
+Schuylkill,West Brunswick Twp. - North,Governor,,,Write-ins,4,4,0,0
+Schuylkill,West Brunswick Twp. - North,Governor,,,Overvotes,1,1,0,0
+Schuylkill,West Brunswick Twp. - North,Governor,,,Undervotes,2,1,1,0
+Schuylkill,West Brunswick Twp. - North,U.S. House,,DEM,Rachel Wallace,408,253,154,1
+Schuylkill,West Brunswick Twp. - North,U.S. House,,REP,Dan Meuser,543,477,66,0
+Schuylkill,West Brunswick Twp. - North,U.S. House,,,Write-ins,2,0,2,0
+Schuylkill,West Brunswick Twp. - North,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,West Brunswick Twp. - North,U.S. House,,,Undervotes,2,1,1,0
+Schuylkill,West Brunswick Twp. - North,State House,124,DEM,Tina Burns,340,205,135,0
+Schuylkill,West Brunswick Twp. - North,State House,124,REP,Jamie Barton,611,524,86,1
+Schuylkill,West Brunswick Twp. - North,State House,124,,Write-ins,1,1,0,0
+Schuylkill,West Brunswick Twp. - North,State House,124,,Overvotes,0,0,0,0
+Schuylkill,West Brunswick Twp. - North,State House,124,,Undervotes,3,1,2,0
+Schuylkill,West Brunswick Twp. - South,Registered Voters,,,,1049,,,
+Schuylkill,West Brunswick Twp. - South,Ballots Cast,,,,612,496,114,2
+Schuylkill,West Brunswick Twp. - South,Ballots Cast Blank,,,,1,1,0,0
+Schuylkill,West Brunswick Twp. - South,Governor,,DEM,Josh Shapiro,203,129,73,1
+Schuylkill,West Brunswick Twp. - South,Governor,,REP,Stacy Garrity,397,357,39,1
+Schuylkill,West Brunswick Twp. - South,Governor,,LIB,Ken Krawchuk,9,8,1,0
+Schuylkill,West Brunswick Twp. - South,Governor,,,Write-ins,0,0,0,0
+Schuylkill,West Brunswick Twp. - South,Governor,,,Overvotes,1,1,0,0
+Schuylkill,West Brunswick Twp. - South,Governor,,,Undervotes,2,1,1,0
+Schuylkill,West Brunswick Twp. - South,U.S. House,,DEM,Rachel Wallace,192,120,71,1
+Schuylkill,West Brunswick Twp. - South,U.S. House,,REP,Dan Meuser,417,374,42,1
+Schuylkill,West Brunswick Twp. - South,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,West Brunswick Twp. - South,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,West Brunswick Twp. - South,U.S. House,,,Undervotes,2,1,1,0
+Schuylkill,West Brunswick Twp. - South,State House,124,DEM,Tina Burns,155,90,64,1
+Schuylkill,West Brunswick Twp. - South,State House,124,REP,Jamie Barton,454,403,50,1
+Schuylkill,West Brunswick Twp. - South,State House,124,,Write-ins,1,1,0,0
+Schuylkill,West Brunswick Twp. - South,State House,124,,Overvotes,0,0,0,0
+Schuylkill,West Brunswick Twp. - South,State House,124,,Undervotes,2,2,0,0
+Schuylkill,West Penn Twp. 2nd,Registered Voters,,,,747,,,
+Schuylkill,West Penn Twp. 2nd,Ballots Cast,,,,467,422,44,1
+Schuylkill,West Penn Twp. 2nd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,West Penn Twp. 2nd,Governor,,DEM,Josh Shapiro,135,107,28,0
+Schuylkill,West Penn Twp. 2nd,Governor,,REP,Stacy Garrity,319,303,15,1
+Schuylkill,West Penn Twp. 2nd,Governor,,LIB,Ken Krawchuk,9,9,0,0
+Schuylkill,West Penn Twp. 2nd,Governor,,,Write-ins,1,1,0,0
+Schuylkill,West Penn Twp. 2nd,Governor,,,Overvotes,0,0,0,0
+Schuylkill,West Penn Twp. 2nd,Governor,,,Undervotes,3,2,1,0
+Schuylkill,West Penn Twp. 2nd,U.S. House,,DEM,Rachel Wallace,116,92,24,0
+Schuylkill,West Penn Twp. 2nd,U.S. House,,REP,Dan Meuser,349,328,20,1
+Schuylkill,West Penn Twp. 2nd,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,West Penn Twp. 2nd,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,West Penn Twp. 2nd,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,West Penn Twp. 2nd,State House,124,DEM,Tina Burns,105,82,23,0
+Schuylkill,West Penn Twp. 2nd,State House,124,REP,Jamie Barton,361,339,21,1
+Schuylkill,West Penn Twp. 2nd,State House,124,,Write-ins,1,1,0,0
+Schuylkill,West Penn Twp. 2nd,State House,124,,Overvotes,0,0,0,0
+Schuylkill,West Penn Twp. 2nd,State House,124,,Undervotes,0,0,0,0
+Schuylkill,West Penn Twp. 1st,Registered Voters,,,,1514,,,
+Schuylkill,West Penn Twp. 1st,Ballots Cast,,,,849,693,155,1
+Schuylkill,West Penn Twp. 1st,Ballots Cast Blank,,,,1,1,0,0
+Schuylkill,West Penn Twp. 1st,Governor,,DEM,Josh Shapiro,282,177,104,1
+Schuylkill,West Penn Twp. 1st,Governor,,REP,Stacy Garrity,543,496,47,0
+Schuylkill,West Penn Twp. 1st,Governor,,LIB,Ken Krawchuk,22,18,4,0
+Schuylkill,West Penn Twp. 1st,Governor,,,Write-ins,1,1,0,0
+Schuylkill,West Penn Twp. 1st,Governor,,,Overvotes,0,0,0,0
+Schuylkill,West Penn Twp. 1st,Governor,,,Undervotes,1,1,0,0
+Schuylkill,West Penn Twp. 1st,U.S. House,,DEM,Rachel Wallace,248,156,91,1
+Schuylkill,West Penn Twp. 1st,U.S. House,,REP,Dan Meuser,596,535,61,0
+Schuylkill,West Penn Twp. 1st,U.S. House,,,Write-ins,2,0,2,0
+Schuylkill,West Penn Twp. 1st,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,West Penn Twp. 1st,U.S. House,,,Undervotes,3,2,1,0
+Schuylkill,West Penn Twp. 1st,State House,124,DEM,Tina Burns,234,146,87,1
+Schuylkill,West Penn Twp. 1st,State House,124,REP,Jamie Barton,611,545,66,0
+Schuylkill,West Penn Twp. 1st,State House,124,,Write-ins,1,0,1,0
+Schuylkill,West Penn Twp. 1st,State House,124,,Overvotes,0,0,0,0
+Schuylkill,West Penn Twp. 1st,State House,124,,Undervotes,3,2,1,0
+Schuylkill,Barry Twp.,Registered Voters,,,,629,,,
+Schuylkill,Barry Twp.,Ballots Cast,,,,399,358,41,0
+Schuylkill,Barry Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Barry Twp.,Governor,,DEM,Josh Shapiro,136,107,29,0
+Schuylkill,Barry Twp.,Governor,,REP,Stacy Garrity,256,245,11,0
+Schuylkill,Barry Twp.,Governor,,LIB,Ken Krawchuk,4,4,0,0
+Schuylkill,Barry Twp.,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Barry Twp.,Governor,,,Overvotes,3,2,1,0
+Schuylkill,Barry Twp.,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Barry Twp.,U.S. House,,DEM,Rachel Wallace,117,92,25,0
+Schuylkill,Barry Twp.,U.S. House,,REP,Dan Meuser,280,264,16,0
+Schuylkill,Barry Twp.,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Barry Twp.,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Barry Twp.,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Barry Twp.,State House,107,DEM,Ryan T. Coleman,76,57,19,0
+Schuylkill,Barry Twp.,State House,107,REP,Joanne Stehr,322,300,22,0
+Schuylkill,Barry Twp.,State House,107,,Write-ins,0,0,0,0
+Schuylkill,Barry Twp.,State House,107,,Overvotes,0,0,0,0
+Schuylkill,Barry Twp.,State House,107,,Undervotes,1,1,0,0
+Schuylkill,Cressona,Registered Voters,,,,1063,,,
+Schuylkill,Cressona,Ballots Cast,,,,530,465,65,0
+Schuylkill,Cressona,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Cressona,Governor,,DEM,Josh Shapiro,184,143,41,0
+Schuylkill,Cressona,Governor,,REP,Stacy Garrity,324,307,17,0
+Schuylkill,Cressona,Governor,,LIB,Ken Krawchuk,21,15,6,0
+Schuylkill,Cressona,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Cressona,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Cressona,Governor,,,Undervotes,1,0,1,0
+Schuylkill,Cressona,U.S. House,,DEM,Rachel Wallace,190,153,37,0
+Schuylkill,Cressona,U.S. House,,REP,Dan Meuser,339,311,28,0
+Schuylkill,Cressona,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Cressona,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Cressona,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Cressona,State House,123,DEM,John Deatrich,165,128,37,0
+Schuylkill,Cressona,State House,123,REP,Tim Twardzik,361,334,27,0
+Schuylkill,Cressona,State House,123,,Write-ins,1,1,0,0
+Schuylkill,Cressona,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Cressona,State House,123,,Undervotes,3,2,1,0
+Schuylkill,Eldred Twp.,Registered Voters,,,,433,,,
+Schuylkill,Eldred Twp.,Ballots Cast,,,,284,249,35,0
+Schuylkill,Eldred Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Eldred Twp.,Governor,,DEM,Josh Shapiro,70,47,23,0
+Schuylkill,Eldred Twp.,Governor,,REP,Stacy Garrity,205,193,12,0
+Schuylkill,Eldred Twp.,Governor,,LIB,Ken Krawchuk,6,6,0,0
+Schuylkill,Eldred Twp.,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Eldred Twp.,Governor,,,Overvotes,2,2,0,0
+Schuylkill,Eldred Twp.,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Eldred Twp.,U.S. House,,DEM,Rachel Wallace,55,36,19,0
+Schuylkill,Eldred Twp.,U.S. House,,REP,Dan Meuser,228,212,16,0
+Schuylkill,Eldred Twp.,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Eldred Twp.,U.S. House,,,Overvotes,1,1,0,0
+Schuylkill,Eldred Twp.,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Eldred Twp.,State House,107,DEM,Ryan T. Coleman,30,21,9,0
+Schuylkill,Eldred Twp.,State House,107,REP,Joanne Stehr,251,225,26,0
+Schuylkill,Eldred Twp.,State House,107,,Write-ins,0,0,0,0
+Schuylkill,Eldred Twp.,State House,107,,Overvotes,0,0,0,0
+Schuylkill,Eldred Twp.,State House,107,,Undervotes,3,3,0,0
+Schuylkill,Foster Twp.,Registered Voters,,,,196,,,
+Schuylkill,Foster Twp.,Ballots Cast,,,,103,87,16,0
+Schuylkill,Foster Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Foster Twp.,Governor,,DEM,Josh Shapiro,49,41,8,0
+Schuylkill,Foster Twp.,Governor,,REP,Stacy Garrity,47,40,7,0
+Schuylkill,Foster Twp.,Governor,,LIB,Ken Krawchuk,3,3,0,0
+Schuylkill,Foster Twp.,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Foster Twp.,Governor,,,Overvotes,3,2,1,0
+Schuylkill,Foster Twp.,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Foster Twp.,U.S. House,,DEM,Rachel Wallace,45,39,6,0
+Schuylkill,Foster Twp.,U.S. House,,REP,Dan Meuser,57,47,10,0
+Schuylkill,Foster Twp.,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Foster Twp.,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Foster Twp.,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Foster Twp.,State House,107,DEM,Ryan T. Coleman,36,29,7,0
+Schuylkill,Foster Twp.,State House,107,REP,Joanne Stehr,66,58,8,0
+Schuylkill,Foster Twp.,State House,107,,Write-ins,0,0,0,0
+Schuylkill,Foster Twp.,State House,107,,Overvotes,0,0,0,0
+Schuylkill,Foster Twp.,State House,107,,Undervotes,1,0,1,0
+Schuylkill,Frailey Twp.,Registered Voters,,,,260,,,
+Schuylkill,Frailey Twp.,Ballots Cast,,,,127,110,15,2
+Schuylkill,Frailey Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Frailey Twp.,Governor,,DEM,Josh Shapiro,49,37,10,2
+Schuylkill,Frailey Twp.,Governor,,REP,Stacy Garrity,72,68,4,0
+Schuylkill,Frailey Twp.,Governor,,LIB,Ken Krawchuk,5,4,1,0
+Schuylkill,Frailey Twp.,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Frailey Twp.,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Frailey Twp.,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Frailey Twp.,U.S. House,,DEM,Rachel Wallace,50,37,11,2
+Schuylkill,Frailey Twp.,U.S. House,,REP,Dan Meuser,76,72,4,0
+Schuylkill,Frailey Twp.,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Frailey Twp.,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Frailey Twp.,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Frailey Twp.,State House,107,DEM,Ryan T. Coleman,40,29,9,2
+Schuylkill,Frailey Twp.,State House,107,REP,Joanne Stehr,85,79,6,0
+Schuylkill,Frailey Twp.,State House,107,,Write-ins,1,1,0,0
+Schuylkill,Frailey Twp.,State House,107,,Overvotes,0,0,0,0
+Schuylkill,Frailey Twp.,State House,107,,Undervotes,1,1,0,0
+Schuylkill,Hegins Twp. - East,Registered Voters,,,,1159,,,
+Schuylkill,Hegins Twp. - East,Ballots Cast,,,,685,605,80,0
+Schuylkill,Hegins Twp. - East,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Hegins Twp. - East,Governor,,DEM,Josh Shapiro,194,151,43,0
+Schuylkill,Hegins Twp. - East,Governor,,REP,Stacy Garrity,480,444,36,0
+Schuylkill,Hegins Twp. - East,Governor,,LIB,Ken Krawchuk,4,4,0,0
+Schuylkill,Hegins Twp. - East,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Hegins Twp. - East,Governor,,,Overvotes,2,2,0,0
+Schuylkill,Hegins Twp. - East,Governor,,,Undervotes,5,4,1,0
+Schuylkill,Hegins Twp. - East,U.S. House,,DEM,Rachel Wallace,167,129,38,0
+Schuylkill,Hegins Twp. - East,U.S. House,,REP,Dan Meuser,517,475,42,0
+Schuylkill,Hegins Twp. - East,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Hegins Twp. - East,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Hegins Twp. - East,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Hegins Twp. - East,State House,107,DEM,Ryan T. Coleman,130,100,30,0
+Schuylkill,Hegins Twp. - East,State House,107,REP,Joanne Stehr,550,503,47,0
+Schuylkill,Hegins Twp. - East,State House,107,,Write-ins,3,1,2,0
+Schuylkill,Hegins Twp. - East,State House,107,,Overvotes,0,0,0,0
+Schuylkill,Hegins Twp. - East,State House,107,,Undervotes,2,1,1,0
+Schuylkill,Hegins Twp. - West,Registered Voters,,,,1178,,,
+Schuylkill,Hegins Twp. - West,Ballots Cast,,,,653,577,73,3
+Schuylkill,Hegins Twp. - West,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Hegins Twp. - West,Governor,,DEM,Josh Shapiro,218,169,48,1
+Schuylkill,Hegins Twp. - West,Governor,,REP,Stacy Garrity,420,396,22,2
+Schuylkill,Hegins Twp. - West,Governor,,LIB,Ken Krawchuk,10,7,3,0
+Schuylkill,Hegins Twp. - West,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Hegins Twp. - West,Governor,,,Overvotes,2,2,0,0
+Schuylkill,Hegins Twp. - West,Governor,,,Undervotes,2,2,0,0
+Schuylkill,Hegins Twp. - West,U.S. House,,DEM,Rachel Wallace,194,149,44,1
+Schuylkill,Hegins Twp. - West,U.S. House,,REP,Dan Meuser,455,425,28,2
+Schuylkill,Hegins Twp. - West,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Hegins Twp. - West,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Hegins Twp. - West,U.S. House,,,Undervotes,3,2,1,0
+Schuylkill,Hegins Twp. - West,State House,107,DEM,Ryan T. Coleman,148,113,34,1
+Schuylkill,Hegins Twp. - West,State House,107,REP,Joanne Stehr,503,462,39,2
+Schuylkill,Hegins Twp. - West,State House,107,,Write-ins,1,1,0,0
+Schuylkill,Hegins Twp. - West,State House,107,,Overvotes,0,0,0,0
+Schuylkill,Hegins Twp. - West,State House,107,,Undervotes,1,1,0,0
+Schuylkill,Hubley Twp.,Registered Voters,,,,498,,,
+Schuylkill,Hubley Twp.,Ballots Cast,,,,313,273,40,0
+Schuylkill,Hubley Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Hubley Twp.,Governor,,DEM,Josh Shapiro,89,66,23,0
+Schuylkill,Hubley Twp.,Governor,,REP,Stacy Garrity,220,204,16,0
+Schuylkill,Hubley Twp.,Governor,,LIB,Ken Krawchuk,1,1,0,0
+Schuylkill,Hubley Twp.,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Hubley Twp.,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Hubley Twp.,Governor,,,Undervotes,2,1,1,0
+Schuylkill,Hubley Twp.,U.S. House,,DEM,Rachel Wallace,64,47,17,0
+Schuylkill,Hubley Twp.,U.S. House,,REP,Dan Meuser,248,226,22,0
+Schuylkill,Hubley Twp.,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Hubley Twp.,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Hubley Twp.,U.S. House,,,Undervotes,1,0,1,0
+Schuylkill,Hubley Twp.,State House,107,DEM,Ryan T. Coleman,58,41,17,0
+Schuylkill,Hubley Twp.,State House,107,REP,Joanne Stehr,254,231,23,0
+Schuylkill,Hubley Twp.,State House,107,,Write-ins,0,0,0,0
+Schuylkill,Hubley Twp.,State House,107,,Overvotes,0,0,0,0
+Schuylkill,Hubley Twp.,State House,107,,Undervotes,1,1,0,0
+Schuylkill,Mechanicsville,Registered Voters,,,,277,,,
+Schuylkill,Mechanicsville,Ballots Cast,,,,151,128,23,0
+Schuylkill,Mechanicsville,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Mechanicsville,Governor,,DEM,Josh Shapiro,78,59,19,0
+Schuylkill,Mechanicsville,Governor,,REP,Stacy Garrity,68,65,3,0
+Schuylkill,Mechanicsville,Governor,,LIB,Ken Krawchuk,4,3,1,0
+Schuylkill,Mechanicsville,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Mechanicsville,Governor,,,Overvotes,1,1,0,0
+Schuylkill,Mechanicsville,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Mechanicsville,U.S. House,,DEM,Rachel Wallace,70,57,13,0
+Schuylkill,Mechanicsville,U.S. House,,REP,Dan Meuser,81,71,10,0
+Schuylkill,Mechanicsville,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Mechanicsville,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Mechanicsville,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Mechanicsville,State House,123,DEM,John Deatrich,65,52,13,0
+Schuylkill,Mechanicsville,State House,123,REP,Tim Twardzik,86,76,10,0
+Schuylkill,Mechanicsville,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Mechanicsville,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Mechanicsville,State House,123,,Undervotes,0,0,0,0
+Schuylkill,Mount Carbon,Registered Voters,,,,66,,,
+Schuylkill,Mount Carbon,Ballots Cast,,,,32,29,3,0
+Schuylkill,Mount Carbon,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Mount Carbon,Governor,,DEM,Josh Shapiro,20,18,2,0
+Schuylkill,Mount Carbon,Governor,,REP,Stacy Garrity,12,11,1,0
+Schuylkill,Mount Carbon,Governor,,LIB,Ken Krawchuk,0,0,0,0
+Schuylkill,Mount Carbon,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Mount Carbon,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Mount Carbon,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Mount Carbon,U.S. House,,DEM,Rachel Wallace,19,17,2,0
+Schuylkill,Mount Carbon,U.S. House,,REP,Dan Meuser,12,11,1,0
+Schuylkill,Mount Carbon,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Mount Carbon,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Mount Carbon,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Mount Carbon,State House,123,DEM,John Deatrich,18,16,2,0
+Schuylkill,Mount Carbon,State House,123,REP,Tim Twardzik,14,13,1,0
+Schuylkill,Mount Carbon,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Mount Carbon,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Mount Carbon,State House,123,,Undervotes,0,0,0,0
+Schuylkill,North Manheim Twp. 3rd,Registered Voters,,,,660,,,
+Schuylkill,North Manheim Twp. 3rd,Ballots Cast,,,,366,303,63,0
+Schuylkill,North Manheim Twp. 3rd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,North Manheim Twp. 3rd,Governor,,DEM,Josh Shapiro,127,91,36,0
+Schuylkill,North Manheim Twp. 3rd,Governor,,REP,Stacy Garrity,223,201,22,0
+Schuylkill,North Manheim Twp. 3rd,Governor,,LIB,Ken Krawchuk,12,8,4,0
+Schuylkill,North Manheim Twp. 3rd,Governor,,,Write-ins,1,1,0,0
+Schuylkill,North Manheim Twp. 3rd,Governor,,,Overvotes,2,1,1,0
+Schuylkill,North Manheim Twp. 3rd,Governor,,,Undervotes,1,1,0,0
+Schuylkill,North Manheim Twp. 3rd,U.S. House,,DEM,Rachel Wallace,125,87,38,0
+Schuylkill,North Manheim Twp. 3rd,U.S. House,,REP,Dan Meuser,240,216,24,0
+Schuylkill,North Manheim Twp. 3rd,U.S. House,,,Write-ins,1,0,1,0
+Schuylkill,North Manheim Twp. 3rd,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,North Manheim Twp. 3rd,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,North Manheim Twp. 3rd,State House,123,DEM,John Deatrich,104,71,33,0
+Schuylkill,North Manheim Twp. 3rd,State House,123,REP,Tim Twardzik,261,231,30,0
+Schuylkill,North Manheim Twp. 3rd,State House,123,,Write-ins,0,0,0,0
+Schuylkill,North Manheim Twp. 3rd,State House,123,,Overvotes,0,0,0,0
+Schuylkill,North Manheim Twp. 3rd,State House,123,,Undervotes,1,1,0,0
+Schuylkill,North Manheim Twp. 2nd,Registered Voters,,,,950,,,
+Schuylkill,North Manheim Twp. 2nd,Ballots Cast,,,,523,426,95,2
+Schuylkill,North Manheim Twp. 2nd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,North Manheim Twp. 2nd,Governor,,DEM,Josh Shapiro,214,147,65,2
+Schuylkill,North Manheim Twp. 2nd,Governor,,REP,Stacy Garrity,296,273,23,0
+Schuylkill,North Manheim Twp. 2nd,Governor,,LIB,Ken Krawchuk,9,5,4,0
+Schuylkill,North Manheim Twp. 2nd,Governor,,,Write-ins,0,0,0,0
+Schuylkill,North Manheim Twp. 2nd,Governor,,,Overvotes,3,0,3,0
+Schuylkill,North Manheim Twp. 2nd,Governor,,,Undervotes,1,1,0,0
+Schuylkill,North Manheim Twp. 2nd,U.S. House,,DEM,Rachel Wallace,219,150,67,2
+Schuylkill,North Manheim Twp. 2nd,U.S. House,,REP,Dan Meuser,301,273,28,0
+Schuylkill,North Manheim Twp. 2nd,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,North Manheim Twp. 2nd,U.S. House,,,Overvotes,1,1,0,0
+Schuylkill,North Manheim Twp. 2nd,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,North Manheim Twp. 2nd,State House,123,DEM,John Deatrich,189,128,59,2
+Schuylkill,North Manheim Twp. 2nd,State House,123,REP,Tim Twardzik,332,296,36,0
+Schuylkill,North Manheim Twp. 2nd,State House,123,,Write-ins,1,1,0,0
+Schuylkill,North Manheim Twp. 2nd,State House,123,,Overvotes,0,0,0,0
+Schuylkill,North Manheim Twp. 2nd,State House,123,,Undervotes,1,1,0,0
+Schuylkill,Orwigsburg 1st,Registered Voters,,,,913,,,
+Schuylkill,Orwigsburg 1st,Ballots Cast,,,,500,403,95,2
+Schuylkill,Orwigsburg 1st,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Orwigsburg 1st,Governor,,DEM,Josh Shapiro,216,155,59,2
+Schuylkill,Orwigsburg 1st,Governor,,REP,Stacy Garrity,267,234,33,0
+Schuylkill,Orwigsburg 1st,Governor,,LIB,Ken Krawchuk,10,10,0,0
+Schuylkill,Orwigsburg 1st,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Orwigsburg 1st,Governor,,,Overvotes,3,0,3,0
+Schuylkill,Orwigsburg 1st,Governor,,,Undervotes,4,4,0,0
+Schuylkill,Orwigsburg 1st,U.S. House,,DEM,Rachel Wallace,210,154,54,2
+Schuylkill,Orwigsburg 1st,U.S. House,,REP,Dan Meuser,287,246,41,0
+Schuylkill,Orwigsburg 1st,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Orwigsburg 1st,U.S. House,,,Overvotes,1,1,0,0
+Schuylkill,Orwigsburg 1st,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Orwigsburg 1st,State House,124,DEM,Tina Burns,172,121,49,2
+Schuylkill,Orwigsburg 1st,State House,124,REP,Jamie Barton,325,279,46,0
+Schuylkill,Orwigsburg 1st,State House,124,,Write-ins,1,1,0,0
+Schuylkill,Orwigsburg 1st,State House,124,,Overvotes,0,0,0,0
+Schuylkill,Orwigsburg 1st,State House,124,,Undervotes,2,2,0,0
+Schuylkill,Orwigsburg 2nd,Registered Voters,,,,1174,,,
+Schuylkill,Orwigsburg 2nd,Ballots Cast,,,,670,552,118,0
+Schuylkill,Orwigsburg 2nd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Orwigsburg 2nd,Governor,,DEM,Josh Shapiro,317,231,86,0
+Schuylkill,Orwigsburg 2nd,Governor,,REP,Stacy Garrity,337,309,28,0
+Schuylkill,Orwigsburg 2nd,Governor,,LIB,Ken Krawchuk,13,10,3,0
+Schuylkill,Orwigsburg 2nd,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Orwigsburg 2nd,Governor,,,Overvotes,1,1,0,0
+Schuylkill,Orwigsburg 2nd,Governor,,,Undervotes,2,1,1,0
+Schuylkill,Orwigsburg 2nd,U.S. House,,DEM,Rachel Wallace,298,215,83,0
+Schuylkill,Orwigsburg 2nd,U.S. House,,REP,Dan Meuser,369,334,35,0
+Schuylkill,Orwigsburg 2nd,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Orwigsburg 2nd,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Orwigsburg 2nd,U.S. House,,,Undervotes,3,3,0,0
+Schuylkill,Orwigsburg 2nd,State House,124,DEM,Tina Burns,239,164,75,0
+Schuylkill,Orwigsburg 2nd,State House,124,REP,Jamie Barton,428,386,42,0
+Schuylkill,Orwigsburg 2nd,State House,124,,Write-ins,0,0,0,0
+Schuylkill,Orwigsburg 2nd,State House,124,,Overvotes,0,0,0,0
+Schuylkill,Orwigsburg 2nd,State House,124,,Undervotes,3,2,1,0
+Schuylkill,Pine Grove - North,Registered Voters,,,,849,,,
+Schuylkill,Pine Grove - North,Ballots Cast,,,,394,323,71,0
+Schuylkill,Pine Grove - North,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Pine Grove - North,Governor,,DEM,Josh Shapiro,167,114,53,0
+Schuylkill,Pine Grove - North,Governor,,REP,Stacy Garrity,210,195,15,0
+Schuylkill,Pine Grove - North,Governor,,LIB,Ken Krawchuk,13,11,2,0
+Schuylkill,Pine Grove - North,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Pine Grove - North,Governor,,,Overvotes,2,1,1,0
+Schuylkill,Pine Grove - North,Governor,,,Undervotes,2,2,0,0
+Schuylkill,Pine Grove - North,U.S. House,,DEM,Rachel Wallace,153,105,48,0
+Schuylkill,Pine Grove - North,U.S. House,,REP,Dan Meuser,240,217,23,0
+Schuylkill,Pine Grove - North,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Pine Grove - North,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Pine Grove - North,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Pine Grove - North,State House,107,DEM,Ryan T. Coleman,136,93,43,0
+Schuylkill,Pine Grove - North,State House,107,REP,Joanne Stehr,254,226,28,0
+Schuylkill,Pine Grove - North,State House,107,,Write-ins,3,3,0,0
+Schuylkill,Pine Grove - North,State House,107,,Overvotes,0,0,0,0
+Schuylkill,Pine Grove - North,State House,107,,Undervotes,1,1,0,0
+Schuylkill,Pine Grove - South,Registered Voters,,,,522,,,
+Schuylkill,Pine Grove - South,Ballots Cast,,,,247,227,20,0
+Schuylkill,Pine Grove - South,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Pine Grove - South,Governor,,DEM,Josh Shapiro,96,79,17,0
+Schuylkill,Pine Grove - South,Governor,,REP,Stacy Garrity,143,141,2,0
+Schuylkill,Pine Grove - South,Governor,,LIB,Ken Krawchuk,7,6,1,0
+Schuylkill,Pine Grove - South,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Pine Grove - South,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Pine Grove - South,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Pine Grove - South,U.S. House,,DEM,Rachel Wallace,88,71,17,0
+Schuylkill,Pine Grove - South,U.S. House,,REP,Dan Meuser,157,154,3,0
+Schuylkill,Pine Grove - South,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Pine Grove - South,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Pine Grove - South,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Pine Grove - South,State House,107,DEM,Ryan T. Coleman,76,59,17,0
+Schuylkill,Pine Grove - South,State House,107,REP,Joanne Stehr,169,166,3,0
+Schuylkill,Pine Grove - South,State House,107,,Write-ins,1,1,0,0
+Schuylkill,Pine Grove - South,State House,107,,Overvotes,0,0,0,0
+Schuylkill,Pine Grove - South,State House,107,,Undervotes,1,1,0,0
+Schuylkill,Pine Grove Twp. 1st,Registered Voters,,,,1447,,,
+Schuylkill,Pine Grove Twp. 1st,Ballots Cast,,,,805,649,154,2
+Schuylkill,Pine Grove Twp. 1st,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Pine Grove Twp. 1st,Governor,,DEM,Josh Shapiro,239,144,95,0
+Schuylkill,Pine Grove Twp. 1st,Governor,,REP,Stacy Garrity,539,484,54,1
+Schuylkill,Pine Grove Twp. 1st,Governor,,LIB,Ken Krawchuk,25,20,4,1
+Schuylkill,Pine Grove Twp. 1st,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Pine Grove Twp. 1st,Governor,,,Overvotes,1,0,1,0
+Schuylkill,Pine Grove Twp. 1st,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Pine Grove Twp. 1st,U.S. House,,DEM,Rachel Wallace,227,136,91,0
+Schuylkill,Pine Grove Twp. 1st,U.S. House,,REP,Dan Meuser,577,512,63,2
+Schuylkill,Pine Grove Twp. 1st,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Pine Grove Twp. 1st,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Pine Grove Twp. 1st,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Pine Grove Twp. 1st,State House,107,DEM,Ryan T. Coleman,198,115,83,0
+Schuylkill,Pine Grove Twp. 1st,State House,107,REP,Joanne Stehr,598,529,67,2
+Schuylkill,Pine Grove Twp. 1st,State House,107,,Write-ins,1,1,0,0
+Schuylkill,Pine Grove Twp. 1st,State House,107,,Overvotes,1,0,1,0
+Schuylkill,Pine Grove Twp. 1st,State House,107,,Undervotes,7,4,3,0
+Schuylkill,Pine Grove Twp. 2nd,Registered Voters,,,,1428,,,
+Schuylkill,Pine Grove Twp. 2nd,Ballots Cast,,,,732,564,167,1
+Schuylkill,Pine Grove Twp. 2nd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Pine Grove Twp. 2nd,Governor,,DEM,Josh Shapiro,217,113,104,0
+Schuylkill,Pine Grove Twp. 2nd,Governor,,REP,Stacy Garrity,492,433,58,1
+Schuylkill,Pine Grove Twp. 2nd,Governor,,LIB,Ken Krawchuk,14,11,3,0
+Schuylkill,Pine Grove Twp. 2nd,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Pine Grove Twp. 2nd,Governor,,,Overvotes,8,6,2,0
+Schuylkill,Pine Grove Twp. 2nd,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Pine Grove Twp. 2nd,U.S. House,,DEM,Rachel Wallace,203,103,100,0
+Schuylkill,Pine Grove Twp. 2nd,U.S. House,,REP,Dan Meuser,527,460,66,1
+Schuylkill,Pine Grove Twp. 2nd,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Pine Grove Twp. 2nd,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Pine Grove Twp. 2nd,U.S. House,,,Undervotes,2,1,1,0
+Schuylkill,Pine Grove Twp. 2nd,State House,107,DEM,Ryan T. Coleman,167,77,90,0
+Schuylkill,Pine Grove Twp. 2nd,State House,107,REP,Joanne Stehr,563,486,76,1
+Schuylkill,Pine Grove Twp. 2nd,State House,107,,Write-ins,0,0,0,0
+Schuylkill,Pine Grove Twp. 2nd,State House,107,,Overvotes,0,0,0,0
+Schuylkill,Pine Grove Twp. 2nd,State House,107,,Undervotes,2,1,1,0
+Schuylkill,Porter Twp. - East,Registered Voters,,,,778,,,
+Schuylkill,Porter Twp. - East,Ballots Cast,,,,412,361,48,3
+Schuylkill,Porter Twp. - East,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Porter Twp. - East,Governor,,DEM,Josh Shapiro,124,91,32,1
+Schuylkill,Porter Twp. - East,Governor,,REP,Stacy Garrity,279,264,13,2
+Schuylkill,Porter Twp. - East,Governor,,LIB,Ken Krawchuk,5,2,3,0
+Schuylkill,Porter Twp. - East,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Porter Twp. - East,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Porter Twp. - East,Governor,,,Undervotes,4,4,0,0
+Schuylkill,Porter Twp. - East,U.S. House,,DEM,Rachel Wallace,99,69,29,1
+Schuylkill,Porter Twp. - East,U.S. House,,REP,Dan Meuser,311,290,19,2
+Schuylkill,Porter Twp. - East,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Porter Twp. - East,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Porter Twp. - East,U.S. House,,,Undervotes,2,2,0,0
+Schuylkill,Porter Twp. - East,State House,107,DEM,Ryan T. Coleman,84,56,27,1
+Schuylkill,Porter Twp. - East,State House,107,REP,Joanne Stehr,326,303,21,2
+Schuylkill,Porter Twp. - East,State House,107,,Write-ins,0,0,0,0
+Schuylkill,Porter Twp. - East,State House,107,,Overvotes,1,1,0,0
+Schuylkill,Porter Twp. - East,State House,107,,Undervotes,1,1,0,0
+Schuylkill,Porter Twp. - West,Registered Voters,,,,695,,,
+Schuylkill,Porter Twp. - West,Ballots Cast,,,,413,357,55,1
+Schuylkill,Porter Twp. - West,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Porter Twp. - West,Governor,,DEM,Josh Shapiro,121,79,41,1
+Schuylkill,Porter Twp. - West,Governor,,REP,Stacy Garrity,287,273,14,0
+Schuylkill,Porter Twp. - West,Governor,,LIB,Ken Krawchuk,3,3,0,0
+Schuylkill,Porter Twp. - West,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Porter Twp. - West,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Porter Twp. - West,Governor,,,Undervotes,2,2,0,0
+Schuylkill,Porter Twp. - West,U.S. House,,DEM,Rachel Wallace,94,62,32,0
+Schuylkill,Porter Twp. - West,U.S. House,,REP,Dan Meuser,317,294,22,1
+Schuylkill,Porter Twp. - West,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Porter Twp. - West,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Porter Twp. - West,U.S. House,,,Undervotes,2,1,1,0
+Schuylkill,Porter Twp. - West,State House,107,DEM,Ryan T. Coleman,85,56,29,0
+Schuylkill,Porter Twp. - West,State House,107,REP,Joanne Stehr,325,300,24,1
+Schuylkill,Porter Twp. - West,State House,107,,Write-ins,1,1,0,0
+Schuylkill,Porter Twp. - West,State House,107,,Overvotes,0,0,0,0
+Schuylkill,Porter Twp. - West,State House,107,,Undervotes,2,0,2,0
+Schuylkill,Pottsville 1st,Registered Voters,,,,448,,,
+Schuylkill,Pottsville 1st,Ballots Cast,,,,146,113,32,1
+Schuylkill,Pottsville 1st,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Pottsville 1st,Governor,,DEM,Josh Shapiro,62,37,24,1
+Schuylkill,Pottsville 1st,Governor,,REP,Stacy Garrity,76,69,7,0
+Schuylkill,Pottsville 1st,Governor,,LIB,Ken Krawchuk,7,6,1,0
+Schuylkill,Pottsville 1st,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Pottsville 1st,Governor,,,Overvotes,1,1,0,0
+Schuylkill,Pottsville 1st,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Pottsville 1st,U.S. House,,DEM,Rachel Wallace,63,39,23,1
+Schuylkill,Pottsville 1st,U.S. House,,REP,Dan Meuser,83,74,9,0
+Schuylkill,Pottsville 1st,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Pottsville 1st,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 1st,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Pottsville 1st,State House,123,DEM,John Deatrich,57,33,23,1
+Schuylkill,Pottsville 1st,State House,123,REP,Tim Twardzik,88,79,9,0
+Schuylkill,Pottsville 1st,State House,123,,Write-ins,1,1,0,0
+Schuylkill,Pottsville 1st,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 1st,State House,123,,Undervotes,0,0,0,0
+Schuylkill,Pottsville 2nd,Registered Voters,,,,720,,,
+Schuylkill,Pottsville 2nd,Ballots Cast,,,,316,257,58,1
+Schuylkill,Pottsville 2nd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Pottsville 2nd,Governor,,DEM,Josh Shapiro,197,160,36,1
+Schuylkill,Pottsville 2nd,Governor,,REP,Stacy Garrity,106,88,18,0
+Schuylkill,Pottsville 2nd,Governor,,LIB,Ken Krawchuk,4,4,0,0
+Schuylkill,Pottsville 2nd,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Pottsville 2nd,Governor,,,Overvotes,6,3,3,0
+Schuylkill,Pottsville 2nd,Governor,,,Undervotes,3,2,1,0
+Schuylkill,Pottsville 2nd,U.S. House,,DEM,Rachel Wallace,192,155,36,1
+Schuylkill,Pottsville 2nd,U.S. House,,REP,Dan Meuser,119,100,19,0
+Schuylkill,Pottsville 2nd,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Pottsville 2nd,U.S. House,,,Overvotes,2,0,2,0
+Schuylkill,Pottsville 2nd,U.S. House,,,Undervotes,3,2,1,0
+Schuylkill,Pottsville 2nd,State House,123,DEM,John Deatrich,169,135,33,1
+Schuylkill,Pottsville 2nd,State House,123,REP,Tim Twardzik,140,120,20,0
+Schuylkill,Pottsville 2nd,State House,123,,Write-ins,1,0,1,0
+Schuylkill,Pottsville 2nd,State House,123,,Overvotes,2,0,2,0
+Schuylkill,Pottsville 2nd,State House,123,,Undervotes,4,2,2,0
+Schuylkill,Pottsville 3-2,Registered Voters,,,,366,,,
+Schuylkill,Pottsville 3-2,Ballots Cast,,,,150,111,37,2
+Schuylkill,Pottsville 3-2,Ballots Cast Blank,,,,1,1,0,0
+Schuylkill,Pottsville 3-2,Governor,,DEM,Josh Shapiro,92,64,26,2
+Schuylkill,Pottsville 3-2,Governor,,REP,Stacy Garrity,51,41,10,0
+Schuylkill,Pottsville 3-2,Governor,,LIB,Ken Krawchuk,6,5,1,0
+Schuylkill,Pottsville 3-2,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Pottsville 3-2,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 3-2,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Pottsville 3-2,U.S. House,,DEM,Rachel Wallace,88,61,25,2
+Schuylkill,Pottsville 3-2,U.S. House,,REP,Dan Meuser,57,46,11,0
+Schuylkill,Pottsville 3-2,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Pottsville 3-2,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 3-2,U.S. House,,,Undervotes,4,3,1,0
+Schuylkill,Pottsville 3-2,State House,123,DEM,John Deatrich,86,60,24,2
+Schuylkill,Pottsville 3-2,State House,123,REP,Tim Twardzik,63,50,13,0
+Schuylkill,Pottsville 3-2,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Pottsville 3-2,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 3-2,State House,123,,Undervotes,1,1,0,0
+Schuylkill,Pottsville 3-1,Registered Voters,,,,686,,,
+Schuylkill,Pottsville 3-1,Ballots Cast,,,,343,279,64,0
+Schuylkill,Pottsville 3-1,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Pottsville 3-1,Governor,,DEM,Josh Shapiro,190,143,47,0
+Schuylkill,Pottsville 3-1,Governor,,REP,Stacy Garrity,144,129,15,0
+Schuylkill,Pottsville 3-1,Governor,,LIB,Ken Krawchuk,8,7,1,0
+Schuylkill,Pottsville 3-1,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Pottsville 3-1,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 3-1,Governor,,,Undervotes,1,0,1,0
+Schuylkill,Pottsville 3-1,U.S. House,,DEM,Rachel Wallace,201,155,46,0
+Schuylkill,Pottsville 3-1,U.S. House,,REP,Dan Meuser,141,123,18,0
+Schuylkill,Pottsville 3-1,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Pottsville 3-1,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 3-1,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Pottsville 3-1,State House,123,DEM,John Deatrich,162,119,43,0
+Schuylkill,Pottsville 3-1,State House,123,REP,Tim Twardzik,180,160,20,0
+Schuylkill,Pottsville 3-1,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Pottsville 3-1,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 3-1,State House,123,,Undervotes,1,0,1,0
+Schuylkill,Pottsville 3-3,Registered Voters,,,,377,,,
+Schuylkill,Pottsville 3-3,Ballots Cast,,,,241,183,58,0
+Schuylkill,Pottsville 3-3,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Pottsville 3-3,Governor,,DEM,Josh Shapiro,125,82,43,0
+Schuylkill,Pottsville 3-3,Governor,,REP,Stacy Garrity,112,97,15,0
+Schuylkill,Pottsville 3-3,Governor,,LIB,Ken Krawchuk,3,3,0,0
+Schuylkill,Pottsville 3-3,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Pottsville 3-3,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 3-3,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Pottsville 3-3,U.S. House,,DEM,Rachel Wallace,123,82,41,0
+Schuylkill,Pottsville 3-3,U.S. House,,REP,Dan Meuser,117,100,17,0
+Schuylkill,Pottsville 3-3,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Pottsville 3-3,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 3-3,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Pottsville 3-3,State House,123,DEM,John Deatrich,108,70,38,0
+Schuylkill,Pottsville 3-3,State House,123,REP,Tim Twardzik,132,112,20,0
+Schuylkill,Pottsville 3-3,State House,123,,Write-ins,1,1,0,0
+Schuylkill,Pottsville 3-3,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 3-3,State House,123,,Undervotes,0,0,0,0
+Schuylkill,Pottsville 4th,Registered Voters,,,,1056,,,
+Schuylkill,Pottsville 4th,Ballots Cast,,,,423,326,96,1
+Schuylkill,Pottsville 4th,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Pottsville 4th,Governor,,DEM,Josh Shapiro,268,198,69,1
+Schuylkill,Pottsville 4th,Governor,,REP,Stacy Garrity,139,120,19,0
+Schuylkill,Pottsville 4th,Governor,,LIB,Ken Krawchuk,13,7,6,0
+Schuylkill,Pottsville 4th,Governor,,,Write-ins,2,1,1,0
+Schuylkill,Pottsville 4th,Governor,,,Overvotes,1,0,1,0
+Schuylkill,Pottsville 4th,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Pottsville 4th,U.S. House,,DEM,Rachel Wallace,289,218,70,1
+Schuylkill,Pottsville 4th,U.S. House,,REP,Dan Meuser,128,105,23,0
+Schuylkill,Pottsville 4th,U.S. House,,,Write-ins,3,2,1,0
+Schuylkill,Pottsville 4th,U.S. House,,,Overvotes,1,0,1,0
+Schuylkill,Pottsville 4th,U.S. House,,,Undervotes,2,1,1,0
+Schuylkill,Pottsville 4th,State House,123,DEM,John Deatrich,247,181,65,1
+Schuylkill,Pottsville 4th,State House,123,REP,Tim Twardzik,171,144,27,0
+Schuylkill,Pottsville 4th,State House,123,,Write-ins,2,1,1,0
+Schuylkill,Pottsville 4th,State House,123,,Overvotes,1,0,1,0
+Schuylkill,Pottsville 4th,State House,123,,Undervotes,2,0,2,0
+Schuylkill,Pottsville 5-1,Registered Voters,,,,734,,,
+Schuylkill,Pottsville 5-1,Ballots Cast,,,,257,193,64,0
+Schuylkill,Pottsville 5-1,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Pottsville 5-1,Governor,,DEM,Josh Shapiro,148,104,44,0
+Schuylkill,Pottsville 5-1,Governor,,REP,Stacy Garrity,94,80,14,0
+Schuylkill,Pottsville 5-1,Governor,,LIB,Ken Krawchuk,11,7,4,0
+Schuylkill,Pottsville 5-1,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Pottsville 5-1,Governor,,,Overvotes,2,2,0,0
+Schuylkill,Pottsville 5-1,Governor,,,Undervotes,2,0,2,0
+Schuylkill,Pottsville 5-1,U.S. House,,DEM,Rachel Wallace,147,106,41,0
+Schuylkill,Pottsville 5-1,U.S. House,,REP,Dan Meuser,108,85,23,0
+Schuylkill,Pottsville 5-1,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Pottsville 5-1,U.S. House,,,Overvotes,1,1,0,0
+Schuylkill,Pottsville 5-1,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Pottsville 5-1,State House,123,DEM,John Deatrich,133,89,44,0
+Schuylkill,Pottsville 5-1,State House,123,REP,Tim Twardzik,122,102,20,0
+Schuylkill,Pottsville 5-1,State House,123,,Write-ins,1,1,0,0
+Schuylkill,Pottsville 5-1,State House,123,,Overvotes,1,1,0,0
+Schuylkill,Pottsville 5-1,State House,123,,Undervotes,0,0,0,0
+Schuylkill,Pottsville 5-2,Registered Voters,,,,813,,,
+Schuylkill,Pottsville 5-2,Ballots Cast,,,,376,308,68,0
+Schuylkill,Pottsville 5-2,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Pottsville 5-2,Governor,,DEM,Josh Shapiro,217,162,55,0
+Schuylkill,Pottsville 5-2,Governor,,REP,Stacy Garrity,154,143,11,0
+Schuylkill,Pottsville 5-2,Governor,,LIB,Ken Krawchuk,3,3,0,0
+Schuylkill,Pottsville 5-2,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Pottsville 5-2,Governor,,,Overvotes,1,0,1,0
+Schuylkill,Pottsville 5-2,Governor,,,Undervotes,1,0,1,0
+Schuylkill,Pottsville 5-2,U.S. House,,DEM,Rachel Wallace,196,146,50,0
+Schuylkill,Pottsville 5-2,U.S. House,,REP,Dan Meuser,178,161,17,0
+Schuylkill,Pottsville 5-2,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Pottsville 5-2,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 5-2,U.S. House,,,Undervotes,1,0,1,0
+Schuylkill,Pottsville 5-2,State House,123,DEM,John Deatrich,172,127,45,0
+Schuylkill,Pottsville 5-2,State House,123,REP,Tim Twardzik,202,179,23,0
+Schuylkill,Pottsville 5-2,State House,123,,Write-ins,2,2,0,0
+Schuylkill,Pottsville 5-2,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 5-2,State House,123,,Undervotes,0,0,0,0
+Schuylkill,Pottsville 6th,Registered Voters,,,,756,,,
+Schuylkill,Pottsville 6th,Ballots Cast,,,,368,291,77,0
+Schuylkill,Pottsville 6th,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Pottsville 6th,Governor,,DEM,Josh Shapiro,186,130,56,0
+Schuylkill,Pottsville 6th,Governor,,REP,Stacy Garrity,169,153,16,0
+Schuylkill,Pottsville 6th,Governor,,LIB,Ken Krawchuk,7,6,1,0
+Schuylkill,Pottsville 6th,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Pottsville 6th,Governor,,,Overvotes,3,1,2,0
+Schuylkill,Pottsville 6th,Governor,,,Undervotes,2,0,2,0
+Schuylkill,Pottsville 6th,U.S. House,,DEM,Rachel Wallace,185,126,59,0
+Schuylkill,Pottsville 6th,U.S. House,,REP,Dan Meuser,180,162,18,0
+Schuylkill,Pottsville 6th,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Pottsville 6th,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 6th,U.S. House,,,Undervotes,2,2,0,0
+Schuylkill,Pottsville 6th,State House,123,DEM,John Deatrich,170,119,51,0
+Schuylkill,Pottsville 6th,State House,123,REP,Tim Twardzik,191,168,23,0
+Schuylkill,Pottsville 6th,State House,123,,Write-ins,2,2,0,0
+Schuylkill,Pottsville 6th,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 6th,State House,123,,Undervotes,5,2,3,0
+Schuylkill,Pottsville 7-1,Registered Voters,,,,1133,,,
+Schuylkill,Pottsville 7-1,Ballots Cast,,,,634,471,163,0
+Schuylkill,Pottsville 7-1,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Pottsville 7-1,Governor,,DEM,Josh Shapiro,382,255,127,0
+Schuylkill,Pottsville 7-1,Governor,,REP,Stacy Garrity,235,205,30,0
+Schuylkill,Pottsville 7-1,Governor,,LIB,Ken Krawchuk,10,7,3,0
+Schuylkill,Pottsville 7-1,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Pottsville 7-1,Governor,,,Overvotes,4,2,2,0
+Schuylkill,Pottsville 7-1,Governor,,,Undervotes,3,2,1,0
+Schuylkill,Pottsville 7-1,U.S. House,,DEM,Rachel Wallace,370,250,120,0
+Schuylkill,Pottsville 7-1,U.S. House,,REP,Dan Meuser,261,219,42,0
+Schuylkill,Pottsville 7-1,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Pottsville 7-1,U.S. House,,,Overvotes,2,1,1,0
+Schuylkill,Pottsville 7-1,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Pottsville 7-1,State House,123,DEM,John Deatrich,287,186,101,0
+Schuylkill,Pottsville 7-1,State House,123,REP,Tim Twardzik,342,282,60,0
+Schuylkill,Pottsville 7-1,State House,123,,Write-ins,1,0,1,0
+Schuylkill,Pottsville 7-1,State House,123,,Overvotes,1,1,0,0
+Schuylkill,Pottsville 7-1,State House,123,,Undervotes,3,2,1,0
+Schuylkill,Pottsville 7-2,Registered Voters,,,,1146,,,
+Schuylkill,Pottsville 7-2,Ballots Cast,,,,639,513,125,1
+Schuylkill,Pottsville 7-2,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Pottsville 7-2,Governor,,DEM,Josh Shapiro,417,307,109,1
+Schuylkill,Pottsville 7-2,Governor,,REP,Stacy Garrity,211,197,14,0
+Schuylkill,Pottsville 7-2,Governor,,LIB,Ken Krawchuk,8,7,1,0
+Schuylkill,Pottsville 7-2,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Pottsville 7-2,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 7-2,Governor,,,Undervotes,3,2,1,0
+Schuylkill,Pottsville 7-2,U.S. House,,DEM,Rachel Wallace,411,306,104,1
+Schuylkill,Pottsville 7-2,U.S. House,,REP,Dan Meuser,225,205,20,0
+Schuylkill,Pottsville 7-2,U.S. House,,,Write-ins,2,1,1,0
+Schuylkill,Pottsville 7-2,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 7-2,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Pottsville 7-2,State House,123,DEM,John Deatrich,339,254,84,1
+Schuylkill,Pottsville 7-2,State House,123,REP,Tim Twardzik,297,258,39,0
+Schuylkill,Pottsville 7-2,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Pottsville 7-2,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Pottsville 7-2,State House,123,,Undervotes,3,1,2,0
+Schuylkill,Schuylkill Haven - North,Registered Voters,,,,818,,,
+Schuylkill,Schuylkill Haven - North,Ballots Cast,,,,387,348,38,1
+Schuylkill,Schuylkill Haven - North,Ballots Cast Blank,,,,1,0,1,0
+Schuylkill,Schuylkill Haven - North,Governor,,DEM,Josh Shapiro,188,158,30,0
+Schuylkill,Schuylkill Haven - North,Governor,,REP,Stacy Garrity,193,185,7,1
+Schuylkill,Schuylkill Haven - North,Governor,,LIB,Ken Krawchuk,5,5,0,0
+Schuylkill,Schuylkill Haven - North,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Schuylkill Haven - North,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Schuylkill Haven - North,Governor,,,Undervotes,1,0,1,0
+Schuylkill,Schuylkill Haven - North,U.S. House,,DEM,Rachel Wallace,205,177,28,0
+Schuylkill,Schuylkill Haven - North,U.S. House,,REP,Dan Meuser,180,170,9,1
+Schuylkill,Schuylkill Haven - North,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,Schuylkill Haven - North,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Schuylkill Haven - North,U.S. House,,,Undervotes,1,0,1,0
+Schuylkill,Schuylkill Haven - North,State House,123,DEM,John Deatrich,161,136,25,0
+Schuylkill,Schuylkill Haven - North,State House,123,REP,Tim Twardzik,223,210,12,1
+Schuylkill,Schuylkill Haven - North,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Schuylkill Haven - North,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Schuylkill Haven - North,State House,123,,Undervotes,3,2,1,0
+Schuylkill,Schuylkill Haven - East,Registered Voters,,,,981,,,
+Schuylkill,Schuylkill Haven - East,Ballots Cast,,,,487,420,66,1
+Schuylkill,Schuylkill Haven - East,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Schuylkill Haven - East,Governor,,DEM,Josh Shapiro,244,188,55,1
+Schuylkill,Schuylkill Haven - East,Governor,,REP,Stacy Garrity,232,221,11,0
+Schuylkill,Schuylkill Haven - East,Governor,,LIB,Ken Krawchuk,9,9,0,0
+Schuylkill,Schuylkill Haven - East,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Schuylkill Haven - East,Governor,,,Overvotes,1,1,0,0
+Schuylkill,Schuylkill Haven - East,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Schuylkill Haven - East,U.S. House,,DEM,Rachel Wallace,230,181,48,1
+Schuylkill,Schuylkill Haven - East,U.S. House,,REP,Dan Meuser,255,237,18,0
+Schuylkill,Schuylkill Haven - East,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Schuylkill Haven - East,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Schuylkill Haven - East,U.S. House,,,Undervotes,2,2,0,0
+Schuylkill,Schuylkill Haven - East,State House,123,DEM,John Deatrich,197,154,43,0
+Schuylkill,Schuylkill Haven - East,State House,123,REP,Tim Twardzik,289,265,23,1
+Schuylkill,Schuylkill Haven - East,State House,123,,Write-ins,1,1,0,0
+Schuylkill,Schuylkill Haven - East,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Schuylkill Haven - East,State House,123,,Undervotes,0,0,0,0
+Schuylkill,Schuylkill Haven - South,Registered Voters,,,,985,,,
+Schuylkill,Schuylkill Haven - South,Ballots Cast,,,,419,342,76,1
+Schuylkill,Schuylkill Haven - South,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Schuylkill Haven - South,Governor,,DEM,Josh Shapiro,196,143,52,1
+Schuylkill,Schuylkill Haven - South,Governor,,REP,Stacy Garrity,213,189,24,0
+Schuylkill,Schuylkill Haven - South,Governor,,LIB,Ken Krawchuk,8,8,0,0
+Schuylkill,Schuylkill Haven - South,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Schuylkill Haven - South,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Schuylkill Haven - South,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Schuylkill Haven - South,U.S. House,,DEM,Rachel Wallace,186,137,48,1
+Schuylkill,Schuylkill Haven - South,U.S. House,,REP,Dan Meuser,231,203,28,0
+Schuylkill,Schuylkill Haven - South,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Schuylkill Haven - South,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Schuylkill Haven - South,U.S. House,,,Undervotes,2,2,0,0
+Schuylkill,Schuylkill Haven - South,State House,123,DEM,John Deatrich,166,122,43,1
+Schuylkill,Schuylkill Haven - South,State House,123,REP,Tim Twardzik,252,220,32,0
+Schuylkill,Schuylkill Haven - South,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Schuylkill Haven - South,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Schuylkill Haven - South,State House,123,,Undervotes,1,0,1,0
+Schuylkill,Schuylkill Haven - West,Registered Voters,,,,805,,,
+Schuylkill,Schuylkill Haven - West,Ballots Cast,,,,464,418,45,1
+Schuylkill,Schuylkill Haven - West,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Schuylkill Haven - West,Governor,,DEM,Josh Shapiro,187,146,40,1
+Schuylkill,Schuylkill Haven - West,Governor,,REP,Stacy Garrity,263,259,4,0
+Schuylkill,Schuylkill Haven - West,Governor,,LIB,Ken Krawchuk,11,10,1,0
+Schuylkill,Schuylkill Haven - West,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Schuylkill Haven - West,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Schuylkill Haven - West,Governor,,,Undervotes,2,2,0,0
+Schuylkill,Schuylkill Haven - West,U.S. House,,DEM,Rachel Wallace,189,151,37,1
+Schuylkill,Schuylkill Haven - West,U.S. House,,REP,Dan Meuser,273,265,8,0
+Schuylkill,Schuylkill Haven - West,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Schuylkill Haven - West,U.S. House,,,Overvotes,1,1,0,0
+Schuylkill,Schuylkill Haven - West,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Schuylkill Haven - West,State House,123,DEM,John Deatrich,144,110,33,1
+Schuylkill,Schuylkill Haven - West,State House,123,REP,Tim Twardzik,317,305,12,0
+Schuylkill,Schuylkill Haven - West,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Schuylkill Haven - West,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Schuylkill Haven - West,State House,123,,Undervotes,3,3,0,0
+Schuylkill,South Manheim Twp.,Registered Voters,,,,2074,,,
+Schuylkill,South Manheim Twp.,Ballots Cast,,,,1221,935,284,2
+Schuylkill,South Manheim Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,South Manheim Twp.,Governor,,DEM,Josh Shapiro,434,238,195,1
+Schuylkill,South Manheim Twp.,Governor,,REP,Stacy Garrity,759,673,85,1
+Schuylkill,South Manheim Twp.,Governor,,LIB,Ken Krawchuk,20,18,2,0
+Schuylkill,South Manheim Twp.,Governor,,,Write-ins,0,0,0,0
+Schuylkill,South Manheim Twp.,Governor,,,Overvotes,4,3,1,0
+Schuylkill,South Manheim Twp.,Governor,,,Undervotes,4,3,1,0
+Schuylkill,South Manheim Twp.,U.S. House,,DEM,Rachel Wallace,390,203,186,1
+Schuylkill,South Manheim Twp.,U.S. House,,REP,Dan Meuser,823,726,96,1
+Schuylkill,South Manheim Twp.,U.S. House,,,Write-ins,2,2,0,0
+Schuylkill,South Manheim Twp.,U.S. House,,,Overvotes,1,0,1,0
+Schuylkill,South Manheim Twp.,U.S. House,,,Undervotes,5,4,1,0
+Schuylkill,South Manheim Twp.,State House,124,DEM,Tina Burns,344,170,173,1
+Schuylkill,South Manheim Twp.,State House,124,REP,Jamie Barton,872,761,110,1
+Schuylkill,South Manheim Twp.,State House,124,,Write-ins,1,1,0,0
+Schuylkill,South Manheim Twp.,State House,124,,Overvotes,0,0,0,0
+Schuylkill,South Manheim Twp.,State House,124,,Undervotes,4,3,1,0
+Schuylkill,Tower City,Registered Voters,,,,807,,,
+Schuylkill,Tower City,Ballots Cast,,,,375,327,46,2
+Schuylkill,Tower City,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Tower City,Governor,,DEM,Josh Shapiro,115,87,27,1
+Schuylkill,Tower City,Governor,,REP,Stacy Garrity,250,231,18,1
+Schuylkill,Tower City,Governor,,LIB,Ken Krawchuk,5,4,1,0
+Schuylkill,Tower City,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Tower City,Governor,,,Overvotes,4,4,0,0
+Schuylkill,Tower City,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Tower City,U.S. House,,DEM,Rachel Wallace,101,74,26,1
+Schuylkill,Tower City,U.S. House,,REP,Dan Meuser,272,252,19,1
+Schuylkill,Tower City,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Tower City,U.S. House,,,Overvotes,1,1,0,0
+Schuylkill,Tower City,U.S. House,,,Undervotes,1,0,1,0
+Schuylkill,Tower City,State House,107,DEM,Ryan T. Coleman,97,71,25,1
+Schuylkill,Tower City,State House,107,REP,Joanne Stehr,274,254,19,1
+Schuylkill,Tower City,State House,107,,Write-ins,0,0,0,0
+Schuylkill,Tower City,State House,107,,Overvotes,1,0,1,0
+Schuylkill,Tower City,State House,107,,Undervotes,3,2,1,0
+Schuylkill,Tremont,Registered Voters,,,,990,,,
+Schuylkill,Tremont,Ballots Cast,,,,455,364,91,0
+Schuylkill,Tremont,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Tremont,Governor,,DEM,Josh Shapiro,170,121,49,0
+Schuylkill,Tremont,Governor,,REP,Stacy Garrity,264,228,36,0
+Schuylkill,Tremont,Governor,,LIB,Ken Krawchuk,12,10,2,0
+Schuylkill,Tremont,Governor,,,Write-ins,4,4,0,0
+Schuylkill,Tremont,Governor,,,Overvotes,2,1,1,0
+Schuylkill,Tremont,Governor,,,Undervotes,3,0,3,0
+Schuylkill,Tremont,U.S. House,,DEM,Rachel Wallace,162,118,44,0
+Schuylkill,Tremont,U.S. House,,REP,Dan Meuser,289,243,46,0
+Schuylkill,Tremont,U.S. House,,,Write-ins,2,2,0,0
+Schuylkill,Tremont,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Tremont,U.S. House,,,Undervotes,2,1,1,0
+Schuylkill,Tremont,State House,107,DEM,Ryan T. Coleman,126,92,34,0
+Schuylkill,Tremont,State House,107,REP,Joanne Stehr,325,270,55,0
+Schuylkill,Tremont,State House,107,,Write-ins,2,2,0,0
+Schuylkill,Tremont,State House,107,,Overvotes,0,0,0,0
+Schuylkill,Tremont,State House,107,,Undervotes,2,0,2,0
+Schuylkill,Tremont Twp.,Registered Voters,,,,150,,,
+Schuylkill,Tremont Twp.,Ballots Cast,,,,82,72,10,0
+Schuylkill,Tremont Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Tremont Twp.,Governor,,DEM,Josh Shapiro,25,21,4,0
+Schuylkill,Tremont Twp.,Governor,,REP,Stacy Garrity,57,51,6,0
+Schuylkill,Tremont Twp.,Governor,,LIB,Ken Krawchuk,0,0,0,0
+Schuylkill,Tremont Twp.,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Tremont Twp.,Governor,,,Overvotes,0,0,0,0
+Schuylkill,Tremont Twp.,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Tremont Twp.,U.S. House,,DEM,Rachel Wallace,24,20,4,0
+Schuylkill,Tremont Twp.,U.S. House,,REP,Dan Meuser,57,51,6,0
+Schuylkill,Tremont Twp.,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Tremont Twp.,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Tremont Twp.,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Tremont Twp.,State House,107,DEM,Ryan T. Coleman,20,16,4,0
+Schuylkill,Tremont Twp.,State House,107,REP,Joanne Stehr,62,56,6,0
+Schuylkill,Tremont Twp.,State House,107,,Write-ins,0,0,0,0
+Schuylkill,Tremont Twp.,State House,107,,Overvotes,0,0,0,0
+Schuylkill,Tremont Twp.,State House,107,,Undervotes,0,0,0,0
+Schuylkill,Upper Mahantongo Twp.,Registered Voters,,,,414,,,
+Schuylkill,Upper Mahantongo Twp.,Ballots Cast,,,,239,215,24,0
+Schuylkill,Upper Mahantongo Twp.,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Upper Mahantongo Twp.,Governor,,DEM,Josh Shapiro,57,39,18,0
+Schuylkill,Upper Mahantongo Twp.,Governor,,REP,Stacy Garrity,174,168,6,0
+Schuylkill,Upper Mahantongo Twp.,Governor,,LIB,Ken Krawchuk,6,6,0,0
+Schuylkill,Upper Mahantongo Twp.,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Upper Mahantongo Twp.,Governor,,,Overvotes,2,2,0,0
+Schuylkill,Upper Mahantongo Twp.,Governor,,,Undervotes,0,0,0,0
+Schuylkill,Upper Mahantongo Twp.,U.S. House,,DEM,Rachel Wallace,49,33,16,0
+Schuylkill,Upper Mahantongo Twp.,U.S. House,,REP,Dan Meuser,190,182,8,0
+Schuylkill,Upper Mahantongo Twp.,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Upper Mahantongo Twp.,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Upper Mahantongo Twp.,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Upper Mahantongo Twp.,State House,107,DEM,Ryan T. Coleman,28,19,9,0
+Schuylkill,Upper Mahantongo Twp.,State House,107,REP,Joanne Stehr,209,194,15,0
+Schuylkill,Upper Mahantongo Twp.,State House,107,,Write-ins,0,0,0,0
+Schuylkill,Upper Mahantongo Twp.,State House,107,,Overvotes,0,0,0,0
+Schuylkill,Upper Mahantongo Twp.,State House,107,,Undervotes,2,2,0,0
+Schuylkill,Washington Twp. - North,Registered Voters,,,,1076,,,
+Schuylkill,Washington Twp. - North,Ballots Cast,,,,607,507,99,1
+Schuylkill,Washington Twp. - North,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Washington Twp. - North,Governor,,DEM,Josh Shapiro,206,144,61,1
+Schuylkill,Washington Twp. - North,Governor,,REP,Stacy Garrity,394,357,37,0
+Schuylkill,Washington Twp. - North,Governor,,LIB,Ken Krawchuk,5,4,1,0
+Schuylkill,Washington Twp. - North,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Washington Twp. - North,Governor,,,Overvotes,1,1,0,0
+Schuylkill,Washington Twp. - North,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Washington Twp. - North,U.S. House,,DEM,Rachel Wallace,187,134,52,1
+Schuylkill,Washington Twp. - North,U.S. House,,REP,Dan Meuser,420,373,47,0
+Schuylkill,Washington Twp. - North,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Washington Twp. - North,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Washington Twp. - North,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Washington Twp. - North,State House,107,DEM,Ryan T. Coleman,162,116,45,1
+Schuylkill,Washington Twp. - North,State House,107,REP,Joanne Stehr,443,389,54,0
+Schuylkill,Washington Twp. - North,State House,107,,Write-ins,0,0,0,0
+Schuylkill,Washington Twp. - North,State House,107,,Overvotes,0,0,0,0
+Schuylkill,Washington Twp. - North,State House,107,,Undervotes,2,2,0,0
+Schuylkill,Washington Twp. - South,Registered Voters,,,,996,,,
+Schuylkill,Washington Twp. - South,Ballots Cast,,,,553,470,83,0
+Schuylkill,Washington Twp. - South,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Washington Twp. - South,Governor,,DEM,Josh Shapiro,177,122,55,0
+Schuylkill,Washington Twp. - South,Governor,,REP,Stacy Garrity,362,335,27,0
+Schuylkill,Washington Twp. - South,Governor,,LIB,Ken Krawchuk,10,9,1,0
+Schuylkill,Washington Twp. - South,Governor,,,Write-ins,1,1,0,0
+Schuylkill,Washington Twp. - South,Governor,,,Overvotes,2,2,0,0
+Schuylkill,Washington Twp. - South,Governor,,,Undervotes,1,1,0,0
+Schuylkill,Washington Twp. - South,U.S. House,,DEM,Rachel Wallace,163,109,54,0
+Schuylkill,Washington Twp. - South,U.S. House,,REP,Dan Meuser,387,359,28,0
+Schuylkill,Washington Twp. - South,U.S. House,,,Write-ins,2,1,1,0
+Schuylkill,Washington Twp. - South,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Washington Twp. - South,U.S. House,,,Undervotes,1,1,0,0
+Schuylkill,Washington Twp. - South,State House,107,DEM,Ryan T. Coleman,140,90,50,0
+Schuylkill,Washington Twp. - South,State House,107,REP,Joanne Stehr,410,378,32,0
+Schuylkill,Washington Twp. - South,State House,107,,Write-ins,1,1,0,0
+Schuylkill,Washington Twp. - South,State House,107,,Overvotes,0,0,0,0
+Schuylkill,Washington Twp. - South,State House,107,,Undervotes,2,1,1,0
+Schuylkill,Wayne Twp. 1st,Registered Voters,,,,1286,,,
+Schuylkill,Wayne Twp. 1st,Ballots Cast,,,,733,597,135,1
+Schuylkill,Wayne Twp. 1st,Ballots Cast Blank,,,,1,0,1,0
+Schuylkill,Wayne Twp. 1st,Governor,,DEM,Josh Shapiro,278,183,94,1
+Schuylkill,Wayne Twp. 1st,Governor,,REP,Stacy Garrity,429,395,34,0
+Schuylkill,Wayne Twp. 1st,Governor,,LIB,Ken Krawchuk,19,16,3,0
+Schuylkill,Wayne Twp. 1st,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Wayne Twp. 1st,Governor,,,Overvotes,3,2,1,0
+Schuylkill,Wayne Twp. 1st,Governor,,,Undervotes,4,1,3,0
+Schuylkill,Wayne Twp. 1st,U.S. House,,DEM,Rachel Wallace,247,165,81,1
+Schuylkill,Wayne Twp. 1st,U.S. House,,REP,Dan Meuser,480,427,53,0
+Schuylkill,Wayne Twp. 1st,U.S. House,,,Write-ins,2,2,0,0
+Schuylkill,Wayne Twp. 1st,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Wayne Twp. 1st,U.S. House,,,Undervotes,4,3,1,0
+Schuylkill,Wayne Twp. 1st,State House,123,DEM,John Deatrich,215,140,74,1
+Schuylkill,Wayne Twp. 1st,State House,123,REP,Tim Twardzik,512,455,57,0
+Schuylkill,Wayne Twp. 1st,State House,123,,Write-ins,3,1,2,0
+Schuylkill,Wayne Twp. 1st,State House,123,,Overvotes,1,1,0,0
+Schuylkill,Wayne Twp. 1st,State House,123,,Undervotes,2,0,2,0
+Schuylkill,Wayne Twp. 2nd,Registered Voters,,,,1251,,,
+Schuylkill,Wayne Twp. 2nd,Ballots Cast,,,,751,630,120,1
+Schuylkill,Wayne Twp. 2nd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Wayne Twp. 2nd,Governor,,DEM,Josh Shapiro,262,182,79,1
+Schuylkill,Wayne Twp. 2nd,Governor,,REP,Stacy Garrity,472,433,39,0
+Schuylkill,Wayne Twp. 2nd,Governor,,LIB,Ken Krawchuk,12,11,1,0
+Schuylkill,Wayne Twp. 2nd,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Wayne Twp. 2nd,Governor,,,Overvotes,2,1,1,0
+Schuylkill,Wayne Twp. 2nd,Governor,,,Undervotes,3,3,0,0
+Schuylkill,Wayne Twp. 2nd,U.S. House,,DEM,Rachel Wallace,244,172,71,1
+Schuylkill,Wayne Twp. 2nd,U.S. House,,REP,Dan Meuser,505,456,49,0
+Schuylkill,Wayne Twp. 2nd,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Wayne Twp. 2nd,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Wayne Twp. 2nd,U.S. House,,,Undervotes,2,2,0,0
+Schuylkill,Wayne Twp. 2nd,State House,123,DEM,John Deatrich,201,135,65,1
+Schuylkill,Wayne Twp. 2nd,State House,123,REP,Tim Twardzik,548,493,55,0
+Schuylkill,Wayne Twp. 2nd,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Wayne Twp. 2nd,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Wayne Twp. 2nd,State House,123,,Undervotes,2,2,0,0
+Schuylkill,North Manheim Twp. 1st,Registered Voters,,,,1110,,,
+Schuylkill,North Manheim Twp. 1st,Ballots Cast,,,,666,527,139,0
+Schuylkill,North Manheim Twp. 1st,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,North Manheim Twp. 1st,Governor,,DEM,Josh Shapiro,286,181,105,0
+Schuylkill,North Manheim Twp. 1st,Governor,,REP,Stacy Garrity,365,334,31,0
+Schuylkill,North Manheim Twp. 1st,Governor,,LIB,Ken Krawchuk,12,10,2,0
+Schuylkill,North Manheim Twp. 1st,Governor,,,Write-ins,1,1,0,0
+Schuylkill,North Manheim Twp. 1st,Governor,,,Overvotes,2,1,1,0
+Schuylkill,North Manheim Twp. 1st,Governor,,,Undervotes,0,0,0,0
+Schuylkill,North Manheim Twp. 1st,U.S. House,,DEM,Rachel Wallace,252,163,89,0
+Schuylkill,North Manheim Twp. 1st,U.S. House,,REP,Dan Meuser,411,362,49,0
+Schuylkill,North Manheim Twp. 1st,U.S. House,,,Write-ins,3,2,1,0
+Schuylkill,North Manheim Twp. 1st,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,North Manheim Twp. 1st,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,North Manheim Twp. 1st,State House,123,DEM,John Deatrich,229,152,77,0
+Schuylkill,North Manheim Twp. 1st,State House,123,REP,Tim Twardzik,436,375,61,0
+Schuylkill,North Manheim Twp. 1st,State House,123,,Write-ins,0,0,0,0
+Schuylkill,North Manheim Twp. 1st,State House,123,,Overvotes,0,0,0,0
+Schuylkill,North Manheim Twp. 1st,State House,123,,Undervotes,1,0,1,0
+Schuylkill,West Penn Twp. 3rd,Registered Voters,,,,1103,,,
+Schuylkill,West Penn Twp. 3rd,Ballots Cast,,,,650,557,91,2
+Schuylkill,West Penn Twp. 3rd,Ballots Cast Blank,,,,1,1,0,0
+Schuylkill,West Penn Twp. 3rd,Governor,,DEM,Josh Shapiro,189,133,54,2
+Schuylkill,West Penn Twp. 3rd,Governor,,REP,Stacy Garrity,455,418,37,0
+Schuylkill,West Penn Twp. 3rd,Governor,,LIB,Ken Krawchuk,5,5,0,0
+Schuylkill,West Penn Twp. 3rd,Governor,,,Write-ins,0,0,0,0
+Schuylkill,West Penn Twp. 3rd,Governor,,,Overvotes,0,0,0,0
+Schuylkill,West Penn Twp. 3rd,Governor,,,Undervotes,1,1,0,0
+Schuylkill,West Penn Twp. 3rd,U.S. House,,DEM,Rachel Wallace,160,110,48,2
+Schuylkill,West Penn Twp. 3rd,U.S. House,,REP,Dan Meuser,487,445,42,0
+Schuylkill,West Penn Twp. 3rd,U.S. House,,,Write-ins,1,1,0,0
+Schuylkill,West Penn Twp. 3rd,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,West Penn Twp. 3rd,U.S. House,,,Undervotes,2,1,1,0
+Schuylkill,West Penn Twp. 3rd,State House,124,DEM,Tina Burns,148,98,48,2
+Schuylkill,West Penn Twp. 3rd,State House,124,REP,Jamie Barton,501,458,43,0
+Schuylkill,West Penn Twp. 3rd,State House,124,,Write-ins,0,0,0,0
+Schuylkill,West Penn Twp. 3rd,State House,124,,Overvotes,0,0,0,0
+Schuylkill,West Penn Twp. 3rd,State House,124,,Undervotes,1,1,0,0
+Schuylkill,Wayne Twp. 3rd,Registered Voters,,,,1323,,,
+Schuylkill,Wayne Twp. 3rd,Ballots Cast,,,,767,641,125,1
+Schuylkill,Wayne Twp. 3rd,Ballots Cast Blank,,,,0,0,0,0
+Schuylkill,Wayne Twp. 3rd,Governor,,DEM,Josh Shapiro,288,194,94,0
+Schuylkill,Wayne Twp. 3rd,Governor,,REP,Stacy Garrity,469,439,29,1
+Schuylkill,Wayne Twp. 3rd,Governor,,LIB,Ken Krawchuk,6,5,1,0
+Schuylkill,Wayne Twp. 3rd,Governor,,,Write-ins,0,0,0,0
+Schuylkill,Wayne Twp. 3rd,Governor,,,Overvotes,2,2,0,0
+Schuylkill,Wayne Twp. 3rd,Governor,,,Undervotes,2,1,1,0
+Schuylkill,Wayne Twp. 3rd,U.S. House,,DEM,Rachel Wallace,270,181,88,1
+Schuylkill,Wayne Twp. 3rd,U.S. House,,REP,Dan Meuser,497,460,37,0
+Schuylkill,Wayne Twp. 3rd,U.S. House,,,Write-ins,0,0,0,0
+Schuylkill,Wayne Twp. 3rd,U.S. House,,,Overvotes,0,0,0,0
+Schuylkill,Wayne Twp. 3rd,U.S. House,,,Undervotes,0,0,0,0
+Schuylkill,Wayne Twp. 3rd,State House,123,DEM,John Deatrich,246,160,85,1
+Schuylkill,Wayne Twp. 3rd,State House,123,REP,Tim Twardzik,521,481,40,0
+Schuylkill,Wayne Twp. 3rd,State House,123,,Write-ins,0,0,0,0
+Schuylkill,Wayne Twp. 3rd,State House,123,,Overvotes,0,0,0,0
+Schuylkill,Wayne Twp. 3rd,State House,123,,Undervotes,0,0,0,0

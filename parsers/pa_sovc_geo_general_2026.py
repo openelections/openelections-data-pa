@@ -37,6 +37,7 @@ I = lambda s: int(s.replace(",", ""))
 
 def office_of(text):
     t = re.sub(r"\((\d+)(?:st|nd|rd|th) District\)", r"\1TH DISTRICT", text, flags=re.I)
+    t = re.sub(r"`?\s*(\d+)\s+Dist\b", r" District \1", t, flags=re.I)
     sw = statewide_handler(t.strip())
     if sw:
         return sw

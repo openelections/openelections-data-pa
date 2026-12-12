@@ -1,0 +1,1341 @@
+county,precinct,office,district,party,candidate,votes,election_day,mail,provisional
+Somerset,Addison Borough,Governor,,DEM,Josh Shapiro,30,21,9,0
+Somerset,Addison Borough,Governor,,REP,Stacy Garrity,38,35,3,0
+Somerset,Addison Borough,Governor,,LIB,Ken Krawchuk,2,1,1,0
+Somerset,Addison Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,Addison Borough,Governor,,,Overvotes,0,0,0,0
+Somerset,Addison Borough,Governor,,,Undervotes,1,0,1,0
+Somerset,Addison Borough,U.S. House,14,DEM,Alan Bradstock,24,18,6,0
+Somerset,Addison Borough,U.S. House,14,REP,Guy Reschenthaler,47,39,8,0
+Somerset,Addison Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Addison Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Addison Borough,U.S. House,14,,Undervotes,0,0,0,0
+Somerset,Addison Borough,State Senate,32,DEM,Jacob Cecil,27,20,7,0
+Somerset,Addison Borough,State Senate,32,REP,Pat Stefano,44,37,7,0
+Somerset,Addison Borough,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Addison Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Addison Borough,State Senate,32,,Undervotes,0,0,0,0
+Somerset,Addison Borough,State House,69,REP,Carl Walker Metzgar,54,43,11,0
+Somerset,Addison Borough,State House,69,,Write-ins,7,7,0,0
+Somerset,Addison Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,Addison Borough,State House,69,,Undervotes,10,7,3,0
+Somerset,Addison Township,Governor,,DEM,Josh Shapiro,104,73,31,0
+Somerset,Addison Township,Governor,,REP,Stacy Garrity,223,207,16,0
+Somerset,Addison Township,Governor,,LIB,Ken Krawchuk,7,7,0,0
+Somerset,Addison Township,Governor,,,Write-ins,1,1,0,0
+Somerset,Addison Township,Governor,,,Overvotes,0,0,0,0
+Somerset,Addison Township,Governor,,,Undervotes,1,1,0,0
+Somerset,Addison Township,U.S. House,14,DEM,Alan Bradstock,92,63,29,0
+Somerset,Addison Township,U.S. House,14,REP,Guy Reschenthaler,245,226,19,0
+Somerset,Addison Township,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Addison Township,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Addison Township,U.S. House,14,,Undervotes,0,0,0,0
+Somerset,Addison Township,State Senate,32,DEM,Jacob Cecil,77,52,25,0
+Somerset,Addison Township,State Senate,32,REP,Pat Stefano,259,237,22,0
+Somerset,Addison Township,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Addison Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Addison Township,State Senate,32,,Undervotes,0,0,0,0
+Somerset,Addison Township,State House,69,REP,Carl Walker Metzgar,281,255,26,0
+Somerset,Addison Township,State House,69,,Write-ins,8,5,3,0
+Somerset,Addison Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Addison Township,State House,69,,Undervotes,47,29,18,0
+Somerset,Allegheny Township,Governor,,DEM,Josh Shapiro,64,47,17,0
+Somerset,Allegheny Township,Governor,,REP,Stacy Garrity,206,189,17,0
+Somerset,Allegheny Township,Governor,,LIB,Ken Krawchuk,4,4,0,0
+Somerset,Allegheny Township,Governor,,,Write-ins,0,0,0,0
+Somerset,Allegheny Township,Governor,,,Overvotes,0,0,0,0
+Somerset,Allegheny Township,Governor,,,Undervotes,1,1,0,0
+Somerset,Allegheny Township,U.S. House,14,DEM,Alan Bradstock,51,36,15,0
+Somerset,Allegheny Township,U.S. House,14,REP,Guy Reschenthaler,223,204,19,0
+Somerset,Allegheny Township,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Allegheny Township,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Allegheny Township,U.S. House,14,,Undervotes,1,1,0,0
+Somerset,Allegheny Township,State Senate,32,DEM,Jacob Cecil,41,27,14,0
+Somerset,Allegheny Township,State Senate,32,REP,Pat Stefano,233,213,20,0
+Somerset,Allegheny Township,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Allegheny Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Allegheny Township,State Senate,32,,Undervotes,0,0,0,0
+Somerset,Allegheny Township,State House,69,REP,Carl Walker Metzgar,239,213,26,0
+Somerset,Allegheny Township,State House,69,,Write-ins,10,8,2,0
+Somerset,Allegheny Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Allegheny Township,State House,69,,Undervotes,26,20,6,0
+Somerset,Benson Borough,Governor,,DEM,Josh Shapiro,31,23,8,0
+Somerset,Benson Borough,Governor,,REP,Stacy Garrity,43,39,4,0
+Somerset,Benson Borough,Governor,,LIB,Ken Krawchuk,4,4,0,0
+Somerset,Benson Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,Benson Borough,Governor,,,Overvotes,0,0,0,0
+Somerset,Benson Borough,Governor,,,Undervotes,0,0,0,0
+Somerset,Benson Borough,U.S. House,14,DEM,Alan Bradstock,28,20,8,0
+Somerset,Benson Borough,U.S. House,14,REP,Guy Reschenthaler,50,46,4,0
+Somerset,Benson Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Benson Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Benson Borough,U.S. House,14,,Undervotes,0,0,0,0
+Somerset,Benson Borough,State Senate,32,DEM,Jacob Cecil,28,20,8,0
+Somerset,Benson Borough,State Senate,32,REP,Pat Stefano,50,46,4,0
+Somerset,Benson Borough,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Benson Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Benson Borough,State Senate,32,,Undervotes,0,0,0,0
+Somerset,Benson Borough,State House,69,REP,Carl Walker Metzgar,64,57,7,0
+Somerset,Benson Borough,State House,69,,Write-ins,2,2,0,0
+Somerset,Benson Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,Benson Borough,State House,69,,Undervotes,12,7,5,0
+Somerset,Berlin Borough,Governor,,DEM,Josh Shapiro,225,173,52,0
+Somerset,Berlin Borough,Governor,,REP,Stacy Garrity,483,447,36,0
+Somerset,Berlin Borough,Governor,,LIB,Ken Krawchuk,10,9,1,0
+Somerset,Berlin Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,Berlin Borough,Governor,,,Overvotes,0,0,0,0
+Somerset,Berlin Borough,Governor,,,Undervotes,4,3,1,0
+Somerset,Berlin Borough,U.S. House,14,DEM,Alan Bradstock,191,148,43,0
+Somerset,Berlin Borough,U.S. House,14,REP,Guy Reschenthaler,527,480,47,0
+Somerset,Berlin Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Berlin Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Berlin Borough,U.S. House,14,,Undervotes,4,4,0,0
+Somerset,Berlin Borough,State Senate,32,DEM,Jacob Cecil,152,120,32,0
+Somerset,Berlin Borough,State Senate,32,REP,Pat Stefano,565,507,58,0
+Somerset,Berlin Borough,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Berlin Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Berlin Borough,State Senate,32,,Undervotes,5,5,0,0
+Somerset,Berlin Borough,State House,69,REP,Carl Walker Metzgar,638,569,69,0
+Somerset,Berlin Borough,State House,69,,Write-ins,27,26,1,0
+Somerset,Berlin Borough,State House,69,,Overvotes,1,1,0,0
+Somerset,Berlin Borough,State House,69,,Undervotes,56,36,20,0
+Somerset,Black Township,Governor,,DEM,Josh Shapiro,58,46,12,0
+Somerset,Black Township,Governor,,REP,Stacy Garrity,254,246,8,0
+Somerset,Black Township,Governor,,LIB,Ken Krawchuk,6,5,1,0
+Somerset,Black Township,Governor,,,Write-ins,0,0,0,0
+Somerset,Black Township,Governor,,,Overvotes,1,1,0,0
+Somerset,Black Township,Governor,,,Undervotes,4,4,0,0
+Somerset,Black Township,U.S. House,14,DEM,Alan Bradstock,43,33,10,0
+Somerset,Black Township,U.S. House,14,REP,Guy Reschenthaler,278,269,9,0
+Somerset,Black Township,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Black Township,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Black Township,U.S. House,14,,Undervotes,2,0,2,0
+Somerset,Black Township,State Senate,32,DEM,Jacob Cecil,35,26,9,0
+Somerset,Black Township,State Senate,32,REP,Pat Stefano,286,276,10,0
+Somerset,Black Township,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Black Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Black Township,State Senate,32,,Undervotes,2,0,2,0
+Somerset,Black Township,State House,69,REP,Carl Walker Metzgar,300,287,13,0
+Somerset,Black Township,State House,69,,Write-ins,6,5,1,0
+Somerset,Black Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Black Township,State House,69,,Undervotes,17,10,7,0
+Somerset,Boswell Borough,Governor,,DEM,Josh Shapiro,162,123,39,0
+Somerset,Boswell Borough,Governor,,REP,Stacy Garrity,228,215,13,0
+Somerset,Boswell Borough,Governor,,LIB,Ken Krawchuk,12,11,1,0
+Somerset,Boswell Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,Boswell Borough,Governor,,,Overvotes,0,0,0,0
+Somerset,Boswell Borough,Governor,,,Undervotes,1,0,1,0
+Somerset,Boswell Borough,U.S. House,14,DEM,Alan Bradstock,150,111,39,0
+Somerset,Boswell Borough,U.S. House,14,REP,Guy Reschenthaler,247,232,15,0
+Somerset,Boswell Borough,U.S. House,14,,Write-ins,2,2,0,0
+Somerset,Boswell Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Boswell Borough,U.S. House,14,,Undervotes,4,4,0,0
+Somerset,Boswell Borough,State Senate,32,DEM,Jacob Cecil,134,97,37,0
+Somerset,Boswell Borough,State Senate,32,REP,Pat Stefano,264,248,16,0
+Somerset,Boswell Borough,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Boswell Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Boswell Borough,State Senate,32,,Undervotes,4,3,1,0
+Somerset,Boswell Borough,State House,69,REP,Carl Walker Metzgar,325,298,27,0
+Somerset,Boswell Borough,State House,69,,Write-ins,25,21,4,0
+Somerset,Boswell Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,Boswell Borough,State House,69,,Undervotes,53,30,23,0
+Somerset,Brothersvalley Township,Governor,,DEM,Josh Shapiro,193,133,60,0
+Somerset,Brothersvalley Township,Governor,,REP,Stacy Garrity,691,636,55,0
+Somerset,Brothersvalley Township,Governor,,LIB,Ken Krawchuk,22,16,6,0
+Somerset,Brothersvalley Township,Governor,,,Write-ins,3,2,1,0
+Somerset,Brothersvalley Township,Governor,,,Overvotes,1,0,1,0
+Somerset,Brothersvalley Township,Governor,,,Undervotes,2,2,0,0
+Somerset,Brothersvalley Township,U.S. House,14,DEM,Alan Bradstock,149,97,52,0
+Somerset,Brothersvalley Township,U.S. House,14,REP,Guy Reschenthaler,757,686,71,0
+Somerset,Brothersvalley Township,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Brothersvalley Township,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Brothersvalley Township,U.S. House,14,,Undervotes,6,6,0,0
+Somerset,Brothersvalley Township,State Senate,32,DEM,Jacob Cecil,121,73,48,0
+Somerset,Brothersvalley Township,State Senate,32,REP,Pat Stefano,787,712,75,0
+Somerset,Brothersvalley Township,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Brothersvalley Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Brothersvalley Township,State Senate,32,,Undervotes,3,3,0,0
+Somerset,Brothersvalley Township,State House,69,REP,Carl Walker Metzgar,831,728,103,0
+Somerset,Brothersvalley Township,State House,69,,Write-ins,21,20,1,0
+Somerset,Brothersvalley Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Brothersvalley Township,State House,69,,Undervotes,60,41,19,0
+Somerset,Casselman Borough,Governor,,DEM,Josh Shapiro,9,9,0,0
+Somerset,Casselman Borough,Governor,,REP,Stacy Garrity,22,22,0,0
+Somerset,Casselman Borough,Governor,,LIB,Ken Krawchuk,2,2,0,0
+Somerset,Casselman Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,Casselman Borough,Governor,,,Overvotes,0,0,0,0
+Somerset,Casselman Borough,Governor,,,Undervotes,0,0,0,0
+Somerset,Casselman Borough,U.S. House,14,DEM,Alan Bradstock,6,6,0,0
+Somerset,Casselman Borough,U.S. House,14,REP,Guy Reschenthaler,27,27,0,0
+Somerset,Casselman Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Casselman Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Casselman Borough,U.S. House,14,,Undervotes,0,0,0,0
+Somerset,Casselman Borough,State Senate,32,DEM,Jacob Cecil,6,6,0,0
+Somerset,Casselman Borough,State Senate,32,REP,Pat Stefano,27,27,0,0
+Somerset,Casselman Borough,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Casselman Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Casselman Borough,State Senate,32,,Undervotes,0,0,0,0
+Somerset,Casselman Borough,State House,69,REP,Carl Walker Metzgar,30,30,0,0
+Somerset,Casselman Borough,State House,69,,Write-ins,0,0,0,0
+Somerset,Casselman Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,Casselman Borough,State House,69,,Undervotes,3,3,0,0
+Somerset,Central City Borough,Governor,,DEM,Josh Shapiro,110,85,25,0
+Somerset,Central City Borough,Governor,,REP,Stacy Garrity,224,210,13,1
+Somerset,Central City Borough,Governor,,LIB,Ken Krawchuk,8,6,2,0
+Somerset,Central City Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,Central City Borough,Governor,,,Overvotes,3,1,2,0
+Somerset,Central City Borough,Governor,,,Undervotes,0,0,0,0
+Somerset,Central City Borough,U.S. House,14,DEM,Alan Bradstock,100,79,21,0
+Somerset,Central City Borough,U.S. House,14,REP,Guy Reschenthaler,242,220,21,1
+Somerset,Central City Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Central City Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Central City Borough,U.S. House,14,,Undervotes,3,3,0,0
+Somerset,Central City Borough,State Senate,32,DEM,Jacob Cecil,94,75,19,0
+Somerset,Central City Borough,State Senate,32,REP,Pat Stefano,250,226,23,1
+Somerset,Central City Borough,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Central City Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Central City Borough,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Central City Borough,State House,69,REP,Carl Walker Metzgar,295,263,31,1
+Somerset,Central City Borough,State House,69,,Write-ins,12,10,2,0
+Somerset,Central City Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,Central City Borough,State House,69,,Undervotes,38,29,9,0
+Somerset,Conemaugh Township No. 1,Governor,,DEM,Josh Shapiro,349,279,69,1
+Somerset,Conemaugh Township No. 1,Governor,,REP,Stacy Garrity,534,487,46,1
+Somerset,Conemaugh Township No. 1,Governor,,LIB,Ken Krawchuk,18,13,5,0
+Somerset,Conemaugh Township No. 1,Governor,,,Write-ins,1,0,0,1
+Somerset,Conemaugh Township No. 1,Governor,,,Overvotes,1,1,0,0
+Somerset,Conemaugh Township No. 1,Governor,,,Undervotes,4,3,1,0
+Somerset,Conemaugh Township No. 1,U.S. House,14,DEM,Alan Bradstock,311,246,63,2
+Somerset,Conemaugh Township No. 1,U.S. House,14,REP,Guy Reschenthaler,590,531,58,1
+Somerset,Conemaugh Township No. 1,U.S. House,14,,Write-ins,1,1,0,0
+Somerset,Conemaugh Township No. 1,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Conemaugh Township No. 1,U.S. House,14,,Undervotes,5,5,0,0
+Somerset,Conemaugh Township No. 1,State Senate,32,DEM,Jacob Cecil,274,219,53,2
+Somerset,Conemaugh Township No. 1,State Senate,32,REP,Pat Stefano,630,561,68,1
+Somerset,Conemaugh Township No. 1,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Conemaugh Township No. 1,State Senate,32,,Overvotes,1,1,0,0
+Somerset,Conemaugh Township No. 1,State Senate,32,,Undervotes,2,2,0,0
+Somerset,Conemaugh Township No. 1,State House,69,REP,Carl Walker Metzgar,732,649,81,2
+Somerset,Conemaugh Township No. 1,State House,69,,Write-ins,49,42,6,1
+Somerset,Conemaugh Township No. 1,State House,69,,Overvotes,0,0,0,0
+Somerset,Conemaugh Township No. 1,State House,69,,Undervotes,126,92,34,0
+Somerset,Conemaugh Township No. 2,Governor,,DEM,Josh Shapiro,245,162,83,0
+Somerset,Conemaugh Township No. 2,Governor,,REP,Stacy Garrity,436,410,26,0
+Somerset,Conemaugh Township No. 2,Governor,,LIB,Ken Krawchuk,9,9,0,0
+Somerset,Conemaugh Township No. 2,Governor,,,Write-ins,0,0,0,0
+Somerset,Conemaugh Township No. 2,Governor,,,Overvotes,0,0,0,0
+Somerset,Conemaugh Township No. 2,Governor,,,Undervotes,0,0,0,0
+Somerset,Conemaugh Township No. 2,U.S. House,13,DEM,Beth Farnham,209,140,69,0
+Somerset,Conemaugh Township No. 2,U.S. House,13,REP,John Joyce,477,438,39,0
+Somerset,Conemaugh Township No. 2,U.S. House,13,,Write-ins,1,1,0,0
+Somerset,Conemaugh Township No. 2,U.S. House,13,,Overvotes,0,0,0,0
+Somerset,Conemaugh Township No. 2,U.S. House,13,,Undervotes,3,2,1,0
+Somerset,Conemaugh Township No. 2,State Senate,32,DEM,Jacob Cecil,190,126,64,0
+Somerset,Conemaugh Township No. 2,State Senate,32,REP,Pat Stefano,495,452,43,0
+Somerset,Conemaugh Township No. 2,State Senate,32,,Write-ins,2,2,0,0
+Somerset,Conemaugh Township No. 2,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Conemaugh Township No. 2,State Senate,32,,Undervotes,3,1,2,0
+Somerset,Conemaugh Township No. 2,State House,69,REP,Carl Walker Metzgar,568,506,62,0
+Somerset,Conemaugh Township No. 2,State House,69,,Write-ins,35,25,10,0
+Somerset,Conemaugh Township No. 2,State House,69,,Overvotes,1,1,0,0
+Somerset,Conemaugh Township No. 2,State House,69,,Undervotes,86,49,37,0
+Somerset,Conemaugh Township No. 3,Governor,,DEM,Josh Shapiro,188,154,34,0
+Somerset,Conemaugh Township No. 3,Governor,,REP,Stacy Garrity,382,365,17,0
+Somerset,Conemaugh Township No. 3,Governor,,LIB,Ken Krawchuk,11,11,0,0
+Somerset,Conemaugh Township No. 3,Governor,,,Write-ins,0,0,0,0
+Somerset,Conemaugh Township No. 3,Governor,,,Overvotes,0,0,0,0
+Somerset,Conemaugh Township No. 3,Governor,,,Undervotes,2,2,0,0
+Somerset,Conemaugh Township No. 3,U.S. House,14,DEM,Alan Bradstock,167,135,32,0
+Somerset,Conemaugh Township No. 3,U.S. House,14,REP,Guy Reschenthaler,414,394,20,0
+Somerset,Conemaugh Township No. 3,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Conemaugh Township No. 3,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Conemaugh Township No. 3,U.S. House,14,,Undervotes,3,3,0,0
+Somerset,Conemaugh Township No. 3,State Senate,32,DEM,Jacob Cecil,152,124,28,0
+Somerset,Conemaugh Township No. 3,State Senate,32,REP,Pat Stefano,425,403,22,0
+Somerset,Conemaugh Township No. 3,State Senate,32,,Write-ins,2,2,0,0
+Somerset,Conemaugh Township No. 3,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Conemaugh Township No. 3,State Senate,32,,Undervotes,4,3,1,0
+Somerset,Conemaugh Township No. 3,State House,69,REP,Carl Walker Metzgar,495,465,30,0
+Somerset,Conemaugh Township No. 3,State House,69,,Write-ins,20,19,1,0
+Somerset,Conemaugh Township No. 3,State House,69,,Overvotes,0,0,0,0
+Somerset,Conemaugh Township No. 3,State House,69,,Undervotes,68,48,20,0
+Somerset,Conemaugh Township No. 4,Governor,,DEM,Josh Shapiro,277,186,90,1
+Somerset,Conemaugh Township No. 4,Governor,,REP,Stacy Garrity,382,346,34,2
+Somerset,Conemaugh Township No. 4,Governor,,LIB,Ken Krawchuk,3,1,2,0
+Somerset,Conemaugh Township No. 4,Governor,,,Write-ins,0,0,0,0
+Somerset,Conemaugh Township No. 4,Governor,,,Overvotes,0,0,0,0
+Somerset,Conemaugh Township No. 4,Governor,,,Undervotes,2,1,1,0
+Somerset,Conemaugh Township No. 4,U.S. House,14,DEM,Alan Bradstock,230,152,77,1
+Somerset,Conemaugh Township No. 4,U.S. House,14,REP,Guy Reschenthaler,429,381,46,2
+Somerset,Conemaugh Township No. 4,U.S. House,14,,Write-ins,1,1,0,0
+Somerset,Conemaugh Township No. 4,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Conemaugh Township No. 4,U.S. House,14,,Undervotes,4,0,4,0
+Somerset,Conemaugh Township No. 4,State Senate,32,DEM,Jacob Cecil,215,145,69,1
+Somerset,Conemaugh Township No. 4,State Senate,32,REP,Pat Stefano,445,387,56,2
+Somerset,Conemaugh Township No. 4,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Conemaugh Township No. 4,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Conemaugh Township No. 4,State Senate,32,,Undervotes,4,2,2,0
+Somerset,Conemaugh Township No. 4,State House,69,REP,Carl Walker Metzgar,530,449,79,2
+Somerset,Conemaugh Township No. 4,State House,69,,Write-ins,25,24,1,0
+Somerset,Conemaugh Township No. 4,State House,69,,Overvotes,0,0,0,0
+Somerset,Conemaugh Township No. 4,State House,69,,Undervotes,109,61,47,1
+Somerset,Conemaugh Township No. 5,Governor,,DEM,Josh Shapiro,65,50,15,0
+Somerset,Conemaugh Township No. 5,Governor,,REP,Stacy Garrity,149,137,12,0
+Somerset,Conemaugh Township No. 5,Governor,,LIB,Ken Krawchuk,1,1,0,0
+Somerset,Conemaugh Township No. 5,Governor,,,Write-ins,0,0,0,0
+Somerset,Conemaugh Township No. 5,Governor,,,Overvotes,0,0,0,0
+Somerset,Conemaugh Township No. 5,Governor,,,Undervotes,0,0,0,0
+Somerset,Conemaugh Township No. 5,U.S. House,14,DEM,Alan Bradstock,55,42,13,0
+Somerset,Conemaugh Township No. 5,U.S. House,14,REP,Guy Reschenthaler,159,145,14,0
+Somerset,Conemaugh Township No. 5,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Conemaugh Township No. 5,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Conemaugh Township No. 5,U.S. House,14,,Undervotes,1,1,0,0
+Somerset,Conemaugh Township No. 5,State Senate,32,DEM,Jacob Cecil,48,36,12,0
+Somerset,Conemaugh Township No. 5,State Senate,32,REP,Pat Stefano,166,151,15,0
+Somerset,Conemaugh Township No. 5,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Conemaugh Township No. 5,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Conemaugh Township No. 5,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Conemaugh Township No. 5,State House,69,REP,Carl Walker Metzgar,189,170,19,0
+Somerset,Conemaugh Township No. 5,State House,69,,Write-ins,5,3,2,0
+Somerset,Conemaugh Township No. 5,State House,69,,Overvotes,0,0,0,0
+Somerset,Conemaugh Township No. 5,State House,69,,Undervotes,21,15,6,0
+Somerset,Confluence Borough,Governor,,DEM,Josh Shapiro,98,78,20,0
+Somerset,Confluence Borough,Governor,,REP,Stacy Garrity,115,109,6,0
+Somerset,Confluence Borough,Governor,,LIB,Ken Krawchuk,8,8,0,0
+Somerset,Confluence Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,Confluence Borough,Governor,,,Overvotes,1,1,0,0
+Somerset,Confluence Borough,Governor,,,Undervotes,1,1,0,0
+Somerset,Confluence Borough,U.S. House,14,DEM,Alan Bradstock,101,84,17,0
+Somerset,Confluence Borough,U.S. House,14,REP,Guy Reschenthaler,120,111,9,0
+Somerset,Confluence Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Confluence Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Confluence Borough,U.S. House,14,,Undervotes,2,2,0,0
+Somerset,Confluence Borough,State Senate,32,DEM,Jacob Cecil,89,74,15,0
+Somerset,Confluence Borough,State Senate,32,REP,Pat Stefano,134,123,11,0
+Somerset,Confluence Borough,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Confluence Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Confluence Borough,State Senate,32,,Undervotes,0,0,0,0
+Somerset,Confluence Borough,State House,69,REP,Carl Walker Metzgar,164,149,15,0
+Somerset,Confluence Borough,State House,69,,Write-ins,15,13,2,0
+Somerset,Confluence Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,Confluence Borough,State House,69,,Undervotes,44,35,9,0
+Somerset,Elk Lick Township,Governor,,DEM,Josh Shapiro,156,111,45,0
+Somerset,Elk Lick Township,Governor,,REP,Stacy Garrity,357,340,17,0
+Somerset,Elk Lick Township,Governor,,LIB,Ken Krawchuk,14,14,0,0
+Somerset,Elk Lick Township,Governor,,,Write-ins,0,0,0,0
+Somerset,Elk Lick Township,Governor,,,Overvotes,0,0,0,0
+Somerset,Elk Lick Township,Governor,,,Undervotes,1,1,0,0
+Somerset,Elk Lick Township,U.S. House,14,DEM,Alan Bradstock,133,89,44,0
+Somerset,Elk Lick Township,U.S. House,14,REP,Guy Reschenthaler,392,374,18,0
+Somerset,Elk Lick Township,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Elk Lick Township,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Elk Lick Township,U.S. House,14,,Undervotes,3,3,0,0
+Somerset,Elk Lick Township,State Senate,32,DEM,Jacob Cecil,119,81,38,0
+Somerset,Elk Lick Township,State Senate,32,REP,Pat Stefano,407,383,24,0
+Somerset,Elk Lick Township,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Elk Lick Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Elk Lick Township,State Senate,32,,Undervotes,2,2,0,0
+Somerset,Elk Lick Township,State House,69,REP,Carl Walker Metzgar,456,419,37,0
+Somerset,Elk Lick Township,State House,69,,Write-ins,8,4,4,0
+Somerset,Elk Lick Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Elk Lick Township,State House,69,,Undervotes,64,43,21,0
+Somerset,Fairhope Township,Governor,,DEM,Josh Shapiro,12,12,0,0
+Somerset,Fairhope Township,Governor,,REP,Stacy Garrity,36,30,6,0
+Somerset,Fairhope Township,Governor,,LIB,Ken Krawchuk,1,1,0,0
+Somerset,Fairhope Township,Governor,,,Write-ins,0,0,0,0
+Somerset,Fairhope Township,Governor,,,Overvotes,0,0,0,0
+Somerset,Fairhope Township,Governor,,,Undervotes,0,0,0,0
+Somerset,Fairhope Township,U.S. House,14,DEM,Alan Bradstock,10,10,0,0
+Somerset,Fairhope Township,U.S. House,14,REP,Guy Reschenthaler,36,31,5,0
+Somerset,Fairhope Township,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Fairhope Township,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Fairhope Township,U.S. House,14,,Undervotes,3,2,1,0
+Somerset,Fairhope Township,State Senate,32,DEM,Jacob Cecil,9,9,0,0
+Somerset,Fairhope Township,State Senate,32,REP,Pat Stefano,39,34,5,0
+Somerset,Fairhope Township,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Fairhope Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Fairhope Township,State Senate,32,,Undervotes,1,0,1,0
+Somerset,Fairhope Township,State House,69,REP,Carl Walker Metzgar,44,39,5,0
+Somerset,Fairhope Township,State House,69,,Write-ins,1,1,0,0
+Somerset,Fairhope Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Fairhope Township,State House,69,,Undervotes,4,3,1,0
+Somerset,Garrett Borough,Governor,,DEM,Josh Shapiro,34,29,5,0
+Somerset,Garrett Borough,Governor,,REP,Stacy Garrity,85,81,4,0
+Somerset,Garrett Borough,Governor,,LIB,Ken Krawchuk,2,1,1,0
+Somerset,Garrett Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,Garrett Borough,Governor,,,Overvotes,0,0,0,0
+Somerset,Garrett Borough,Governor,,,Undervotes,1,1,0,0
+Somerset,Garrett Borough,U.S. House,14,DEM,Alan Bradstock,30,25,5,0
+Somerset,Garrett Borough,U.S. House,14,REP,Guy Reschenthaler,91,86,5,0
+Somerset,Garrett Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Garrett Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Garrett Borough,U.S. House,14,,Undervotes,1,1,0,0
+Somerset,Garrett Borough,State Senate,32,DEM,Jacob Cecil,23,19,4,0
+Somerset,Garrett Borough,State Senate,32,REP,Pat Stefano,98,92,6,0
+Somerset,Garrett Borough,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Garrett Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Garrett Borough,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Garrett Borough,State House,69,REP,Carl Walker Metzgar,111,103,8,0
+Somerset,Garrett Borough,State House,69,,Write-ins,3,3,0,0
+Somerset,Garrett Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,Garrett Borough,State House,69,,Undervotes,8,6,2,0
+Somerset,Greenville Township,Governor,,DEM,Josh Shapiro,53,39,14,0
+Somerset,Greenville Township,Governor,,REP,Stacy Garrity,181,173,8,0
+Somerset,Greenville Township,Governor,,LIB,Ken Krawchuk,7,6,1,0
+Somerset,Greenville Township,Governor,,,Write-ins,0,0,0,0
+Somerset,Greenville Township,Governor,,,Overvotes,2,2,0,0
+Somerset,Greenville Township,Governor,,,Undervotes,2,2,0,0
+Somerset,Greenville Township,U.S. House,14,DEM,Alan Bradstock,47,35,12,0
+Somerset,Greenville Township,U.S. House,14,REP,Guy Reschenthaler,196,185,11,0
+Somerset,Greenville Township,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Greenville Township,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Greenville Township,U.S. House,14,,Undervotes,2,2,0,0
+Somerset,Greenville Township,State Senate,32,DEM,Jacob Cecil,40,28,12,0
+Somerset,Greenville Township,State Senate,32,REP,Pat Stefano,203,192,11,0
+Somerset,Greenville Township,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Greenville Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Greenville Township,State Senate,32,,Undervotes,2,2,0,0
+Somerset,Greenville Township,State House,69,REP,Carl Walker Metzgar,211,198,13,0
+Somerset,Greenville Township,State House,69,,Write-ins,9,7,2,0
+Somerset,Greenville Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Greenville Township,State House,69,,Undervotes,25,17,8,0
+Somerset,Hooversville Borough,Governor,,DEM,Josh Shapiro,64,52,12,0
+Somerset,Hooversville Borough,Governor,,REP,Stacy Garrity,140,129,11,0
+Somerset,Hooversville Borough,Governor,,LIB,Ken Krawchuk,3,3,0,0
+Somerset,Hooversville Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,Hooversville Borough,Governor,,,Overvotes,0,0,0,0
+Somerset,Hooversville Borough,Governor,,,Undervotes,0,0,0,0
+Somerset,Hooversville Borough,U.S. House,14,DEM,Alan Bradstock,52,40,12,0
+Somerset,Hooversville Borough,U.S. House,14,REP,Guy Reschenthaler,154,143,11,0
+Somerset,Hooversville Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Hooversville Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Hooversville Borough,U.S. House,14,,Undervotes,1,1,0,0
+Somerset,Hooversville Borough,State Senate,32,DEM,Jacob Cecil,49,38,11,0
+Somerset,Hooversville Borough,State Senate,32,REP,Pat Stefano,157,146,11,0
+Somerset,Hooversville Borough,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Hooversville Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Hooversville Borough,State Senate,32,,Undervotes,1,0,1,0
+Somerset,Hooversville Borough,State House,69,REP,Carl Walker Metzgar,189,171,18,0
+Somerset,Hooversville Borough,State House,69,,Write-ins,5,3,2,0
+Somerset,Hooversville Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,Hooversville Borough,State House,69,,Undervotes,13,10,3,0
+Somerset,Indian Lake Borough,Governor,,DEM,Josh Shapiro,112,76,36,0
+Somerset,Indian Lake Borough,Governor,,REP,Stacy Garrity,167,136,31,0
+Somerset,Indian Lake Borough,Governor,,LIB,Ken Krawchuk,3,2,1,0
+Somerset,Indian Lake Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,Indian Lake Borough,Governor,,,Overvotes,0,0,0,0
+Somerset,Indian Lake Borough,Governor,,,Undervotes,1,1,0,0
+Somerset,Indian Lake Borough,U.S. House,14,DEM,Alan Bradstock,100,66,34,0
+Somerset,Indian Lake Borough,U.S. House,14,REP,Guy Reschenthaler,183,149,34,0
+Somerset,Indian Lake Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Indian Lake Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Indian Lake Borough,U.S. House,14,,Undervotes,0,0,0,0
+Somerset,Indian Lake Borough,State Senate,32,DEM,Jacob Cecil,91,60,31,0
+Somerset,Indian Lake Borough,State Senate,32,REP,Pat Stefano,189,154,35,0
+Somerset,Indian Lake Borough,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Indian Lake Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Indian Lake Borough,State Senate,32,,Undervotes,3,1,2,0
+Somerset,Indian Lake Borough,State House,69,REP,Carl Walker Metzgar,226,179,47,0
+Somerset,Indian Lake Borough,State House,69,,Write-ins,9,6,3,0
+Somerset,Indian Lake Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,Indian Lake Borough,State House,69,,Undervotes,48,30,18,0
+Somerset,Jefferson Township,Governor,,DEM,Josh Shapiro,272,183,89,0
+Somerset,Jefferson Township,Governor,,REP,Stacy Garrity,440,404,35,1
+Somerset,Jefferson Township,Governor,,LIB,Ken Krawchuk,15,15,0,0
+Somerset,Jefferson Township,Governor,,,Write-ins,0,0,0,0
+Somerset,Jefferson Township,Governor,,,Overvotes,0,0,0,0
+Somerset,Jefferson Township,Governor,,,Undervotes,3,3,0,0
+Somerset,Jefferson Township,U.S. House,14,DEM,Alan Bradstock,237,153,84,0
+Somerset,Jefferson Township,U.S. House,14,REP,Guy Reschenthaler,488,447,40,1
+Somerset,Jefferson Township,U.S. House,14,,Write-ins,2,2,0,0
+Somerset,Jefferson Township,U.S. House,14,,Overvotes,1,1,0,0
+Somerset,Jefferson Township,U.S. House,14,,Undervotes,2,2,0,0
+Somerset,Jefferson Township,State Senate,32,DEM,Jacob Cecil,197,124,73,0
+Somerset,Jefferson Township,State Senate,32,REP,Pat Stefano,529,477,51,1
+Somerset,Jefferson Township,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Jefferson Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Jefferson Township,State Senate,32,,Undervotes,3,3,0,0
+Somerset,Jefferson Township,State House,69,REP,Carl Walker Metzgar,572,505,66,1
+Somerset,Jefferson Township,State House,69,,Write-ins,49,32,17,0
+Somerset,Jefferson Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Jefferson Township,State House,69,,Undervotes,109,68,41,0
+Somerset,Jenner Township No. 1,Governor,,DEM,Josh Shapiro,265,157,108,0
+Somerset,Jenner Township No. 1,Governor,,REP,Stacy Garrity,510,466,44,0
+Somerset,Jenner Township No. 1,Governor,,LIB,Ken Krawchuk,17,17,0,0
+Somerset,Jenner Township No. 1,Governor,,,Write-ins,3,3,0,0
+Somerset,Jenner Township No. 1,Governor,,,Overvotes,1,1,0,0
+Somerset,Jenner Township No. 1,Governor,,,Undervotes,2,2,0,0
+Somerset,Jenner Township No. 1,U.S. House,14,DEM,Alan Bradstock,241,139,102,0
+Somerset,Jenner Township No. 1,U.S. House,14,REP,Guy Reschenthaler,551,502,49,0
+Somerset,Jenner Township No. 1,U.S. House,14,,Write-ins,1,1,0,0
+Somerset,Jenner Township No. 1,U.S. House,14,,Overvotes,1,0,1,0
+Somerset,Jenner Township No. 1,U.S. House,14,,Undervotes,4,4,0,0
+Somerset,Jenner Township No. 1,State Senate,32,DEM,Jacob Cecil,214,118,96,0
+Somerset,Jenner Township No. 1,State Senate,32,REP,Pat Stefano,582,527,55,0
+Somerset,Jenner Township No. 1,State Senate,32,,Write-ins,1,0,1,0
+Somerset,Jenner Township No. 1,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Jenner Township No. 1,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Jenner Township No. 1,State House,69,REP,Carl Walker Metzgar,667,567,100,0
+Somerset,Jenner Township No. 1,State House,69,,Write-ins,36,27,9,0
+Somerset,Jenner Township No. 1,State House,69,,Overvotes,0,0,0,0
+Somerset,Jenner Township No. 1,State House,69,,Undervotes,95,52,43,0
+Somerset,Jenner Township No. 2,Governor,,DEM,Josh Shapiro,116,83,33,0
+Somerset,Jenner Township No. 2,Governor,,REP,Stacy Garrity,304,287,17,0
+Somerset,Jenner Township No. 2,Governor,,LIB,Ken Krawchuk,6,6,0,0
+Somerset,Jenner Township No. 2,Governor,,,Write-ins,0,0,0,0
+Somerset,Jenner Township No. 2,Governor,,,Overvotes,0,0,0,0
+Somerset,Jenner Township No. 2,Governor,,,Undervotes,1,0,1,0
+Somerset,Jenner Township No. 2,U.S. House,14,DEM,Alan Bradstock,97,69,28,0
+Somerset,Jenner Township No. 2,U.S. House,14,REP,Guy Reschenthaler,329,306,23,0
+Somerset,Jenner Township No. 2,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Jenner Township No. 2,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Jenner Township No. 2,U.S. House,14,,Undervotes,1,1,0,0
+Somerset,Jenner Township No. 2,State Senate,32,DEM,Jacob Cecil,87,61,26,0
+Somerset,Jenner Township No. 2,State Senate,32,REP,Pat Stefano,338,313,25,0
+Somerset,Jenner Township No. 2,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Jenner Township No. 2,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Jenner Township No. 2,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Jenner Township No. 2,State House,69,REP,Carl Walker Metzgar,391,354,37,0
+Somerset,Jenner Township No. 2,State House,69,,Write-ins,9,8,1,0
+Somerset,Jenner Township No. 2,State House,69,,Overvotes,0,0,0,0
+Somerset,Jenner Township No. 2,State House,69,,Undervotes,27,14,13,0
+Somerset,Jenner Township No. 3,Governor,,DEM,Josh Shapiro,65,48,17,0
+Somerset,Jenner Township No. 3,Governor,,REP,Stacy Garrity,210,199,11,0
+Somerset,Jenner Township No. 3,Governor,,LIB,Ken Krawchuk,15,15,0,0
+Somerset,Jenner Township No. 3,Governor,,,Write-ins,0,0,0,0
+Somerset,Jenner Township No. 3,Governor,,,Overvotes,1,1,0,0
+Somerset,Jenner Township No. 3,Governor,,,Undervotes,1,1,0,0
+Somerset,Jenner Township No. 3,U.S. House,14,DEM,Alan Bradstock,65,52,13,0
+Somerset,Jenner Township No. 3,U.S. House,14,REP,Guy Reschenthaler,227,212,15,0
+Somerset,Jenner Township No. 3,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Jenner Township No. 3,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Jenner Township No. 3,U.S. House,14,,Undervotes,0,0,0,0
+Somerset,Jenner Township No. 3,State Senate,32,DEM,Jacob Cecil,53,42,11,0
+Somerset,Jenner Township No. 3,State Senate,32,REP,Pat Stefano,237,221,16,0
+Somerset,Jenner Township No. 3,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Jenner Township No. 3,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Jenner Township No. 3,State Senate,32,,Undervotes,1,0,1,0
+Somerset,Jenner Township No. 3,State House,69,REP,Carl Walker Metzgar,265,246,19,0
+Somerset,Jenner Township No. 3,State House,69,,Write-ins,10,7,3,0
+Somerset,Jenner Township No. 3,State House,69,,Overvotes,0,0,0,0
+Somerset,Jenner Township No. 3,State House,69,,Undervotes,17,11,6,0
+Somerset,Jennerstown Borough,Governor,,DEM,Josh Shapiro,107,82,25,0
+Somerset,Jennerstown Borough,Governor,,REP,Stacy Garrity,198,184,14,0
+Somerset,Jennerstown Borough,Governor,,LIB,Ken Krawchuk,6,6,0,0
+Somerset,Jennerstown Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,Jennerstown Borough,Governor,,,Overvotes,0,0,0,0
+Somerset,Jennerstown Borough,Governor,,,Undervotes,3,3,0,0
+Somerset,Jennerstown Borough,U.S. House,14,DEM,Alan Bradstock,85,64,21,0
+Somerset,Jennerstown Borough,U.S. House,14,REP,Guy Reschenthaler,227,210,17,0
+Somerset,Jennerstown Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Jennerstown Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Jennerstown Borough,U.S. House,14,,Undervotes,2,1,1,0
+Somerset,Jennerstown Borough,State Senate,32,DEM,Jacob Cecil,75,57,18,0
+Somerset,Jennerstown Borough,State Senate,32,REP,Pat Stefano,238,217,21,0
+Somerset,Jennerstown Borough,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Jennerstown Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Jennerstown Borough,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Jennerstown Borough,State House,69,REP,Carl Walker Metzgar,269,243,26,0
+Somerset,Jennerstown Borough,State House,69,,Write-ins,12,8,4,0
+Somerset,Jennerstown Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,Jennerstown Borough,State House,69,,Undervotes,33,24,9,0
+Somerset,Larimer Township,Governor,,DEM,Josh Shapiro,41,32,9,0
+Somerset,Larimer Township,Governor,,REP,Stacy Garrity,199,191,8,0
+Somerset,Larimer Township,Governor,,LIB,Ken Krawchuk,2,2,0,0
+Somerset,Larimer Township,Governor,,,Write-ins,0,0,0,0
+Somerset,Larimer Township,Governor,,,Overvotes,0,0,0,0
+Somerset,Larimer Township,Governor,,,Undervotes,0,0,0,0
+Somerset,Larimer Township,U.S. House,14,DEM,Alan Bradstock,34,25,9,0
+Somerset,Larimer Township,U.S. House,14,REP,Guy Reschenthaler,207,199,8,0
+Somerset,Larimer Township,U.S. House,14,,Write-ins,1,1,0,0
+Somerset,Larimer Township,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Larimer Township,U.S. House,14,,Undervotes,0,0,0,0
+Somerset,Larimer Township,State Senate,32,DEM,Jacob Cecil,27,18,9,0
+Somerset,Larimer Township,State Senate,32,REP,Pat Stefano,213,205,8,0
+Somerset,Larimer Township,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Larimer Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Larimer Township,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Larimer Township,State House,69,REP,Carl Walker Metzgar,215,203,12,0
+Somerset,Larimer Township,State House,69,,Write-ins,10,10,0,0
+Somerset,Larimer Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Larimer Township,State House,69,,Undervotes,17,12,5,0
+Somerset,Lincoln Township,Governor,,DEM,Josh Shapiro,191,147,44,0
+Somerset,Lincoln Township,Governor,,REP,Stacy Garrity,484,449,35,0
+Somerset,Lincoln Township,Governor,,LIB,Ken Krawchuk,10,9,1,0
+Somerset,Lincoln Township,Governor,,,Write-ins,0,0,0,0
+Somerset,Lincoln Township,Governor,,,Overvotes,3,3,0,0
+Somerset,Lincoln Township,Governor,,,Undervotes,0,0,0,0
+Somerset,Lincoln Township,U.S. House,14,DEM,Alan Bradstock,153,112,41,0
+Somerset,Lincoln Township,U.S. House,14,REP,Guy Reschenthaler,529,491,38,0
+Somerset,Lincoln Township,U.S. House,14,,Write-ins,2,2,0,0
+Somerset,Lincoln Township,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Lincoln Township,U.S. House,14,,Undervotes,4,3,1,0
+Somerset,Lincoln Township,State Senate,32,DEM,Jacob Cecil,129,91,38,0
+Somerset,Lincoln Township,State Senate,32,REP,Pat Stefano,552,512,40,0
+Somerset,Lincoln Township,State Senate,32,,Write-ins,3,2,1,0
+Somerset,Lincoln Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Lincoln Township,State Senate,32,,Undervotes,4,3,1,0
+Somerset,Lincoln Township,State House,69,REP,Carl Walker Metzgar,601,542,59,0
+Somerset,Lincoln Township,State House,69,,Write-ins,24,21,3,0
+Somerset,Lincoln Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Lincoln Township,State House,69,,Undervotes,63,45,18,0
+Somerset,Lower Turkeyfoot Township,Governor,,DEM,Josh Shapiro,58,34,24,0
+Somerset,Lower Turkeyfoot Township,Governor,,REP,Stacy Garrity,127,123,4,0
+Somerset,Lower Turkeyfoot Township,Governor,,LIB,Ken Krawchuk,5,5,0,0
+Somerset,Lower Turkeyfoot Township,Governor,,,Write-ins,0,0,0,0
+Somerset,Lower Turkeyfoot Township,Governor,,,Overvotes,0,0,0,0
+Somerset,Lower Turkeyfoot Township,Governor,,,Undervotes,3,3,0,0
+Somerset,Lower Turkeyfoot Township,U.S. House,14,DEM,Alan Bradstock,55,34,21,0
+Somerset,Lower Turkeyfoot Township,U.S. House,14,REP,Guy Reschenthaler,138,130,8,0
+Somerset,Lower Turkeyfoot Township,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Lower Turkeyfoot Township,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Lower Turkeyfoot Township,U.S. House,14,,Undervotes,1,1,0,0
+Somerset,Lower Turkeyfoot Township,State Senate,32,DEM,Jacob Cecil,53,34,19,0
+Somerset,Lower Turkeyfoot Township,State Senate,32,REP,Pat Stefano,139,130,9,0
+Somerset,Lower Turkeyfoot Township,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Lower Turkeyfoot Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Lower Turkeyfoot Township,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Lower Turkeyfoot Township,State House,69,REP,Carl Walker Metzgar,148,138,10,0
+Somerset,Lower Turkeyfoot Township,State House,69,,Write-ins,6,5,1,0
+Somerset,Lower Turkeyfoot Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Lower Turkeyfoot Township,State House,69,,Undervotes,39,22,17,0
+Somerset,Meyersdale Borough,Governor,,DEM,Josh Shapiro,215,151,63,1
+Somerset,Meyersdale Borough,Governor,,REP,Stacy Garrity,390,380,8,2
+Somerset,Meyersdale Borough,Governor,,LIB,Ken Krawchuk,15,14,1,0
+Somerset,Meyersdale Borough,Governor,,,Write-ins,1,1,0,0
+Somerset,Meyersdale Borough,Governor,,,Overvotes,3,2,1,0
+Somerset,Meyersdale Borough,Governor,,,Undervotes,3,3,0,0
+Somerset,Meyersdale Borough,U.S. House,14,DEM,Alan Bradstock,185,126,58,1
+Somerset,Meyersdale Borough,U.S. House,14,REP,Guy Reschenthaler,437,420,15,2
+Somerset,Meyersdale Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Meyersdale Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Meyersdale Borough,U.S. House,14,,Undervotes,5,5,0,0
+Somerset,Meyersdale Borough,State Senate,32,DEM,Jacob Cecil,156,100,55,1
+Somerset,Meyersdale Borough,State Senate,32,REP,Pat Stefano,470,450,18,2
+Somerset,Meyersdale Borough,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Meyersdale Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Meyersdale Borough,State Senate,32,,Undervotes,0,0,0,0
+Somerset,Meyersdale Borough,State House,69,REP,Carl Walker Metzgar,547,502,43,2
+Somerset,Meyersdale Borough,State House,69,,Write-ins,22,14,8,0
+Somerset,Meyersdale Borough,State House,69,,Overvotes,1,1,0,0
+Somerset,Meyersdale Borough,State House,69,,Undervotes,57,34,22,1
+Somerset,Middlecreek Township,Governor,,DEM,Josh Shapiro,116,78,38,0
+Somerset,Middlecreek Township,Governor,,REP,Stacy Garrity,266,238,28,0
+Somerset,Middlecreek Township,Governor,,LIB,Ken Krawchuk,4,4,0,0
+Somerset,Middlecreek Township,Governor,,,Write-ins,1,1,0,0
+Somerset,Middlecreek Township,Governor,,,Overvotes,0,0,0,0
+Somerset,Middlecreek Township,Governor,,,Undervotes,0,0,0,0
+Somerset,Middlecreek Township,U.S. House,14,DEM,Alan Bradstock,103,68,35,0
+Somerset,Middlecreek Township,U.S. House,14,REP,Guy Reschenthaler,283,252,31,0
+Somerset,Middlecreek Township,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Middlecreek Township,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Middlecreek Township,U.S. House,14,,Undervotes,2,1,1,0
+Somerset,Middlecreek Township,State Senate,32,DEM,Jacob Cecil,88,60,28,0
+Somerset,Middlecreek Township,State Senate,32,REP,Pat Stefano,298,261,37,0
+Somerset,Middlecreek Township,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Middlecreek Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Middlecreek Township,State Senate,32,,Undervotes,1,0,1,0
+Somerset,Middlecreek Township,State House,69,REP,Carl Walker Metzgar,321,278,43,0
+Somerset,Middlecreek Township,State House,69,,Write-ins,15,13,2,0
+Somerset,Middlecreek Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Middlecreek Township,State House,69,,Undervotes,51,30,21,0
+Somerset,Milford Township,Governor,,DEM,Josh Shapiro,186,138,48,0
+Somerset,Milford Township,Governor,,REP,Stacy Garrity,457,424,33,0
+Somerset,Milford Township,Governor,,LIB,Ken Krawchuk,12,12,0,0
+Somerset,Milford Township,Governor,,,Write-ins,0,0,0,0
+Somerset,Milford Township,Governor,,,Overvotes,1,1,0,0
+Somerset,Milford Township,Governor,,,Undervotes,2,1,1,0
+Somerset,Milford Township,U.S. House,14,DEM,Alan Bradstock,151,106,45,0
+Somerset,Milford Township,U.S. House,14,REP,Guy Reschenthaler,500,464,36,0
+Somerset,Milford Township,U.S. House,14,,Write-ins,2,2,0,0
+Somerset,Milford Township,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Milford Township,U.S. House,14,,Undervotes,5,4,1,0
+Somerset,Milford Township,State Senate,32,DEM,Jacob Cecil,129,87,42,0
+Somerset,Milford Township,State Senate,32,REP,Pat Stefano,529,489,40,0
+Somerset,Milford Township,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Milford Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Milford Township,State Senate,32,,Undervotes,0,0,0,0
+Somerset,Milford Township,State House,69,REP,Carl Walker Metzgar,577,523,54,0
+Somerset,Milford Township,State House,69,,Write-ins,29,22,7,0
+Somerset,Milford Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Milford Township,State House,69,,Undervotes,52,31,21,0
+Somerset,New Baltimore Borough,Governor,,DEM,Josh Shapiro,26,17,9,0
+Somerset,New Baltimore Borough,Governor,,REP,Stacy Garrity,32,32,0,0
+Somerset,New Baltimore Borough,Governor,,LIB,Ken Krawchuk,0,0,0,0
+Somerset,New Baltimore Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,New Baltimore Borough,Governor,,,Overvotes,0,0,0,0
+Somerset,New Baltimore Borough,Governor,,,Undervotes,0,0,0,0
+Somerset,New Baltimore Borough,U.S. House,14,DEM,Alan Bradstock,26,17,9,0
+Somerset,New Baltimore Borough,U.S. House,14,REP,Guy Reschenthaler,32,32,0,0
+Somerset,New Baltimore Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,New Baltimore Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,New Baltimore Borough,U.S. House,14,,Undervotes,0,0,0,0
+Somerset,New Baltimore Borough,State Senate,32,DEM,Jacob Cecil,24,17,7,0
+Somerset,New Baltimore Borough,State Senate,32,REP,Pat Stefano,34,32,2,0
+Somerset,New Baltimore Borough,State Senate,32,,Write-ins,0,0,0,0
+Somerset,New Baltimore Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,New Baltimore Borough,State Senate,32,,Undervotes,0,0,0,0
+Somerset,New Baltimore Borough,State House,69,REP,Carl Walker Metzgar,47,43,4,0
+Somerset,New Baltimore Borough,State House,69,,Write-ins,1,1,0,0
+Somerset,New Baltimore Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,New Baltimore Borough,State House,69,,Undervotes,10,5,5,0
+Somerset,New Centerville Borough,Governor,,DEM,Josh Shapiro,26,23,3,0
+Somerset,New Centerville Borough,Governor,,REP,Stacy Garrity,67,64,3,0
+Somerset,New Centerville Borough,Governor,,LIB,Ken Krawchuk,1,1,0,0
+Somerset,New Centerville Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,New Centerville Borough,Governor,,,Overvotes,1,1,0,0
+Somerset,New Centerville Borough,Governor,,,Undervotes,0,0,0,0
+Somerset,New Centerville Borough,U.S. House,14,DEM,Alan Bradstock,20,17,3,0
+Somerset,New Centerville Borough,U.S. House,14,REP,Guy Reschenthaler,74,71,3,0
+Somerset,New Centerville Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,New Centerville Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,New Centerville Borough,U.S. House,14,,Undervotes,1,1,0,0
+Somerset,New Centerville Borough,State Senate,32,DEM,Jacob Cecil,15,12,3,0
+Somerset,New Centerville Borough,State Senate,32,REP,Pat Stefano,78,75,3,0
+Somerset,New Centerville Borough,State Senate,32,,Write-ins,1,1,0,0
+Somerset,New Centerville Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,New Centerville Borough,State Senate,32,,Undervotes,1,1,0,0
+Somerset,New Centerville Borough,State House,69,REP,Carl Walker Metzgar,85,82,3,0
+Somerset,New Centerville Borough,State House,69,,Write-ins,1,1,0,0
+Somerset,New Centerville Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,New Centerville Borough,State House,69,,Undervotes,9,6,3,0
+Somerset,Northampton Township,Governor,,DEM,Josh Shapiro,35,22,13,0
+Somerset,Northampton Township,Governor,,REP,Stacy Garrity,132,122,10,0
+Somerset,Northampton Township,Governor,,LIB,Ken Krawchuk,2,2,0,0
+Somerset,Northampton Township,Governor,,,Write-ins,0,0,0,0
+Somerset,Northampton Township,Governor,,,Overvotes,0,0,0,0
+Somerset,Northampton Township,Governor,,,Undervotes,1,1,0,0
+Somerset,Northampton Township,U.S. House,14,DEM,Alan Bradstock,36,23,13,0
+Somerset,Northampton Township,U.S. House,14,REP,Guy Reschenthaler,131,121,10,0
+Somerset,Northampton Township,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Northampton Township,U.S. House,14,,Overvotes,1,1,0,0
+Somerset,Northampton Township,U.S. House,14,,Undervotes,2,2,0,0
+Somerset,Northampton Township,State Senate,32,DEM,Jacob Cecil,31,18,13,0
+Somerset,Northampton Township,State Senate,32,REP,Pat Stefano,138,128,10,0
+Somerset,Northampton Township,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Northampton Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Northampton Township,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Northampton Township,State House,69,REP,Carl Walker Metzgar,149,132,17,0
+Somerset,Northampton Township,State House,69,,Write-ins,8,6,2,0
+Somerset,Northampton Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Northampton Township,State House,69,,Undervotes,13,9,4,0
+Somerset,Ogle Township,Governor,,DEM,Josh Shapiro,53,42,11,0
+Somerset,Ogle Township,Governor,,REP,Stacy Garrity,158,147,11,0
+Somerset,Ogle Township,Governor,,LIB,Ken Krawchuk,4,4,0,0
+Somerset,Ogle Township,Governor,,,Write-ins,0,0,0,0
+Somerset,Ogle Township,Governor,,,Overvotes,0,0,0,0
+Somerset,Ogle Township,Governor,,,Undervotes,0,0,0,0
+Somerset,Ogle Township,U.S. House,14,DEM,Alan Bradstock,51,41,10,0
+Somerset,Ogle Township,U.S. House,14,REP,Guy Reschenthaler,164,152,12,0
+Somerset,Ogle Township,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Ogle Township,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Ogle Township,U.S. House,14,,Undervotes,0,0,0,0
+Somerset,Ogle Township,State Senate,32,DEM,Jacob Cecil,47,37,10,0
+Somerset,Ogle Township,State Senate,32,REP,Pat Stefano,167,155,12,0
+Somerset,Ogle Township,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Ogle Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Ogle Township,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Ogle Township,State House,71,REP,Jim Rigby,182,165,17,0
+Somerset,Ogle Township,State House,71,,Write-ins,8,7,1,0
+Somerset,Ogle Township,State House,71,,Overvotes,1,1,0,0
+Somerset,Ogle Township,State House,71,,Undervotes,24,20,4,0
+Somerset,Paint Borough,Governor,,DEM,Josh Shapiro,101,66,35,0
+Somerset,Paint Borough,Governor,,REP,Stacy Garrity,163,151,12,0
+Somerset,Paint Borough,Governor,,LIB,Ken Krawchuk,5,4,1,0
+Somerset,Paint Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,Paint Borough,Governor,,,Overvotes,0,0,0,0
+Somerset,Paint Borough,Governor,,,Undervotes,0,0,0,0
+Somerset,Paint Borough,U.S. House,14,DEM,Alan Bradstock,89,60,29,0
+Somerset,Paint Borough,U.S. House,14,REP,Guy Reschenthaler,180,161,19,0
+Somerset,Paint Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Paint Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Paint Borough,U.S. House,14,,Undervotes,0,0,0,0
+Somerset,Paint Borough,State Senate,32,DEM,Jacob Cecil,84,56,28,0
+Somerset,Paint Borough,State Senate,32,REP,Pat Stefano,182,165,17,0
+Somerset,Paint Borough,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Paint Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Paint Borough,State Senate,32,,Undervotes,3,0,3,0
+Somerset,Paint Borough,State House,71,REP,Jim Rigby,230,197,33,0
+Somerset,Paint Borough,State House,71,,Write-ins,9,7,2,0
+Somerset,Paint Borough,State House,71,,Overvotes,0,0,0,0
+Somerset,Paint Borough,State House,71,,Undervotes,30,17,13,0
+Somerset,Paint Township No. 1,Governor,,DEM,Josh Shapiro,182,137,45,0
+Somerset,Paint Township No. 1,Governor,,REP,Stacy Garrity,380,359,21,0
+Somerset,Paint Township No. 1,Governor,,LIB,Ken Krawchuk,17,16,1,0
+Somerset,Paint Township No. 1,Governor,,,Write-ins,1,1,0,0
+Somerset,Paint Township No. 1,Governor,,,Overvotes,1,1,0,0
+Somerset,Paint Township No. 1,Governor,,,Undervotes,0,0,0,0
+Somerset,Paint Township No. 1,U.S. House,14,DEM,Alan Bradstock,158,117,41,0
+Somerset,Paint Township No. 1,U.S. House,14,REP,Guy Reschenthaler,421,397,24,0
+Somerset,Paint Township No. 1,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Paint Township No. 1,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Paint Township No. 1,U.S. House,14,,Undervotes,2,0,2,0
+Somerset,Paint Township No. 1,State Senate,32,DEM,Jacob Cecil,156,116,40,0
+Somerset,Paint Township No. 1,State Senate,32,REP,Pat Stefano,424,398,26,0
+Somerset,Paint Township No. 1,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Paint Township No. 1,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Paint Township No. 1,State Senate,32,,Undervotes,1,0,1,0
+Somerset,Paint Township No. 1,State House,71,REP,Jim Rigby,502,457,45,0
+Somerset,Paint Township No. 1,State House,71,,Write-ins,26,18,8,0
+Somerset,Paint Township No. 1,State House,71,,Overvotes,0,0,0,0
+Somerset,Paint Township No. 1,State House,71,,Undervotes,53,39,14,0
+Somerset,Paint Township No. 2,Governor,,DEM,Josh Shapiro,222,176,46,0
+Somerset,Paint Township No. 2,Governor,,REP,Stacy Garrity,342,328,13,1
+Somerset,Paint Township No. 2,Governor,,LIB,Ken Krawchuk,10,8,2,0
+Somerset,Paint Township No. 2,Governor,,,Write-ins,1,1,0,0
+Somerset,Paint Township No. 2,Governor,,,Overvotes,1,1,0,0
+Somerset,Paint Township No. 2,Governor,,,Undervotes,0,0,0,0
+Somerset,Paint Township No. 2,U.S. House,14,DEM,Alan Bradstock,200,158,42,0
+Somerset,Paint Township No. 2,U.S. House,14,REP,Guy Reschenthaler,374,354,19,1
+Somerset,Paint Township No. 2,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Paint Township No. 2,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Paint Township No. 2,U.S. House,14,,Undervotes,2,2,0,0
+Somerset,Paint Township No. 2,State Senate,32,DEM,Jacob Cecil,185,145,40,0
+Somerset,Paint Township No. 2,State Senate,32,REP,Pat Stefano,389,367,21,1
+Somerset,Paint Township No. 2,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Paint Township No. 2,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Paint Township No. 2,State Senate,32,,Undervotes,2,2,0,0
+Somerset,Paint Township No. 2,State House,71,REP,Jim Rigby,476,444,31,1
+Somerset,Paint Township No. 2,State House,71,,Write-ins,20,17,3,0
+Somerset,Paint Township No. 2,State House,71,,Overvotes,0,0,0,0
+Somerset,Paint Township No. 2,State House,71,,Undervotes,80,53,27,0
+Somerset,Paint Township No. 3,Governor,,DEM,Josh Shapiro,58,42,16,0
+Somerset,Paint Township No. 3,Governor,,REP,Stacy Garrity,113,103,10,0
+Somerset,Paint Township No. 3,Governor,,LIB,Ken Krawchuk,7,7,0,0
+Somerset,Paint Township No. 3,Governor,,,Write-ins,0,0,0,0
+Somerset,Paint Township No. 3,Governor,,,Overvotes,0,0,0,0
+Somerset,Paint Township No. 3,Governor,,,Undervotes,3,3,0,0
+Somerset,Paint Township No. 3,U.S. House,14,DEM,Alan Bradstock,50,37,13,0
+Somerset,Paint Township No. 3,U.S. House,14,REP,Guy Reschenthaler,131,118,13,0
+Somerset,Paint Township No. 3,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Paint Township No. 3,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Paint Township No. 3,U.S. House,14,,Undervotes,0,0,0,0
+Somerset,Paint Township No. 3,State Senate,32,DEM,Jacob Cecil,48,35,13,0
+Somerset,Paint Township No. 3,State Senate,32,REP,Pat Stefano,132,119,13,0
+Somerset,Paint Township No. 3,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Paint Township No. 3,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Paint Township No. 3,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Paint Township No. 3,State House,71,REP,Jim Rigby,159,137,22,0
+Somerset,Paint Township No. 3,State House,71,,Write-ins,2,2,0,0
+Somerset,Paint Township No. 3,State House,71,,Overvotes,0,0,0,0
+Somerset,Paint Township No. 3,State House,71,,Undervotes,20,16,4,0
+Somerset,Quemahoning Township,Governor,,DEM,Josh Shapiro,200,136,64,0
+Somerset,Quemahoning Township,Governor,,REP,Stacy Garrity,461,437,24,0
+Somerset,Quemahoning Township,Governor,,LIB,Ken Krawchuk,17,16,1,0
+Somerset,Quemahoning Township,Governor,,,Write-ins,1,1,0,0
+Somerset,Quemahoning Township,Governor,,,Overvotes,3,3,0,0
+Somerset,Quemahoning Township,Governor,,,Undervotes,4,2,2,0
+Somerset,Quemahoning Township,U.S. House,14,DEM,Alan Bradstock,185,124,61,0
+Somerset,Quemahoning Township,U.S. House,14,REP,Guy Reschenthaler,500,468,32,0
+Somerset,Quemahoning Township,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Quemahoning Township,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Quemahoning Township,U.S. House,14,,Undervotes,3,3,0,0
+Somerset,Quemahoning Township,State Senate,32,DEM,Jacob Cecil,150,99,51,0
+Somerset,Quemahoning Township,State Senate,32,REP,Pat Stefano,530,491,39,0
+Somerset,Quemahoning Township,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Quemahoning Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Quemahoning Township,State Senate,32,,Undervotes,5,4,1,0
+Somerset,Quemahoning Township,State House,69,REP,Carl Walker Metzgar,596,536,60,0
+Somerset,Quemahoning Township,State House,69,,Write-ins,22,15,7,0
+Somerset,Quemahoning Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Quemahoning Township,State House,69,,Undervotes,68,44,24,0
+Somerset,Rockwood Borough,Governor,,DEM,Josh Shapiro,86,65,21,0
+Somerset,Rockwood Borough,Governor,,REP,Stacy Garrity,152,147,5,0
+Somerset,Rockwood Borough,Governor,,LIB,Ken Krawchuk,8,8,0,0
+Somerset,Rockwood Borough,Governor,,,Write-ins,1,1,0,0
+Somerset,Rockwood Borough,Governor,,,Overvotes,1,1,0,0
+Somerset,Rockwood Borough,Governor,,,Undervotes,1,1,0,0
+Somerset,Rockwood Borough,U.S. House,14,DEM,Alan Bradstock,76,59,17,0
+Somerset,Rockwood Borough,U.S. House,14,REP,Guy Reschenthaler,172,164,8,0
+Somerset,Rockwood Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Rockwood Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Rockwood Borough,U.S. House,14,,Undervotes,1,0,1,0
+Somerset,Rockwood Borough,State Senate,32,DEM,Jacob Cecil,70,55,15,0
+Somerset,Rockwood Borough,State Senate,32,REP,Pat Stefano,177,166,11,0
+Somerset,Rockwood Borough,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Rockwood Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Rockwood Borough,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Rockwood Borough,State House,69,REP,Carl Walker Metzgar,207,187,20,0
+Somerset,Rockwood Borough,State House,69,,Write-ins,8,8,0,0
+Somerset,Rockwood Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,Rockwood Borough,State House,69,,Undervotes,34,28,6,0
+Somerset,Salisbury Borough,Governor,,DEM,Josh Shapiro,73,58,15,0
+Somerset,Salisbury Borough,Governor,,REP,Stacy Garrity,156,146,10,0
+Somerset,Salisbury Borough,Governor,,LIB,Ken Krawchuk,6,6,0,0
+Somerset,Salisbury Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,Salisbury Borough,Governor,,,Overvotes,0,0,0,0
+Somerset,Salisbury Borough,Governor,,,Undervotes,1,1,0,0
+Somerset,Salisbury Borough,U.S. House,14,DEM,Alan Bradstock,65,50,15,0
+Somerset,Salisbury Borough,U.S. House,14,REP,Guy Reschenthaler,170,160,10,0
+Somerset,Salisbury Borough,U.S. House,14,,Write-ins,1,1,0,0
+Somerset,Salisbury Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Salisbury Borough,U.S. House,14,,Undervotes,0,0,0,0
+Somerset,Salisbury Borough,State Senate,32,DEM,Jacob Cecil,58,46,12,0
+Somerset,Salisbury Borough,State Senate,32,REP,Pat Stefano,177,164,13,0
+Somerset,Salisbury Borough,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Salisbury Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Salisbury Borough,State Senate,32,,Undervotes,0,0,0,0
+Somerset,Salisbury Borough,State House,69,REP,Carl Walker Metzgar,200,182,18,0
+Somerset,Salisbury Borough,State House,69,,Write-ins,9,9,0,0
+Somerset,Salisbury Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,Salisbury Borough,State House,69,,Undervotes,27,20,7,0
+Somerset,Seven Springs Borough,Governor,,DEM,Josh Shapiro,1,1,0,0
+Somerset,Seven Springs Borough,Governor,,REP,Stacy Garrity,6,6,0,0
+Somerset,Seven Springs Borough,Governor,,LIB,Ken Krawchuk,0,0,0,0
+Somerset,Seven Springs Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,Seven Springs Borough,Governor,,,Overvotes,0,0,0,0
+Somerset,Seven Springs Borough,Governor,,,Undervotes,0,0,0,0
+Somerset,Seven Springs Borough,U.S. House,14,DEM,Alan Bradstock,1,1,0,0
+Somerset,Seven Springs Borough,U.S. House,14,REP,Guy Reschenthaler,6,6,0,0
+Somerset,Seven Springs Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Seven Springs Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Seven Springs Borough,U.S. House,14,,Undervotes,0,0,0,0
+Somerset,Seven Springs Borough,State Senate,32,DEM,Jacob Cecil,0,0,0,0
+Somerset,Seven Springs Borough,State Senate,32,REP,Pat Stefano,6,6,0,0
+Somerset,Seven Springs Borough,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Seven Springs Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Seven Springs Borough,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Seven Springs Borough,State House,69,REP,Carl Walker Metzgar,7,7,0,0
+Somerset,Seven Springs Borough,State House,69,,Write-ins,0,0,0,0
+Somerset,Seven Springs Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,Seven Springs Borough,State House,69,,Undervotes,0,0,0,0
+Somerset,Shade Township No. 1,Governor,,DEM,Josh Shapiro,66,42,24,0
+Somerset,Shade Township No. 1,Governor,,REP,Stacy Garrity,189,172,17,0
+Somerset,Shade Township No. 1,Governor,,LIB,Ken Krawchuk,8,7,1,0
+Somerset,Shade Township No. 1,Governor,,,Write-ins,0,0,0,0
+Somerset,Shade Township No. 1,Governor,,,Overvotes,0,0,0,0
+Somerset,Shade Township No. 1,Governor,,,Undervotes,0,0,0,0
+Somerset,Shade Township No. 1,U.S. House,14,DEM,Alan Bradstock,53,32,21,0
+Somerset,Shade Township No. 1,U.S. House,14,REP,Guy Reschenthaler,209,188,21,0
+Somerset,Shade Township No. 1,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Shade Township No. 1,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Shade Township No. 1,U.S. House,14,,Undervotes,1,1,0,0
+Somerset,Shade Township No. 1,State Senate,32,DEM,Jacob Cecil,44,24,20,0
+Somerset,Shade Township No. 1,State Senate,32,REP,Pat Stefano,219,197,22,0
+Somerset,Shade Township No. 1,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Shade Township No. 1,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Shade Township No. 1,State Senate,32,,Undervotes,0,0,0,0
+Somerset,Shade Township No. 1,State House,69,REP,Carl Walker Metzgar,235,206,29,0
+Somerset,Shade Township No. 1,State House,69,,Write-ins,5,3,2,0
+Somerset,Shade Township No. 1,State House,69,,Overvotes,0,0,0,0
+Somerset,Shade Township No. 1,State House,69,,Undervotes,23,12,11,0
+Somerset,Shade Township No. 2,Governor,,DEM,Josh Shapiro,117,85,32,0
+Somerset,Shade Township No. 2,Governor,,REP,Stacy Garrity,185,175,10,0
+Somerset,Shade Township No. 2,Governor,,LIB,Ken Krawchuk,9,7,2,0
+Somerset,Shade Township No. 2,Governor,,,Write-ins,0,0,0,0
+Somerset,Shade Township No. 2,Governor,,,Overvotes,0,0,0,0
+Somerset,Shade Township No. 2,Governor,,,Undervotes,1,0,1,0
+Somerset,Shade Township No. 2,U.S. House,14,DEM,Alan Bradstock,119,86,33,0
+Somerset,Shade Township No. 2,U.S. House,14,REP,Guy Reschenthaler,191,179,12,0
+Somerset,Shade Township No. 2,U.S. House,14,,Write-ins,1,1,0,0
+Somerset,Shade Township No. 2,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Shade Township No. 2,U.S. House,14,,Undervotes,1,1,0,0
+Somerset,Shade Township No. 2,State Senate,32,DEM,Jacob Cecil,113,81,32,0
+Somerset,Shade Township No. 2,State Senate,32,REP,Pat Stefano,197,184,13,0
+Somerset,Shade Township No. 2,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Shade Township No. 2,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Shade Township No. 2,State Senate,32,,Undervotes,2,2,0,0
+Somerset,Shade Township No. 2,State House,69,REP,Carl Walker Metzgar,245,220,25,0
+Somerset,Shade Township No. 2,State House,69,,Write-ins,15,14,1,0
+Somerset,Shade Township No. 2,State House,69,,Overvotes,0,0,0,0
+Somerset,Shade Township No. 2,State House,69,,Undervotes,52,33,19,0
+Somerset,Shade Township No. 3,Governor,,DEM,Josh Shapiro,124,83,41,0
+Somerset,Shade Township No. 3,Governor,,REP,Stacy Garrity,228,215,13,0
+Somerset,Shade Township No. 3,Governor,,LIB,Ken Krawchuk,6,2,4,0
+Somerset,Shade Township No. 3,Governor,,,Write-ins,0,0,0,0
+Somerset,Shade Township No. 3,Governor,,,Overvotes,0,0,0,0
+Somerset,Shade Township No. 3,Governor,,,Undervotes,1,1,0,0
+Somerset,Shade Township No. 3,U.S. House,14,DEM,Alan Bradstock,111,73,38,0
+Somerset,Shade Township No. 3,U.S. House,14,REP,Guy Reschenthaler,247,227,20,0
+Somerset,Shade Township No. 3,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Shade Township No. 3,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Shade Township No. 3,U.S. House,14,,Undervotes,1,1,0,0
+Somerset,Shade Township No. 3,State Senate,32,DEM,Jacob Cecil,109,74,35,0
+Somerset,Shade Township No. 3,State Senate,32,REP,Pat Stefano,249,226,23,0
+Somerset,Shade Township No. 3,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Shade Township No. 3,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Shade Township No. 3,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Shade Township No. 3,State House,69,REP,Carl Walker Metzgar,302,263,39,0
+Somerset,Shade Township No. 3,State House,69,,Write-ins,11,8,3,0
+Somerset,Shade Township No. 3,State House,69,,Overvotes,0,0,0,0
+Somerset,Shade Township No. 3,State House,69,,Undervotes,46,30,16,0
+Somerset,Shanksville Borough,Governor,,DEM,Josh Shapiro,12,11,1,0
+Somerset,Shanksville Borough,Governor,,REP,Stacy Garrity,51,51,0,0
+Somerset,Shanksville Borough,Governor,,LIB,Ken Krawchuk,0,0,0,0
+Somerset,Shanksville Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,Shanksville Borough,Governor,,,Overvotes,1,1,0,0
+Somerset,Shanksville Borough,Governor,,,Undervotes,0,0,0,0
+Somerset,Shanksville Borough,U.S. House,14,DEM,Alan Bradstock,8,7,1,0
+Somerset,Shanksville Borough,U.S. House,14,REP,Guy Reschenthaler,56,56,0,0
+Somerset,Shanksville Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Shanksville Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Shanksville Borough,U.S. House,14,,Undervotes,0,0,0,0
+Somerset,Shanksville Borough,State Senate,32,DEM,Jacob Cecil,8,7,1,0
+Somerset,Shanksville Borough,State Senate,32,REP,Pat Stefano,55,55,0,0
+Somerset,Shanksville Borough,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Shanksville Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Shanksville Borough,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Shanksville Borough,State House,69,REP,Carl Walker Metzgar,53,53,0,0
+Somerset,Shanksville Borough,State House,69,,Write-ins,6,6,0,0
+Somerset,Shanksville Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,Shanksville Borough,State House,69,,Undervotes,5,4,1,0
+Somerset,Somerset Borough East,Governor,,DEM,Josh Shapiro,149,100,48,1
+Somerset,Somerset Borough East,Governor,,REP,Stacy Garrity,190,166,24,0
+Somerset,Somerset Borough East,Governor,,LIB,Ken Krawchuk,9,8,1,0
+Somerset,Somerset Borough East,Governor,,,Write-ins,0,0,0,0
+Somerset,Somerset Borough East,Governor,,,Overvotes,0,0,0,0
+Somerset,Somerset Borough East,Governor,,,Undervotes,1,1,0,0
+Somerset,Somerset Borough East,U.S. House,14,DEM,Alan Bradstock,134,94,39,1
+Somerset,Somerset Borough East,U.S. House,14,REP,Guy Reschenthaler,213,180,33,0
+Somerset,Somerset Borough East,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Somerset Borough East,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Somerset Borough East,U.S. House,14,,Undervotes,2,1,1,0
+Somerset,Somerset Borough East,State Senate,32,DEM,Jacob Cecil,117,83,33,1
+Somerset,Somerset Borough East,State Senate,32,REP,Pat Stefano,228,190,38,0
+Somerset,Somerset Borough East,State Senate,32,,Write-ins,2,1,1,0
+Somerset,Somerset Borough East,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Somerset Borough East,State Senate,32,,Undervotes,2,1,1,0
+Somerset,Somerset Borough East,State House,69,REP,Carl Walker Metzgar,280,230,50,0
+Somerset,Somerset Borough East,State House,69,,Write-ins,20,14,6,0
+Somerset,Somerset Borough East,State House,69,,Overvotes,0,0,0,0
+Somerset,Somerset Borough East,State House,69,,Undervotes,49,31,17,1
+Somerset,Somerset Borough Northwest,Governor,,DEM,Josh Shapiro,186,120,65,1
+Somerset,Somerset Borough Northwest,Governor,,REP,Stacy Garrity,313,283,30,0
+Somerset,Somerset Borough Northwest,Governor,,LIB,Ken Krawchuk,6,4,2,0
+Somerset,Somerset Borough Northwest,Governor,,,Write-ins,0,0,0,0
+Somerset,Somerset Borough Northwest,Governor,,,Overvotes,0,0,0,0
+Somerset,Somerset Borough Northwest,Governor,,,Undervotes,1,0,1,0
+Somerset,Somerset Borough Northwest,U.S. House,14,DEM,Alan Bradstock,165,107,57,1
+Somerset,Somerset Borough Northwest,U.S. House,14,REP,Guy Reschenthaler,339,299,40,0
+Somerset,Somerset Borough Northwest,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Somerset Borough Northwest,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Somerset Borough Northwest,U.S. House,14,,Undervotes,2,1,1,0
+Somerset,Somerset Borough Northwest,State Senate,32,DEM,Jacob Cecil,140,89,50,1
+Somerset,Somerset Borough Northwest,State Senate,32,REP,Pat Stefano,365,317,48,0
+Somerset,Somerset Borough Northwest,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Somerset Borough Northwest,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Somerset Borough Northwest,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Somerset Borough Northwest,State House,69,REP,Carl Walker Metzgar,421,350,71,0
+Somerset,Somerset Borough Northwest,State House,69,,Write-ins,25,22,3,0
+Somerset,Somerset Borough Northwest,State House,69,,Overvotes,0,0,0,0
+Somerset,Somerset Borough Northwest,State House,69,,Undervotes,60,35,24,1
+Somerset,Somerset Borough Southwest,Governor,,DEM,Josh Shapiro,469,318,150,1
+Somerset,Somerset Borough Southwest,Governor,,REP,Stacy Garrity,590,507,81,2
+Somerset,Somerset Borough Southwest,Governor,,LIB,Ken Krawchuk,22,18,4,0
+Somerset,Somerset Borough Southwest,Governor,,,Write-ins,2,2,0,0
+Somerset,Somerset Borough Southwest,Governor,,,Overvotes,1,0,1,0
+Somerset,Somerset Borough Southwest,Governor,,,Undervotes,4,4,0,0
+Somerset,Somerset Borough Southwest,U.S. House,14,DEM,Alan Bradstock,422,286,135,1
+Somerset,Somerset Borough Southwest,U.S. House,14,REP,Guy Reschenthaler,659,557,100,2
+Somerset,Somerset Borough Southwest,U.S. House,14,,Write-ins,2,1,1,0
+Somerset,Somerset Borough Southwest,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Somerset Borough Southwest,U.S. House,14,,Undervotes,5,5,0,0
+Somerset,Somerset Borough Southwest,State Senate,32,DEM,Jacob Cecil,369,240,128,1
+Somerset,Somerset Borough Southwest,State Senate,32,REP,Pat Stefano,714,604,108,2
+Somerset,Somerset Borough Southwest,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Somerset Borough Southwest,State Senate,32,,Overvotes,1,1,0,0
+Somerset,Somerset Borough Southwest,State Senate,32,,Undervotes,3,3,0,0
+Somerset,Somerset Borough Southwest,State House,69,REP,Carl Walker Metzgar,862,698,161,3
+Somerset,Somerset Borough Southwest,State House,69,,Write-ins,69,56,13,0
+Somerset,Somerset Borough Southwest,State House,69,,Overvotes,0,0,0,0
+Somerset,Somerset Borough Southwest,State House,69,,Undervotes,157,95,62,0
+Somerset,Somerset Township No. 1,Governor,,DEM,Josh Shapiro,218,139,76,3
+Somerset,Somerset Township No. 1,Governor,,REP,Stacy Garrity,529,482,44,3
+Somerset,Somerset Township No. 1,Governor,,LIB,Ken Krawchuk,15,14,1,0
+Somerset,Somerset Township No. 1,Governor,,,Write-ins,0,0,0,0
+Somerset,Somerset Township No. 1,Governor,,,Overvotes,0,0,0,0
+Somerset,Somerset Township No. 1,Governor,,,Undervotes,5,3,2,0
+Somerset,Somerset Township No. 1,U.S. House,14,DEM,Alan Bradstock,180,118,59,3
+Somerset,Somerset Township No. 1,U.S. House,14,REP,Guy Reschenthaler,581,517,61,3
+Somerset,Somerset Township No. 1,U.S. House,14,,Write-ins,1,1,0,0
+Somerset,Somerset Township No. 1,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Somerset Township No. 1,U.S. House,14,,Undervotes,5,2,3,0
+Somerset,Somerset Township No. 1,State Senate,32,DEM,Jacob Cecil,151,96,52,3
+Somerset,Somerset Township No. 1,State Senate,32,REP,Pat Stefano,612,539,70,3
+Somerset,Somerset Township No. 1,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Somerset Township No. 1,State Senate,32,,Overvotes,1,1,0,0
+Somerset,Somerset Township No. 1,State Senate,32,,Undervotes,2,1,1,0
+Somerset,Somerset Township No. 1,State House,69,REP,Carl Walker Metzgar,696,594,96,6
+Somerset,Somerset Township No. 1,State House,69,,Write-ins,26,19,7,0
+Somerset,Somerset Township No. 1,State House,69,,Overvotes,0,0,0,0
+Somerset,Somerset Township No. 1,State House,69,,Undervotes,45,25,20,0
+Somerset,Somerset Township No. 2,Governor,,DEM,Josh Shapiro,243,193,50,0
+Somerset,Somerset Township No. 2,Governor,,REP,Stacy Garrity,712,672,39,1
+Somerset,Somerset Township No. 2,Governor,,LIB,Ken Krawchuk,12,11,1,0
+Somerset,Somerset Township No. 2,Governor,,,Write-ins,0,0,0,0
+Somerset,Somerset Township No. 2,Governor,,,Overvotes,1,1,0,0
+Somerset,Somerset Township No. 2,Governor,,,Undervotes,1,1,0,0
+Somerset,Somerset Township No. 2,U.S. House,14,DEM,Alan Bradstock,200,152,48,0
+Somerset,Somerset Township No. 2,U.S. House,14,REP,Guy Reschenthaler,768,726,41,1
+Somerset,Somerset Township No. 2,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Somerset Township No. 2,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Somerset Township No. 2,U.S. House,14,,Undervotes,1,0,1,0
+Somerset,Somerset Township No. 2,State Senate,32,DEM,Jacob Cecil,171,128,43,0
+Somerset,Somerset Township No. 2,State Senate,32,REP,Pat Stefano,796,749,46,1
+Somerset,Somerset Township No. 2,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Somerset Township No. 2,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Somerset Township No. 2,State Senate,32,,Undervotes,2,1,1,0
+Somerset,Somerset Township No. 2,State House,69,REP,Carl Walker Metzgar,883,808,75,0
+Somerset,Somerset Township No. 2,State House,69,,Write-ins,28,26,2,0
+Somerset,Somerset Township No. 2,State House,69,,Overvotes,0,0,0,0
+Somerset,Somerset Township No. 2,State House,69,,Undervotes,58,44,13,1
+Somerset,Somerset Township No. 3,Governor,,DEM,Josh Shapiro,309,191,118,0
+Somerset,Somerset Township No. 3,Governor,,REP,Stacy Garrity,636,568,67,1
+Somerset,Somerset Township No. 3,Governor,,LIB,Ken Krawchuk,15,15,0,0
+Somerset,Somerset Township No. 3,Governor,,,Write-ins,0,0,0,0
+Somerset,Somerset Township No. 3,Governor,,,Overvotes,2,2,0,0
+Somerset,Somerset Township No. 3,Governor,,,Undervotes,6,3,3,0
+Somerset,Somerset Township No. 3,U.S. House,14,DEM,Alan Bradstock,259,155,104,0
+Somerset,Somerset Township No. 3,U.S. House,14,REP,Guy Reschenthaler,706,623,82,1
+Somerset,Somerset Township No. 3,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Somerset Township No. 3,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Somerset Township No. 3,U.S. House,14,,Undervotes,3,1,2,0
+Somerset,Somerset Township No. 3,State Senate,32,DEM,Jacob Cecil,220,129,91,0
+Somerset,Somerset Township No. 3,State Senate,32,REP,Pat Stefano,742,646,95,1
+Somerset,Somerset Township No. 3,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Somerset Township No. 3,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Somerset Township No. 3,State Senate,32,,Undervotes,5,3,2,0
+Somerset,Somerset Township No. 3,State House,69,REP,Carl Walker Metzgar,833,703,129,1
+Somerset,Somerset Township No. 3,State House,69,,Write-ins,34,24,10,0
+Somerset,Somerset Township No. 3,State House,69,,Overvotes,0,0,0,0
+Somerset,Somerset Township No. 3,State House,69,,Undervotes,101,52,49,0
+Somerset,Somerset Township No. 4,Governor,,DEM,Josh Shapiro,182,134,48,0
+Somerset,Somerset Township No. 4,Governor,,REP,Stacy Garrity,443,407,35,1
+Somerset,Somerset Township No. 4,Governor,,LIB,Ken Krawchuk,11,10,1,0
+Somerset,Somerset Township No. 4,Governor,,,Write-ins,0,0,0,0
+Somerset,Somerset Township No. 4,Governor,,,Overvotes,4,1,3,0
+Somerset,Somerset Township No. 4,Governor,,,Undervotes,6,6,0,0
+Somerset,Somerset Township No. 4,U.S. House,14,DEM,Alan Bradstock,154,112,42,0
+Somerset,Somerset Township No. 4,U.S. House,14,REP,Guy Reschenthaler,489,442,46,1
+Somerset,Somerset Township No. 4,U.S. House,14,,Write-ins,2,2,0,0
+Somerset,Somerset Township No. 4,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Somerset Township No. 4,U.S. House,14,,Undervotes,2,2,0,0
+Somerset,Somerset Township No. 4,State Senate,32,DEM,Jacob Cecil,109,76,33,0
+Somerset,Somerset Township No. 4,State Senate,32,REP,Pat Stefano,532,477,54,1
+Somerset,Somerset Township No. 4,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Somerset Township No. 4,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Somerset Township No. 4,State Senate,32,,Undervotes,4,4,0,0
+Somerset,Somerset Township No. 4,State House,69,REP,Carl Walker Metzgar,557,488,68,1
+Somerset,Somerset Township No. 4,State House,69,,Write-ins,37,30,7,0
+Somerset,Somerset Township No. 4,State House,69,,Overvotes,0,0,0,0
+Somerset,Somerset Township No. 4,State House,69,,Undervotes,52,40,12,0
+Somerset,Southampton Township,Governor,,DEM,Josh Shapiro,28,20,8,0
+Somerset,Southampton Township,Governor,,REP,Stacy Garrity,222,212,10,0
+Somerset,Southampton Township,Governor,,LIB,Ken Krawchuk,5,4,1,0
+Somerset,Southampton Township,Governor,,,Write-ins,0,0,0,0
+Somerset,Southampton Township,Governor,,,Overvotes,1,0,1,0
+Somerset,Southampton Township,Governor,,,Undervotes,3,3,0,0
+Somerset,Southampton Township,U.S. House,14,DEM,Alan Bradstock,18,13,5,0
+Somerset,Southampton Township,U.S. House,14,REP,Guy Reschenthaler,238,223,15,0
+Somerset,Southampton Township,U.S. House,14,,Write-ins,1,1,0,0
+Somerset,Southampton Township,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Southampton Township,U.S. House,14,,Undervotes,2,2,0,0
+Somerset,Southampton Township,State Senate,32,DEM,Jacob Cecil,16,11,5,0
+Somerset,Southampton Township,State Senate,32,REP,Pat Stefano,241,226,15,0
+Somerset,Southampton Township,State Senate,32,,Write-ins,2,2,0,0
+Somerset,Southampton Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Southampton Township,State Senate,32,,Undervotes,0,0,0,0
+Somerset,Southampton Township,State House,69,REP,Carl Walker Metzgar,243,227,16,0
+Somerset,Southampton Township,State House,69,,Write-ins,4,3,1,0
+Somerset,Southampton Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Southampton Township,State House,69,,Undervotes,12,9,3,0
+Somerset,Stonycreek Township,Governor,,DEM,Josh Shapiro,187,122,65,0
+Somerset,Stonycreek Township,Governor,,REP,Stacy Garrity,626,567,59,0
+Somerset,Stonycreek Township,Governor,,LIB,Ken Krawchuk,11,10,1,0
+Somerset,Stonycreek Township,Governor,,,Write-ins,0,0,0,0
+Somerset,Stonycreek Township,Governor,,,Overvotes,1,1,0,0
+Somerset,Stonycreek Township,Governor,,,Undervotes,3,2,1,0
+Somerset,Stonycreek Township,U.S. House,14,DEM,Alan Bradstock,152,93,59,0
+Somerset,Stonycreek Township,U.S. House,14,REP,Guy Reschenthaler,669,602,67,0
+Somerset,Stonycreek Township,U.S. House,14,,Write-ins,1,1,0,0
+Somerset,Stonycreek Township,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Stonycreek Township,U.S. House,14,,Undervotes,6,6,0,0
+Somerset,Stonycreek Township,State Senate,32,DEM,Jacob Cecil,135,81,54,0
+Somerset,Stonycreek Township,State Senate,32,REP,Pat Stefano,690,618,72,0
+Somerset,Stonycreek Township,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Stonycreek Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Stonycreek Township,State Senate,32,,Undervotes,3,3,0,0
+Somerset,Stonycreek Township,State House,69,REP,Carl Walker Metzgar,739,651,88,0
+Somerset,Stonycreek Township,State House,69,,Write-ins,16,10,6,0
+Somerset,Stonycreek Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Stonycreek Township,State House,69,,Undervotes,73,41,32,0
+Somerset,Stoystown Borough,Governor,,DEM,Josh Shapiro,53,43,10,0
+Somerset,Stoystown Borough,Governor,,REP,Stacy Garrity,79,70,8,1
+Somerset,Stoystown Borough,Governor,,LIB,Ken Krawchuk,3,3,0,0
+Somerset,Stoystown Borough,Governor,,,Write-ins,0,0,0,0
+Somerset,Stoystown Borough,Governor,,,Overvotes,0,0,0,0
+Somerset,Stoystown Borough,Governor,,,Undervotes,0,0,0,0
+Somerset,Stoystown Borough,U.S. House,14,DEM,Alan Bradstock,37,29,8,0
+Somerset,Stoystown Borough,U.S. House,14,REP,Guy Reschenthaler,98,87,10,1
+Somerset,Stoystown Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Stoystown Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Stoystown Borough,U.S. House,14,,Undervotes,0,0,0,0
+Somerset,Stoystown Borough,State Senate,32,DEM,Jacob Cecil,30,25,5,0
+Somerset,Stoystown Borough,State Senate,32,REP,Pat Stefano,104,90,13,1
+Somerset,Stoystown Borough,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Stoystown Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Stoystown Borough,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Stoystown Borough,State House,69,REP,Carl Walker Metzgar,113,98,14,1
+Somerset,Stoystown Borough,State House,69,,Write-ins,6,5,1,0
+Somerset,Stoystown Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,Stoystown Borough,State House,69,,Undervotes,16,13,3,0
+Somerset,Summit Township,Governor,,DEM,Josh Shapiro,178,125,51,2
+Somerset,Summit Township,Governor,,REP,Stacy Garrity,535,506,29,0
+Somerset,Summit Township,Governor,,LIB,Ken Krawchuk,9,9,0,0
+Somerset,Summit Township,Governor,,,Write-ins,1,1,0,0
+Somerset,Summit Township,Governor,,,Overvotes,3,3,0,0
+Somerset,Summit Township,Governor,,,Undervotes,2,2,0,0
+Somerset,Summit Township,U.S. House,14,DEM,Alan Bradstock,147,99,46,2
+Somerset,Summit Township,U.S. House,14,REP,Guy Reschenthaler,577,543,34,0
+Somerset,Summit Township,U.S. House,14,,Write-ins,1,1,0,0
+Somerset,Summit Township,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Summit Township,U.S. House,14,,Undervotes,3,3,0,0
+Somerset,Summit Township,State Senate,32,DEM,Jacob Cecil,120,80,38,2
+Somerset,Summit Township,State Senate,32,REP,Pat Stefano,606,564,42,0
+Somerset,Summit Township,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Summit Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Summit Township,State Senate,32,,Undervotes,2,2,0,0
+Somerset,Summit Township,State House,69,REP,Carl Walker Metzgar,667,611,56,0
+Somerset,Summit Township,State House,69,,Write-ins,17,12,5,0
+Somerset,Summit Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Summit Township,State House,69,,Undervotes,44,23,19,2
+Somerset,Upper Turkeyfoot Township,Governor,,DEM,Josh Shapiro,93,72,21,0
+Somerset,Upper Turkeyfoot Township,Governor,,REP,Stacy Garrity,395,371,24,0
+Somerset,Upper Turkeyfoot Township,Governor,,LIB,Ken Krawchuk,7,7,0,0
+Somerset,Upper Turkeyfoot Township,Governor,,,Write-ins,0,0,0,0
+Somerset,Upper Turkeyfoot Township,Governor,,,Overvotes,0,0,0,0
+Somerset,Upper Turkeyfoot Township,Governor,,,Undervotes,2,1,1,0
+Somerset,Upper Turkeyfoot Township,U.S. House,14,DEM,Alan Bradstock,74,60,14,0
+Somerset,Upper Turkeyfoot Township,U.S. House,14,REP,Guy Reschenthaler,418,387,31,0
+Somerset,Upper Turkeyfoot Township,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Upper Turkeyfoot Township,U.S. House,14,,Overvotes,1,1,0,0
+Somerset,Upper Turkeyfoot Township,U.S. House,14,,Undervotes,4,3,1,0
+Somerset,Upper Turkeyfoot Township,State Senate,32,DEM,Jacob Cecil,61,50,11,0
+Somerset,Upper Turkeyfoot Township,State Senate,32,REP,Pat Stefano,433,400,33,0
+Somerset,Upper Turkeyfoot Township,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Upper Turkeyfoot Township,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Upper Turkeyfoot Township,State Senate,32,,Undervotes,3,1,2,0
+Somerset,Upper Turkeyfoot Township,State House,69,REP,Carl Walker Metzgar,448,415,33,0
+Somerset,Upper Turkeyfoot Township,State House,69,,Write-ins,14,13,1,0
+Somerset,Upper Turkeyfoot Township,State House,69,,Overvotes,0,0,0,0
+Somerset,Upper Turkeyfoot Township,State House,69,,Undervotes,35,23,12,0
+Somerset,Ursina Borough,Governor,,DEM,Josh Shapiro,25,19,6,0
+Somerset,Ursina Borough,Governor,,REP,Stacy Garrity,49,46,3,0
+Somerset,Ursina Borough,Governor,,LIB,Ken Krawchuk,3,3,0,0
+Somerset,Ursina Borough,Governor,,,Write-ins,1,1,0,0
+Somerset,Ursina Borough,Governor,,,Overvotes,0,0,0,0
+Somerset,Ursina Borough,Governor,,,Undervotes,0,0,0,0
+Somerset,Ursina Borough,U.S. House,14,DEM,Alan Bradstock,20,14,6,0
+Somerset,Ursina Borough,U.S. House,14,REP,Guy Reschenthaler,55,52,3,0
+Somerset,Ursina Borough,U.S. House,14,,Write-ins,1,1,0,0
+Somerset,Ursina Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Ursina Borough,U.S. House,14,,Undervotes,2,2,0,0
+Somerset,Ursina Borough,State Senate,32,DEM,Jacob Cecil,17,11,6,0
+Somerset,Ursina Borough,State Senate,32,REP,Pat Stefano,60,57,3,0
+Somerset,Ursina Borough,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Ursina Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Ursina Borough,State Senate,32,,Undervotes,0,0,0,0
+Somerset,Ursina Borough,State House,69,REP,Carl Walker Metzgar,67,64,3,0
+Somerset,Ursina Borough,State House,69,,Write-ins,2,2,0,0
+Somerset,Ursina Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,Ursina Borough,State House,69,,Undervotes,9,3,6,0
+Somerset,Wellersburg Borough,Governor,,DEM,Josh Shapiro,17,15,2,0
+Somerset,Wellersburg Borough,Governor,,REP,Stacy Garrity,67,65,2,0
+Somerset,Wellersburg Borough,Governor,,LIB,Ken Krawchuk,1,1,0,0
+Somerset,Wellersburg Borough,Governor,,,Write-ins,1,1,0,0
+Somerset,Wellersburg Borough,Governor,,,Overvotes,0,0,0,0
+Somerset,Wellersburg Borough,Governor,,,Undervotes,0,0,0,0
+Somerset,Wellersburg Borough,U.S. House,14,DEM,Alan Bradstock,15,13,2,0
+Somerset,Wellersburg Borough,U.S. House,14,REP,Guy Reschenthaler,71,69,2,0
+Somerset,Wellersburg Borough,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Wellersburg Borough,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Wellersburg Borough,U.S. House,14,,Undervotes,0,0,0,0
+Somerset,Wellersburg Borough,State Senate,32,DEM,Jacob Cecil,14,12,2,0
+Somerset,Wellersburg Borough,State Senate,32,REP,Pat Stefano,72,70,2,0
+Somerset,Wellersburg Borough,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Wellersburg Borough,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Wellersburg Borough,State Senate,32,,Undervotes,0,0,0,0
+Somerset,Wellersburg Borough,State House,69,REP,Carl Walker Metzgar,77,73,4,0
+Somerset,Wellersburg Borough,State House,69,,Write-ins,3,3,0,0
+Somerset,Wellersburg Borough,State House,69,,Overvotes,0,0,0,0
+Somerset,Wellersburg Borough,State House,69,,Undervotes,6,6,0,0
+Somerset,Windber Borough No. 1,Governor,,DEM,Josh Shapiro,161,117,43,1
+Somerset,Windber Borough No. 1,Governor,,REP,Stacy Garrity,143,134,8,1
+Somerset,Windber Borough No. 1,Governor,,LIB,Ken Krawchuk,6,5,1,0
+Somerset,Windber Borough No. 1,Governor,,,Write-ins,0,0,0,0
+Somerset,Windber Borough No. 1,Governor,,,Overvotes,1,1,0,0
+Somerset,Windber Borough No. 1,Governor,,,Undervotes,0,0,0,0
+Somerset,Windber Borough No. 1,U.S. House,14,DEM,Alan Bradstock,150,108,41,1
+Somerset,Windber Borough No. 1,U.S. House,14,REP,Guy Reschenthaler,158,146,11,1
+Somerset,Windber Borough No. 1,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Windber Borough No. 1,U.S. House,14,,Overvotes,2,2,0,0
+Somerset,Windber Borough No. 1,U.S. House,14,,Undervotes,1,1,0,0
+Somerset,Windber Borough No. 1,State Senate,32,DEM,Jacob Cecil,141,100,40,1
+Somerset,Windber Borough No. 1,State Senate,32,REP,Pat Stefano,167,154,12,1
+Somerset,Windber Borough No. 1,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Windber Borough No. 1,State Senate,32,,Overvotes,2,2,0,0
+Somerset,Windber Borough No. 1,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Windber Borough No. 1,State House,71,REP,Jim Rigby,230,203,26,1
+Somerset,Windber Borough No. 1,State House,71,,Write-ins,28,22,5,1
+Somerset,Windber Borough No. 1,State House,71,,Overvotes,1,1,0,0
+Somerset,Windber Borough No. 1,State House,71,,Undervotes,52,31,21,0
+Somerset,Windber Borough No. 2,Governor,,DEM,Josh Shapiro,192,144,48,0
+Somerset,Windber Borough No. 2,Governor,,REP,Stacy Garrity,242,225,17,0
+Somerset,Windber Borough No. 2,Governor,,LIB,Ken Krawchuk,3,3,0,0
+Somerset,Windber Borough No. 2,Governor,,,Write-ins,0,0,0,0
+Somerset,Windber Borough No. 2,Governor,,,Overvotes,1,0,1,0
+Somerset,Windber Borough No. 2,Governor,,,Undervotes,2,2,0,0
+Somerset,Windber Borough No. 2,U.S. House,14,DEM,Alan Bradstock,181,136,45,0
+Somerset,Windber Borough No. 2,U.S. House,14,REP,Guy Reschenthaler,254,234,20,0
+Somerset,Windber Borough No. 2,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Windber Borough No. 2,U.S. House,14,,Overvotes,1,1,0,0
+Somerset,Windber Borough No. 2,U.S. House,14,,Undervotes,4,3,1,0
+Somerset,Windber Borough No. 2,State Senate,32,DEM,Jacob Cecil,174,131,43,0
+Somerset,Windber Borough No. 2,State Senate,32,REP,Pat Stefano,262,240,22,0
+Somerset,Windber Borough No. 2,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Windber Borough No. 2,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Windber Borough No. 2,State Senate,32,,Undervotes,3,2,1,0
+Somerset,Windber Borough No. 2,State House,71,REP,Jim Rigby,349,308,41,0
+Somerset,Windber Borough No. 2,State House,71,,Write-ins,37,25,12,0
+Somerset,Windber Borough No. 2,State House,71,,Overvotes,0,0,0,0
+Somerset,Windber Borough No. 2,State House,71,,Undervotes,54,41,13,0
+Somerset,Windber Borough No. 3,Governor,,DEM,Josh Shapiro,136,101,35,0
+Somerset,Windber Borough No. 3,Governor,,REP,Stacy Garrity,109,104,5,0
+Somerset,Windber Borough No. 3,Governor,,LIB,Ken Krawchuk,3,2,1,0
+Somerset,Windber Borough No. 3,Governor,,,Write-ins,0,0,0,0
+Somerset,Windber Borough No. 3,Governor,,,Overvotes,0,0,0,0
+Somerset,Windber Borough No. 3,Governor,,,Undervotes,0,0,0,0
+Somerset,Windber Borough No. 3,U.S. House,14,DEM,Alan Bradstock,130,95,35,0
+Somerset,Windber Borough No. 3,U.S. House,14,REP,Guy Reschenthaler,118,112,6,0
+Somerset,Windber Borough No. 3,U.S. House,14,,Write-ins,0,0,0,0
+Somerset,Windber Borough No. 3,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Windber Borough No. 3,U.S. House,14,,Undervotes,0,0,0,0
+Somerset,Windber Borough No. 3,State Senate,32,DEM,Jacob Cecil,119,84,35,0
+Somerset,Windber Borough No. 3,State Senate,32,REP,Pat Stefano,128,122,6,0
+Somerset,Windber Borough No. 3,State Senate,32,,Write-ins,0,0,0,0
+Somerset,Windber Borough No. 3,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Windber Borough No. 3,State Senate,32,,Undervotes,1,1,0,0
+Somerset,Windber Borough No. 3,State House,71,REP,Jim Rigby,179,164,15,0
+Somerset,Windber Borough No. 3,State House,71,,Write-ins,23,20,3,0
+Somerset,Windber Borough No. 3,State House,71,,Overvotes,0,0,0,0
+Somerset,Windber Borough No. 3,State House,71,,Undervotes,46,23,23,0
+Somerset,Windber Borough No. 4,Governor,,DEM,Josh Shapiro,129,89,40,0
+Somerset,Windber Borough No. 4,Governor,,REP,Stacy Garrity,121,117,4,0
+Somerset,Windber Borough No. 4,Governor,,LIB,Ken Krawchuk,0,0,0,0
+Somerset,Windber Borough No. 4,Governor,,,Write-ins,0,0,0,0
+Somerset,Windber Borough No. 4,Governor,,,Overvotes,1,1,0,0
+Somerset,Windber Borough No. 4,Governor,,,Undervotes,1,0,1,0
+Somerset,Windber Borough No. 4,U.S. House,14,DEM,Alan Bradstock,124,83,41,0
+Somerset,Windber Borough No. 4,U.S. House,14,REP,Guy Reschenthaler,126,123,3,0
+Somerset,Windber Borough No. 4,U.S. House,14,,Write-ins,1,1,0,0
+Somerset,Windber Borough No. 4,U.S. House,14,,Overvotes,0,0,0,0
+Somerset,Windber Borough No. 4,U.S. House,14,,Undervotes,1,0,1,0
+Somerset,Windber Borough No. 4,State Senate,32,DEM,Jacob Cecil,113,75,38,0
+Somerset,Windber Borough No. 4,State Senate,32,REP,Pat Stefano,138,131,7,0
+Somerset,Windber Borough No. 4,State Senate,32,,Write-ins,1,1,0,0
+Somerset,Windber Borough No. 4,State Senate,32,,Overvotes,0,0,0,0
+Somerset,Windber Borough No. 4,State Senate,32,,Undervotes,0,0,0,0
+Somerset,Windber Borough No. 4,State House,71,REP,Jim Rigby,196,168,28,0
+Somerset,Windber Borough No. 4,State House,71,,Write-ins,20,14,6,0
+Somerset,Windber Borough No. 4,State House,71,,Overvotes,0,0,0,0
+Somerset,Windber Borough No. 4,State House,71,,Undervotes,36,25,11,0

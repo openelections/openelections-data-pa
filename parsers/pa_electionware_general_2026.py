@@ -38,7 +38,7 @@ DISTRICT_RE = re.compile(r"(\d+)(?:ST|ND|RD|TH)?\s+(?:LEGISLATIVE\s+|SENATORIAL\
 
 STATEWIDE = [
     # (regex on upper-cased header, office, takes_district)
-    (r"^GOVERNOR(?: AND LIEUTENANT GOVERNOR)?$", "Governor", False),
+    (r"^GOVERNOR(?: AND (?:LIEUTENANT GOVERNOR|LT GOV))?$", "Governor", False),
     (r"^REPRESENTATIVE IN CONGRESS\b(.*)$", "U.S. House", True),
     (r"^REP(?:\.|RESENTATIVE)? IN (?:THE )?CONGRESS\b(.*)$", "U.S. House", True),
     (r"^SENATOR IN THE GENERAL ASSEMBLY\b(.*)$", "State Senate", True),
@@ -50,7 +50,7 @@ STATEWIDE = [
 
 def statewide_handler(line: str):
     up = " ".join(line.upper().replace(".", " ").split())
-    if re.match(r"^GOVERNOR( AND| /|/| &)? ?(LIEUTENANT GOVERNOR|LT GOVERNOR)?$", up):
+    if re.match(r"^GOVERNOR( AND| /|/| &)? ?(LIEUTENANT GOVERNOR|LT GOVERNOR|LT GOV)?$", up):
         return ("Governor", "")
     if re.match(r"^(US|UNITED STATES) (REP|REPRESENTATIVE|HOUSE)\b", up) or re.match(r"^(REP|REPRESENTATIVE) IN (THE )?CONGRESS\b", up) or re.match(r"^REP CONGRESS\b", up):
         kind = "U.S. House"

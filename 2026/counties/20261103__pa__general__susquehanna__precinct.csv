@@ -1,0 +1,616 @@
+county,precinct,office,district,party,candidate,votes,election_day,mail,provisional
+Susquehanna,APOLACON TWP,Registered Voters,,,,347,,,
+Susquehanna,APOLACON TWP,Ballots Cast,,,,191,,,
+Susquehanna,ARARAT TWP,Registered Voters,,,,411,,,
+Susquehanna,ARARAT TWP,Ballots Cast,,,,228,,,
+Susquehanna,AUBURN TWP,Registered Voters,,,,1164,,,
+Susquehanna,AUBURN TWP,Ballots Cast,,,,685,,,
+Susquehanna,BRIDGEWATER TWP,Registered Voters,,,,1849,,,
+Susquehanna,BRIDGEWATER TWP,Ballots Cast,,,,1067,,,
+Susquehanna,BROOKLYN TWP,Registered Voters,,,,580,,,
+Susquehanna,BROOKLYN TWP,Ballots Cast,,,,326,,,
+Susquehanna,CHOCONUT TWP,Registered Voters,,,,505,,,
+Susquehanna,CHOCONUT TWP,Ballots Cast,,,,298,,,
+Susquehanna,CLIFFORD TWP,Registered Voters,,,,1637,,,
+Susquehanna,CLIFFORD TWP,Ballots Cast,,,,948,,,
+Susquehanna,DIMOCK TWP,Registered Voters,,,,856,,,
+Susquehanna,DIMOCK TWP,Ballots Cast,,,,479,,,
+Susquehanna,FOREST CITY BORO,Registered Voters,,,,1034,,,
+Susquehanna,FOREST CITY BORO,Ballots Cast,,,,473,,,
+Susquehanna,FOREST LAKE TWP,Registered Voters,,,,819,,,
+Susquehanna,FOREST LAKE TWP,Ballots Cast,,,,481,,,
+Susquehanna,FRANKLIN TWP,Registered Voters,,,,639,,,
+Susquehanna,FRANKLIN TWP,Ballots Cast,,,,396,,,
+Susquehanna,FRIENDSVILLE BORO,Registered Voters,,,,76,,,
+Susquehanna,FRIENDSVILLE BORO,Ballots Cast,,,,37,,,
+Susquehanna,GIBSON TWP,Registered Voters,,,,745,,,
+Susquehanna,GIBSON TWP,Ballots Cast,,,,410,,,
+Susquehanna,GREAT BEND BORO,Registered Voters,,,,398,,,
+Susquehanna,GREAT BEND BORO,Ballots Cast,,,,192,,,
+Susquehanna,GREAT BEND TWP,Registered Voters,,,,1203,,,
+Susquehanna,GREAT BEND TWP,Ballots Cast,,,,639,,,
+Susquehanna,HALLSTEAD BORO,Registered Voters,,,,721,,,
+Susquehanna,HALLSTEAD BORO,Ballots Cast,,,,369,,,
+Susquehanna,HARFORD TWP,Registered Voters,,,,897,,,
+Susquehanna,HARFORD TWP,Ballots Cast,,,,552,,,
+Susquehanna,HARMONY TWP,Registered Voters,,,,352,,,
+Susquehanna,HARMONY TWP,Ballots Cast,,,,209,,,
+Susquehanna,HERRICK TWP,Registered Voters,,,,666,,,
+Susquehanna,HERRICK TWP,Ballots Cast,,,,405,,,
+Susquehanna,HOP BOTTOM BORO,Registered Voters,,,,185,,,
+Susquehanna,HOP BOTTOM BORO,Ballots Cast,,,,96,,,
+Susquehanna,JACKSON TWP,Registered Voters,,,,630,,,
+Susquehanna,JACKSON TWP,Ballots Cast,,,,397,,,
+Susquehanna,JESSUP TWP,Registered Voters,,,,358,,,
+Susquehanna,JESSUP TWP,Ballots Cast,,,,218,,,
+Susquehanna,LANESBORO BORO,Registered Voters,,,,274,,,
+Susquehanna,LANESBORO BORO,Ballots Cast,,,,146,,,
+Susquehanna,LATHROP TWP,Registered Voters,,,,537,,,
+Susquehanna,LATHROP TWP,Ballots Cast,,,,301,,,
+Susquehanna,LENOX TWP,Registered Voters,,,,1231,,,
+Susquehanna,LENOX TWP,Ballots Cast,,,,719,,,
+Susquehanna,LIBERTY TWP,Registered Voters,,,,765,,,
+Susquehanna,LIBERTY TWP,Ballots Cast,,,,435,,,
+Susquehanna,LITTLE MDWS BORO,Registered Voters,,,,198,,,
+Susquehanna,LITTLE MDWS BORO,Ballots Cast,,,,116,,,
+Susquehanna,MIDDLETOWN TWP,Registered Voters,,,,246,,,
+Susquehanna,MIDDLETOWN TWP,Ballots Cast,,,,136,,,
+Susquehanna,MONTROSE BORO-1W,Registered Voters,,,,598,,,
+Susquehanna,MONTROSE BORO-1W,Ballots Cast,,,,331,,,
+Susquehanna,MONTROSE BORO-2W,Registered Voters,,,,423,,,
+Susquehanna,MONTROSE BORO-2W,Ballots Cast,,,,241,,,
+Susquehanna,NEW MILFORD BORO,Registered Voters,,,,553,,,
+Susquehanna,NEW MILFORD BORO,Ballots Cast,,,,281,,,
+Susquehanna,NEW MILFORD TWP,Registered Voters,,,,1345,,,
+Susquehanna,NEW MILFORD TWP,Ballots Cast,,,,768,,,
+Susquehanna,OAKLAND BORO,Registered Voters,,,,348,,,
+Susquehanna,OAKLAND BORO,Ballots Cast,,,,172,,,
+Susquehanna,OAKLAND TWP,Registered Voters,,,,308,,,
+Susquehanna,OAKLAND TWP,Ballots Cast,,,,163,,,
+Susquehanna,RUSH TWP,Registered Voters,,,,759,,,
+Susquehanna,RUSH TWP,Ballots Cast,,,,381,,,
+Susquehanna,SILVER LAKE TWP,Registered Voters,,,,1345,,,
+Susquehanna,SILVER LAKE TWP,Ballots Cast,,,,794,,,
+Susquehanna,SPRINGVILLE TWP,Registered Voters,,,,977,,,
+Susquehanna,SPRINGVILLE TWP,Ballots Cast,,,,533,,,
+Susquehanna,SUSQUEHANNA BORO,Registered Voters,,,,856,,,
+Susquehanna,SUSQUEHANNA BORO,Ballots Cast,,,,399,,,
+Susquehanna,THOMPSON BORO,Registered Voters,,,,164,,,
+Susquehanna,THOMPSON BORO,Ballots Cast,,,,72,,,
+Susquehanna,THOMPSON TWP,Registered Voters,,,,339,,,
+Susquehanna,THOMPSON TWP,Ballots Cast,,,,221,,,
+Susquehanna,UNION DALE BORO,Registered Voters,,,,166,,,
+Susquehanna,UNION DALE BORO,Ballots Cast,,,,91,,,
+Susquehanna,APOLACON TWP,Governor,,DEM,JOSH SHAPIRO,68,45,23,0
+Susquehanna,ARARAT TWP,Governor,,DEM,JOSH SHAPIRO,93,71,21,1
+Susquehanna,AUBURN TWP,Governor,,DEM,JOSH SHAPIRO,194,125,68,1
+Susquehanna,BRIDGEWATER TWP,Governor,,DEM,JOSH SHAPIRO,389,235,152,2
+Susquehanna,BROOKLYN TWP,Governor,,DEM,JOSH SHAPIRO,105,75,30,0
+Susquehanna,CHOCONUT TWP,Governor,,DEM,JOSH SHAPIRO,119,85,33,1
+Susquehanna,CLIFFORD TWP,Governor,,DEM,JOSH SHAPIRO,383,259,119,5
+Susquehanna,DIMOCK TWP,Governor,,DEM,JOSH SHAPIRO,164,99,64,1
+Susquehanna,FOREST CITY BORO,Governor,,DEM,JOSH SHAPIRO,228,152,74,2
+Susquehanna,FOREST LAKE TWP,Governor,,DEM,JOSH SHAPIRO,123,94,28,1
+Susquehanna,FRANKLIN TWP,Governor,,DEM,JOSH SHAPIRO,111,82,29,0
+Susquehanna,FRIENDSVILLE BORO,Governor,,DEM,JOSH SHAPIRO,8,6,2,0
+Susquehanna,GIBSON TWP,Governor,,DEM,JOSH SHAPIRO,149,95,54,0
+Susquehanna,GREAT BEND BORO,Governor,,DEM,JOSH SHAPIRO,85,63,20,2
+Susquehanna,GREAT BEND TWP,Governor,,DEM,JOSH SHAPIRO,207,145,60,2
+Susquehanna,HALLSTEAD BORO,Governor,,DEM,JOSH SHAPIRO,143,104,39,0
+Susquehanna,HARFORD TWP,Governor,,DEM,JOSH SHAPIRO,179,120,57,2
+Susquehanna,HARMONY TWP,Governor,,DEM,JOSH SHAPIRO,61,43,18,0
+Susquehanna,HERRICK TWP,Governor,,DEM,JOSH SHAPIRO,199,131,68,0
+Susquehanna,HOP BOTTOM BORO,Governor,,DEM,JOSH SHAPIRO,48,43,5,0
+Susquehanna,JACKSON TWP,Governor,,DEM,JOSH SHAPIRO,103,51,51,1
+Susquehanna,JESSUP TWP,Governor,,DEM,JOSH SHAPIRO,70,45,25,0
+Susquehanna,LANESBORO BORO,Governor,,DEM,JOSH SHAPIRO,49,37,9,3
+Susquehanna,LATHROP TWP,Governor,,DEM,JOSH SHAPIRO,107,86,21,0
+Susquehanna,LENOX TWP,Governor,,DEM,JOSH SHAPIRO,268,181,87,0
+Susquehanna,LIBERTY TWP,Governor,,DEM,JOSH SHAPIRO,152,118,34,0
+Susquehanna,LITTLE MDWS BORO,Governor,,DEM,JOSH SHAPIRO,27,22,5,0
+Susquehanna,MIDDLETOWN TWP,Governor,,DEM,JOSH SHAPIRO,35,24,11,0
+Susquehanna,MONTROSE BORO-1W,Governor,,DEM,JOSH SHAPIRO,185,121,63,1
+Susquehanna,MONTROSE BORO-2W,Governor,,DEM,JOSH SHAPIRO,112,88,24,0
+Susquehanna,NEW MILFORD BORO,Governor,,DEM,JOSH SHAPIRO,111,78,30,3
+Susquehanna,NEW MILFORD TWP,Governor,,DEM,JOSH SHAPIRO,236,164,72,0
+Susquehanna,OAKLAND BORO,Governor,,DEM,JOSH SHAPIRO,67,50,17,0
+Susquehanna,OAKLAND TWP,Governor,,DEM,JOSH SHAPIRO,74,50,24,0
+Susquehanna,RUSH TWP,Governor,,DEM,JOSH SHAPIRO,118,92,25,1
+Susquehanna,SILVER LAKE TWP,Governor,,DEM,JOSH SHAPIRO,323,237,86,0
+Susquehanna,SPRINGVILLE TWP,Governor,,DEM,JOSH SHAPIRO,235,162,73,0
+Susquehanna,SUSQUEHANNA BORO,Governor,,DEM,JOSH SHAPIRO,190,130,60,0
+Susquehanna,THOMPSON BORO,Governor,,DEM,JOSH SHAPIRO,33,23,10,0
+Susquehanna,THOMPSON TWP,Governor,,DEM,JOSH SHAPIRO,86,55,30,1
+Susquehanna,UNION DALE BORO,Governor,,DEM,JOSH SHAPIRO,24,13,11,0
+Susquehanna,APOLACON TWP,Governor,,REP,STACY GARRITY,113,103,10,0
+Susquehanna,ARARAT TWP,Governor,,REP,STACY GARRITY,126,118,8,0
+Susquehanna,AUBURN TWP,Governor,,REP,STACY GARRITY,480,434,45,1
+Susquehanna,BRIDGEWATER TWP,Governor,,REP,STACY GARRITY,657,566,88,3
+Susquehanna,BROOKLYN TWP,Governor,,REP,STACY GARRITY,214,181,33,0
+Susquehanna,CHOCONUT TWP,Governor,,REP,STACY GARRITY,174,155,18,1
+Susquehanna,CLIFFORD TWP,Governor,,REP,STACY GARRITY,549,499,48,2
+Susquehanna,DIMOCK TWP,Governor,,REP,STACY GARRITY,302,272,30,0
+Susquehanna,FOREST CITY BORO,Governor,,REP,STACY GARRITY,232,205,27,0
+Susquehanna,FOREST LAKE TWP,Governor,,REP,STACY GARRITY,351,322,27,2
+Susquehanna,FRANKLIN TWP,Governor,,REP,STACY GARRITY,270,229,40,1
+Susquehanna,FRIENDSVILLE BORO,Governor,,REP,STACY GARRITY,29,23,6,0
+Susquehanna,GIBSON TWP,Governor,,REP,STACY GARRITY,246,219,27,0
+Susquehanna,GREAT BEND BORO,Governor,,REP,STACY GARRITY,106,96,10,0
+Susquehanna,GREAT BEND TWP,Governor,,REP,STACY GARRITY,420,370,50,0
+Susquehanna,HALLSTEAD BORO,Governor,,REP,STACY GARRITY,214,197,15,2
+Susquehanna,HARFORD TWP,Governor,,REP,STACY GARRITY,369,332,37,0
+Susquehanna,HARMONY TWP,Governor,,REP,STACY GARRITY,141,124,16,1
+Susquehanna,HERRICK TWP,Governor,,REP,STACY GARRITY,197,175,22,0
+Susquehanna,HOP BOTTOM BORO,Governor,,REP,STACY GARRITY,40,39,1,0
+Susquehanna,JACKSON TWP,Governor,,REP,STACY GARRITY,290,269,21,0
+Susquehanna,JESSUP TWP,Governor,,REP,STACY GARRITY,143,131,12,0
+Susquehanna,LANESBORO BORO,Governor,,REP,STACY GARRITY,92,88,4,0
+Susquehanna,LATHROP TWP,Governor,,REP,STACY GARRITY,184,166,18,0
+Susquehanna,LENOX TWP,Governor,,REP,STACY GARRITY,432,387,45,0
+Susquehanna,LIBERTY TWP,Governor,,REP,STACY GARRITY,277,258,19,0
+Susquehanna,LITTLE MDWS BORO,Governor,,REP,STACY GARRITY,87,85,2,0
+Susquehanna,MIDDLETOWN TWP,Governor,,REP,STACY GARRITY,98,90,8,0
+Susquehanna,MONTROSE BORO-1W,Governor,,REP,STACY GARRITY,133,116,16,1
+Susquehanna,MONTROSE BORO-2W,Governor,,REP,STACY GARRITY,120,110,10,0
+Susquehanna,NEW MILFORD BORO,Governor,,REP,STACY GARRITY,165,138,26,1
+Susquehanna,NEW MILFORD TWP,Governor,,REP,STACY GARRITY,514,472,41,1
+Susquehanna,OAKLAND BORO,Governor,,REP,STACY GARRITY,101,93,8,0
+Susquehanna,OAKLAND TWP,Governor,,REP,STACY GARRITY,85,78,7,0
+Susquehanna,RUSH TWP,Governor,,REP,STACY GARRITY,260,239,21,0
+Susquehanna,SILVER LAKE TWP,Governor,,REP,STACY GARRITY,459,417,42,0
+Susquehanna,SPRINGVILLE TWP,Governor,,REP,STACY GARRITY,287,263,20,4
+Susquehanna,SUSQUEHANNA BORO,Governor,,REP,STACY GARRITY,200,178,21,1
+Susquehanna,THOMPSON BORO,Governor,,REP,STACY GARRITY,36,33,3,0
+Susquehanna,THOMPSON TWP,Governor,,REP,STACY GARRITY,127,114,13,0
+Susquehanna,UNION DALE BORO,Governor,,REP,STACY GARRITY,66,62,4,0
+Susquehanna,APOLACON TWP,Governor,,LIB,KEN KRAWCHUK,8,8,0,0
+Susquehanna,ARARAT TWP,Governor,,LIB,KEN KRAWCHUK,6,6,0,0
+Susquehanna,AUBURN TWP,Governor,,LIB,KEN KRAWCHUK,7,5,2,0
+Susquehanna,BRIDGEWATER TWP,Governor,,LIB,KEN KRAWCHUK,17,15,2,0
+Susquehanna,BROOKLYN TWP,Governor,,LIB,KEN KRAWCHUK,3,2,1,0
+Susquehanna,CHOCONUT TWP,Governor,,LIB,KEN KRAWCHUK,3,0,3,0
+Susquehanna,CLIFFORD TWP,Governor,,LIB,KEN KRAWCHUK,9,7,2,0
+Susquehanna,DIMOCK TWP,Governor,,LIB,KEN KRAWCHUK,8,8,0,0
+Susquehanna,FOREST CITY BORO,Governor,,LIB,KEN KRAWCHUK,11,10,1,0
+Susquehanna,FOREST LAKE TWP,Governor,,LIB,KEN KRAWCHUK,7,7,0,0
+Susquehanna,FRANKLIN TWP,Governor,,LIB,KEN KRAWCHUK,9,7,2,0
+Susquehanna,FRIENDSVILLE BORO,Governor,,LIB,KEN KRAWCHUK,0,0,0,0
+Susquehanna,GIBSON TWP,Governor,,LIB,KEN KRAWCHUK,14,11,3,0
+Susquehanna,GREAT BEND BORO,Governor,,LIB,KEN KRAWCHUK,0,0,0,0
+Susquehanna,GREAT BEND TWP,Governor,,LIB,KEN KRAWCHUK,10,10,0,0
+Susquehanna,HALLSTEAD BORO,Governor,,LIB,KEN KRAWCHUK,6,6,0,0
+Susquehanna,HARFORD TWP,Governor,,LIB,KEN KRAWCHUK,2,2,0,0
+Susquehanna,HARMONY TWP,Governor,,LIB,KEN KRAWCHUK,4,3,1,0
+Susquehanna,HERRICK TWP,Governor,,LIB,KEN KRAWCHUK,3,3,0,0
+Susquehanna,HOP BOTTOM BORO,Governor,,LIB,KEN KRAWCHUK,8,6,2,0
+Susquehanna,JACKSON TWP,Governor,,LIB,KEN KRAWCHUK,4,3,1,0
+Susquehanna,JESSUP TWP,Governor,,LIB,KEN KRAWCHUK,5,5,0,0
+Susquehanna,LANESBORO BORO,Governor,,LIB,KEN KRAWCHUK,5,5,0,0
+Susquehanna,LATHROP TWP,Governor,,LIB,KEN KRAWCHUK,8,8,0,0
+Susquehanna,LENOX TWP,Governor,,LIB,KEN KRAWCHUK,11,11,0,0
+Susquehanna,LIBERTY TWP,Governor,,LIB,KEN KRAWCHUK,6,5,0,1
+Susquehanna,LITTLE MDWS BORO,Governor,,LIB,KEN KRAWCHUK,2,2,0,0
+Susquehanna,MIDDLETOWN TWP,Governor,,LIB,KEN KRAWCHUK,2,2,0,0
+Susquehanna,MONTROSE BORO-1W,Governor,,LIB,KEN KRAWCHUK,7,7,0,0
+Susquehanna,MONTROSE BORO-2W,Governor,,LIB,KEN KRAWCHUK,6,6,0,0
+Susquehanna,NEW MILFORD BORO,Governor,,LIB,KEN KRAWCHUK,3,3,0,0
+Susquehanna,NEW MILFORD TWP,Governor,,LIB,KEN KRAWCHUK,13,11,2,0
+Susquehanna,OAKLAND BORO,Governor,,LIB,KEN KRAWCHUK,3,3,0,0
+Susquehanna,OAKLAND TWP,Governor,,LIB,KEN KRAWCHUK,4,3,0,1
+Susquehanna,RUSH TWP,Governor,,LIB,KEN KRAWCHUK,3,2,1,0
+Susquehanna,SILVER LAKE TWP,Governor,,LIB,KEN KRAWCHUK,11,9,2,0
+Susquehanna,SPRINGVILLE TWP,Governor,,LIB,KEN KRAWCHUK,4,4,0,0
+Susquehanna,SUSQUEHANNA BORO,Governor,,LIB,KEN KRAWCHUK,7,6,1,0
+Susquehanna,THOMPSON BORO,Governor,,LIB,KEN KRAWCHUK,3,2,1,0
+Susquehanna,THOMPSON TWP,Governor,,LIB,KEN KRAWCHUK,4,4,0,0
+Susquehanna,UNION DALE BORO,Governor,,LIB,KEN KRAWCHUK,1,1,0,0
+Susquehanna,APOLACON TWP,Governor,,,Write-ins,1,1,0,0
+Susquehanna,ARARAT TWP,Governor,,,Write-ins,2,0,2,0
+Susquehanna,AUBURN TWP,Governor,,,Write-ins,1,1,0,0
+Susquehanna,BRIDGEWATER TWP,Governor,,,Write-ins,1,1,0,0
+Susquehanna,BROOKLYN TWP,Governor,,,Write-ins,1,0,1,0
+Susquehanna,CHOCONUT TWP,Governor,,,Write-ins,0,0,0,0
+Susquehanna,CLIFFORD TWP,Governor,,,Write-ins,2,1,1,0
+Susquehanna,DIMOCK TWP,Governor,,,Write-ins,0,0,0,0
+Susquehanna,FOREST CITY BORO,Governor,,,Write-ins,2,2,0,0
+Susquehanna,FOREST LAKE TWP,Governor,,,Write-ins,0,0,0,0
+Susquehanna,FRANKLIN TWP,Governor,,,Write-ins,1,1,0,0
+Susquehanna,FRIENDSVILLE BORO,Governor,,,Write-ins,0,0,0,0
+Susquehanna,GIBSON TWP,Governor,,,Write-ins,0,0,0,0
+Susquehanna,GREAT BEND BORO,Governor,,,Write-ins,0,0,0,0
+Susquehanna,GREAT BEND TWP,Governor,,,Write-ins,0,0,0,0
+Susquehanna,HALLSTEAD BORO,Governor,,,Write-ins,0,0,0,0
+Susquehanna,HARFORD TWP,Governor,,,Write-ins,2,1,1,0
+Susquehanna,HARMONY TWP,Governor,,,Write-ins,0,0,0,0
+Susquehanna,HERRICK TWP,Governor,,,Write-ins,2,2,0,0
+Susquehanna,HOP BOTTOM BORO,Governor,,,Write-ins,0,0,0,0
+Susquehanna,JACKSON TWP,Governor,,,Write-ins,0,0,0,0
+Susquehanna,JESSUP TWP,Governor,,,Write-ins,0,0,0,0
+Susquehanna,LANESBORO BORO,Governor,,,Write-ins,0,0,0,0
+Susquehanna,LATHROP TWP,Governor,,,Write-ins,1,1,0,0
+Susquehanna,LENOX TWP,Governor,,,Write-ins,0,0,0,0
+Susquehanna,LIBERTY TWP,Governor,,,Write-ins,0,0,0,0
+Susquehanna,LITTLE MDWS BORO,Governor,,,Write-ins,0,0,0,0
+Susquehanna,MIDDLETOWN TWP,Governor,,,Write-ins,0,0,0,0
+Susquehanna,MONTROSE BORO-1W,Governor,,,Write-ins,1,1,0,0
+Susquehanna,MONTROSE BORO-2W,Governor,,,Write-ins,1,1,0,0
+Susquehanna,NEW MILFORD BORO,Governor,,,Write-ins,0,0,0,0
+Susquehanna,NEW MILFORD TWP,Governor,,,Write-ins,2,2,0,0
+Susquehanna,OAKLAND BORO,Governor,,,Write-ins,0,0,0,0
+Susquehanna,OAKLAND TWP,Governor,,,Write-ins,0,0,0,0
+Susquehanna,RUSH TWP,Governor,,,Write-ins,0,0,0,0
+Susquehanna,SILVER LAKE TWP,Governor,,,Write-ins,0,0,0,0
+Susquehanna,SPRINGVILLE TWP,Governor,,,Write-ins,1,1,0,0
+Susquehanna,SUSQUEHANNA BORO,Governor,,,Write-ins,0,0,0,0
+Susquehanna,THOMPSON BORO,Governor,,,Write-ins,0,0,0,0
+Susquehanna,THOMPSON TWP,Governor,,,Write-ins,0,0,0,0
+Susquehanna,UNION DALE BORO,Governor,,,Write-ins,0,0,0,0
+Susquehanna,APOLACON TWP,U.S. House,9,DEM,RACHEL WALLACE,64,42,22,0
+Susquehanna,ARARAT TWP,U.S. House,9,DEM,RACHEL WALLACE,90,68,21,1
+Susquehanna,AUBURN TWP,U.S. House,9,DEM,RACHEL WALLACE,160,104,56,0
+Susquehanna,BRIDGEWATER TWP,U.S. House,9,DEM,RACHEL WALLACE,345,203,141,1
+Susquehanna,BROOKLYN TWP,U.S. House,9,DEM,RACHEL WALLACE,94,65,29,0
+Susquehanna,CHOCONUT TWP,U.S. House,9,DEM,RACHEL WALLACE,108,75,32,1
+Susquehanna,CLIFFORD TWP,U.S. House,9,DEM,RACHEL WALLACE,348,234,111,3
+Susquehanna,DIMOCK TWP,U.S. House,9,DEM,RACHEL WALLACE,142,86,55,1
+Susquehanna,FOREST CITY BORO,U.S. House,9,DEM,RACHEL WALLACE,215,143,70,2
+Susquehanna,FOREST LAKE TWP,U.S. House,9,DEM,RACHEL WALLACE,110,86,23,1
+Susquehanna,FRANKLIN TWP,U.S. House,9,DEM,RACHEL WALLACE,105,76,29,0
+Susquehanna,FRIENDSVILLE BORO,U.S. House,9,DEM,RACHEL WALLACE,6,5,1,0
+Susquehanna,GIBSON TWP,U.S. House,9,DEM,RACHEL WALLACE,124,79,45,0
+Susquehanna,GREAT BEND BORO,U.S. House,9,DEM,RACHEL WALLACE,82,60,20,2
+Susquehanna,GREAT BEND TWP,U.S. House,9,DEM,RACHEL WALLACE,196,142,52,2
+Susquehanna,HALLSTEAD BORO,U.S. House,9,DEM,RACHEL WALLACE,140,102,38,0
+Susquehanna,HARFORD TWP,U.S. House,9,DEM,RACHEL WALLACE,150,96,53,1
+Susquehanna,HARMONY TWP,U.S. House,9,DEM,RACHEL WALLACE,59,40,19,0
+Susquehanna,HERRICK TWP,U.S. House,9,DEM,RACHEL WALLACE,188,121,67,0
+Susquehanna,HOP BOTTOM BORO,U.S. House,9,DEM,RACHEL WALLACE,45,40,5,0
+Susquehanna,JACKSON TWP,U.S. House,9,DEM,RACHEL WALLACE,95,47,47,1
+Susquehanna,JESSUP TWP,U.S. House,9,DEM,RACHEL WALLACE,60,38,22,0
+Susquehanna,LANESBORO BORO,U.S. House,9,DEM,RACHEL WALLACE,46,35,8,3
+Susquehanna,LATHROP TWP,U.S. House,9,DEM,RACHEL WALLACE,99,78,21,0
+Susquehanna,LENOX TWP,U.S. House,9,DEM,RACHEL WALLACE,236,155,81,0
+Susquehanna,LIBERTY TWP,U.S. House,9,DEM,RACHEL WALLACE,152,117,34,1
+Susquehanna,LITTLE MDWS BORO,U.S. House,9,DEM,RACHEL WALLACE,21,16,5,0
+Susquehanna,MIDDLETOWN TWP,U.S. House,9,DEM,RACHEL WALLACE,35,23,12,0
+Susquehanna,MONTROSE BORO-1W,U.S. House,9,DEM,RACHEL WALLACE,166,109,56,1
+Susquehanna,MONTROSE BORO-2W,U.S. House,9,DEM,RACHEL WALLACE,104,82,22,0
+Susquehanna,NEW MILFORD BORO,U.S. House,9,DEM,RACHEL WALLACE,94,66,26,2
+Susquehanna,NEW MILFORD TWP,U.S. House,9,DEM,RACHEL WALLACE,197,129,68,0
+Susquehanna,OAKLAND BORO,U.S. House,9,DEM,RACHEL WALLACE,63,47,16,0
+Susquehanna,OAKLAND TWP,U.S. House,9,DEM,RACHEL WALLACE,69,45,23,1
+Susquehanna,RUSH TWP,U.S. House,9,DEM,RACHEL WALLACE,102,81,21,0
+Susquehanna,SILVER LAKE TWP,U.S. House,9,DEM,RACHEL WALLACE,303,222,81,0
+Susquehanna,SPRINGVILLE TWP,U.S. House,9,DEM,RACHEL WALLACE,202,132,70,0
+Susquehanna,SUSQUEHANNA BORO,U.S. House,9,DEM,RACHEL WALLACE,177,118,58,1
+Susquehanna,THOMPSON BORO,U.S. House,9,DEM,RACHEL WALLACE,32,21,11,0
+Susquehanna,THOMPSON TWP,U.S. House,9,DEM,RACHEL WALLACE,83,52,30,1
+Susquehanna,UNION DALE BORO,U.S. House,9,DEM,RACHEL WALLACE,20,12,8,0
+Susquehanna,APOLACON TWP,U.S. House,9,REP,DAN MEUSER,125,114,11,0
+Susquehanna,ARARAT TWP,U.S. House,9,REP,DAN MEUSER,137,127,10,0
+Susquehanna,AUBURN TWP,U.S. House,9,REP,DAN MEUSER,518,457,60,1
+Susquehanna,BRIDGEWATER TWP,U.S. House,9,REP,DAN MEUSER,712,607,102,3
+Susquehanna,BROOKLYN TWP,U.S. House,9,REP,DAN MEUSER,226,191,35,0
+Susquehanna,CHOCONUT TWP,U.S. House,9,REP,DAN MEUSER,187,165,21,1
+Susquehanna,CLIFFORD TWP,U.S. House,9,REP,DAN MEUSER,589,526,58,5
+Susquehanna,DIMOCK TWP,U.S. House,9,REP,DAN MEUSER,334,296,38,0
+Susquehanna,FOREST CITY BORO,U.S. House,9,REP,DAN MEUSER,251,222,29,0
+Susquehanna,FOREST LAKE TWP,U.S. House,9,REP,DAN MEUSER,369,335,32,2
+Susquehanna,FRANKLIN TWP,U.S. House,9,REP,DAN MEUSER,285,241,43,1
+Susquehanna,FRIENDSVILLE BORO,U.S. House,9,REP,DAN MEUSER,29,24,5,0
+Susquehanna,GIBSON TWP,U.S. House,9,REP,DAN MEUSER,283,243,40,0
+Susquehanna,GREAT BEND BORO,U.S. House,9,REP,DAN MEUSER,108,98,10,0
+Susquehanna,GREAT BEND TWP,U.S. House,9,REP,DAN MEUSER,434,376,58,0
+Susquehanna,HALLSTEAD BORO,U.S. House,9,REP,DAN MEUSER,225,206,17,2
+Susquehanna,HARFORD TWP,U.S. House,9,REP,DAN MEUSER,396,355,40,1
+Susquehanna,HARMONY TWP,U.S. House,9,REP,DAN MEUSER,148,131,16,1
+Susquehanna,HERRICK TWP,U.S. House,9,REP,DAN MEUSER,216,193,23,0
+Susquehanna,HOP BOTTOM BORO,U.S. House,9,REP,DAN MEUSER,47,46,1,0
+Susquehanna,JACKSON TWP,U.S. House,9,REP,DAN MEUSER,300,275,25,0
+Susquehanna,JESSUP TWP,U.S. House,9,REP,DAN MEUSER,155,142,13,0
+Susquehanna,LANESBORO BORO,U.S. House,9,REP,DAN MEUSER,98,93,5,0
+Susquehanna,LATHROP TWP,U.S. House,9,REP,DAN MEUSER,199,181,18,0
+Susquehanna,LENOX TWP,U.S. House,9,REP,DAN MEUSER,473,421,52,0
+Susquehanna,LIBERTY TWP,U.S. House,9,REP,DAN MEUSER,281,262,19,0
+Susquehanna,LITTLE MDWS BORO,U.S. House,9,REP,DAN MEUSER,95,93,2,0
+Susquehanna,MIDDLETOWN TWP,U.S. House,9,REP,DAN MEUSER,100,93,7,0
+Susquehanna,MONTROSE BORO-1W,U.S. House,9,REP,DAN MEUSER,160,136,23,1
+Susquehanna,MONTROSE BORO-2W,U.S. House,9,REP,DAN MEUSER,131,120,11,0
+Susquehanna,NEW MILFORD BORO,U.S. House,9,REP,DAN MEUSER,185,152,31,2
+Susquehanna,NEW MILFORD TWP,U.S. House,9,REP,DAN MEUSER,564,517,46,1
+Susquehanna,OAKLAND BORO,U.S. House,9,REP,DAN MEUSER,108,99,9,0
+Susquehanna,OAKLAND TWP,U.S. House,9,REP,DAN MEUSER,91,83,8,0
+Susquehanna,RUSH TWP,U.S. House,9,REP,DAN MEUSER,276,250,26,0
+Susquehanna,SILVER LAKE TWP,U.S. House,9,REP,DAN MEUSER,489,440,49,0
+Susquehanna,SPRINGVILLE TWP,U.S. House,9,REP,DAN MEUSER,322,293,25,4
+Susquehanna,SUSQUEHANNA BORO,U.S. House,9,REP,DAN MEUSER,216,194,22,0
+Susquehanna,THOMPSON BORO,U.S. House,9,REP,DAN MEUSER,39,36,3,0
+Susquehanna,THOMPSON TWP,U.S. House,9,REP,DAN MEUSER,136,122,14,0
+Susquehanna,UNION DALE BORO,U.S. House,9,REP,DAN MEUSER,71,64,7,0
+Susquehanna,APOLACON TWP,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,ARARAT TWP,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,AUBURN TWP,U.S. House,9,,Write-ins,1,1,0,0
+Susquehanna,BRIDGEWATER TWP,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,BROOKLYN TWP,U.S. House,9,,Write-ins,1,0,1,0
+Susquehanna,CHOCONUT TWP,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,CLIFFORD TWP,U.S. House,9,,Write-ins,5,4,1,0
+Susquehanna,DIMOCK TWP,U.S. House,9,,Write-ins,1,0,1,0
+Susquehanna,FOREST CITY BORO,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,FOREST LAKE TWP,U.S. House,9,,Write-ins,1,1,0,0
+Susquehanna,FRANKLIN TWP,U.S. House,9,,Write-ins,2,1,1,0
+Susquehanna,FRIENDSVILLE BORO,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,GIBSON TWP,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,GREAT BEND BORO,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,GREAT BEND TWP,U.S. House,9,,Write-ins,1,1,0,0
+Susquehanna,HALLSTEAD BORO,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,HARFORD TWP,U.S. House,9,,Write-ins,1,1,0,0
+Susquehanna,HARMONY TWP,U.S. House,9,,Write-ins,1,1,0,0
+Susquehanna,HERRICK TWP,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,HOP BOTTOM BORO,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,JACKSON TWP,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,JESSUP TWP,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,LANESBORO BORO,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,LATHROP TWP,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,LENOX TWP,U.S. House,9,,Write-ins,2,2,0,0
+Susquehanna,LIBERTY TWP,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,LITTLE MDWS BORO,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,MIDDLETOWN TWP,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,MONTROSE BORO-1W,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,MONTROSE BORO-2W,U.S. House,9,,Write-ins,2,2,0,0
+Susquehanna,NEW MILFORD BORO,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,NEW MILFORD TWP,U.S. House,9,,Write-ins,1,1,0,0
+Susquehanna,OAKLAND BORO,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,OAKLAND TWP,U.S. House,9,,Write-ins,2,2,0,0
+Susquehanna,RUSH TWP,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,SILVER LAKE TWP,U.S. House,9,,Write-ins,1,1,0,0
+Susquehanna,SPRINGVILLE TWP,U.S. House,9,,Write-ins,3,3,0,0
+Susquehanna,SUSQUEHANNA BORO,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,THOMPSON BORO,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,THOMPSON TWP,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,UNION DALE BORO,U.S. House,9,,Write-ins,0,0,0,0
+Susquehanna,APOLACON TWP,State Senate,20,DEM,JACKIE BAKER,60,38,22,0
+Susquehanna,ARARAT TWP,State Senate,20,DEM,JACKIE BAKER,76,55,20,1
+Susquehanna,AUBURN TWP,State Senate,20,DEM,JACKIE BAKER,160,103,57,0
+Susquehanna,BRIDGEWATER TWP,State Senate,20,DEM,JACKIE BAKER,320,188,131,1
+Susquehanna,BROOKLYN TWP,State Senate,20,DEM,JACKIE BAKER,79,52,27,0
+Susquehanna,CHOCONUT TWP,State Senate,20,DEM,JACKIE BAKER,104,71,32,1
+Susquehanna,CLIFFORD TWP,State Senate,20,DEM,JACKIE BAKER,310,206,101,3
+Susquehanna,DIMOCK TWP,State Senate,20,DEM,JACKIE BAKER,128,74,54,0
+Susquehanna,FOREST CITY BORO,State Senate,20,DEM,JACKIE BAKER,193,126,65,2
+Susquehanna,FOREST LAKE TWP,State Senate,20,DEM,JACKIE BAKER,101,79,21,1
+Susquehanna,FRANKLIN TWP,State Senate,20,DEM,JACKIE BAKER,101,71,30,0
+Susquehanna,FRIENDSVILLE BORO,State Senate,20,DEM,JACKIE BAKER,4,4,0,0
+Susquehanna,GIBSON TWP,State Senate,20,DEM,JACKIE BAKER,102,57,45,0
+Susquehanna,GREAT BEND BORO,State Senate,20,DEM,JACKIE BAKER,79,56,21,2
+Susquehanna,GREAT BEND TWP,State Senate,20,DEM,JACKIE BAKER,179,130,47,2
+Susquehanna,HALLSTEAD BORO,State Senate,20,DEM,JACKIE BAKER,130,93,37,0
+Susquehanna,HARFORD TWP,State Senate,20,DEM,JACKIE BAKER,137,85,51,1
+Susquehanna,HARMONY TWP,State Senate,20,DEM,JACKIE BAKER,53,33,19,1
+Susquehanna,HERRICK TWP,State Senate,20,DEM,JACKIE BAKER,173,108,65,0
+Susquehanna,HOP BOTTOM BORO,State Senate,20,DEM,JACKIE BAKER,40,33,7,0
+Susquehanna,JACKSON TWP,State Senate,20,DEM,JACKIE BAKER,80,35,44,1
+Susquehanna,JESSUP TWP,State Senate,20,DEM,JACKIE BAKER,58,38,20,0
+Susquehanna,LANESBORO BORO,State Senate,20,DEM,JACKIE BAKER,41,31,7,3
+Susquehanna,LATHROP TWP,State Senate,20,DEM,JACKIE BAKER,87,67,20,0
+Susquehanna,LENOX TWP,State Senate,20,DEM,JACKIE BAKER,218,141,77,0
+Susquehanna,LIBERTY TWP,State Senate,20,DEM,JACKIE BAKER,136,103,32,1
+Susquehanna,LITTLE MDWS BORO,State Senate,20,DEM,JACKIE BAKER,19,14,5,0
+Susquehanna,MIDDLETOWN TWP,State Senate,20,DEM,JACKIE BAKER,30,19,11,0
+Susquehanna,MONTROSE BORO-1W,State Senate,20,DEM,JACKIE BAKER,158,102,55,1
+Susquehanna,MONTROSE BORO-2W,State Senate,20,DEM,JACKIE BAKER,98,77,21,0
+Susquehanna,NEW MILFORD BORO,State Senate,20,DEM,JACKIE BAKER,83,60,21,2
+Susquehanna,NEW MILFORD TWP,State Senate,20,DEM,JACKIE BAKER,175,111,64,0
+Susquehanna,OAKLAND BORO,State Senate,20,DEM,JACKIE BAKER,55,39,16,0
+Susquehanna,OAKLAND TWP,State Senate,20,DEM,JACKIE BAKER,58,34,23,1
+Susquehanna,RUSH TWP,State Senate,20,DEM,JACKIE BAKER,92,72,20,0
+Susquehanna,SILVER LAKE TWP,State Senate,20,DEM,JACKIE BAKER,291,210,81,0
+Susquehanna,SPRINGVILLE TWP,State Senate,20,DEM,JACKIE BAKER,191,125,66,0
+Susquehanna,SUSQUEHANNA BORO,State Senate,20,DEM,JACKIE BAKER,170,112,58,0
+Susquehanna,THOMPSON BORO,State Senate,20,DEM,JACKIE BAKER,30,20,10,0
+Susquehanna,THOMPSON TWP,State Senate,20,DEM,JACKIE BAKER,79,47,31,1
+Susquehanna,UNION DALE BORO,State Senate,20,DEM,JACKIE BAKER,19,11,8,0
+Susquehanna,APOLACON TWP,State Senate,20,REP,LISA BAKER,130,119,11,0
+Susquehanna,ARARAT TWP,State Senate,20,REP,LISA BAKER,151,140,11,0
+Susquehanna,AUBURN TWP,State Senate,20,REP,LISA BAKER,512,451,59,2
+Susquehanna,BRIDGEWATER TWP,State Senate,20,REP,LISA BAKER,730,617,110,3
+Susquehanna,BROOKLYN TWP,State Senate,20,REP,LISA BAKER,241,204,37,0
+Susquehanna,CHOCONUT TWP,State Senate,20,REP,LISA BAKER,191,168,22,1
+Susquehanna,CLIFFORD TWP,State Senate,20,REP,LISA BAKER,624,550,69,5
+Susquehanna,DIMOCK TWP,State Senate,20,REP,LISA BAKER,347,306,40,1
+Susquehanna,FOREST CITY BORO,State Senate,20,REP,LISA BAKER,274,238,36,0
+Susquehanna,FOREST LAKE TWP,State Senate,20,REP,LISA BAKER,377,341,34,2
+Susquehanna,FRANKLIN TWP,State Senate,20,REP,LISA BAKER,289,245,43,1
+Susquehanna,FRIENDSVILLE BORO,State Senate,20,REP,LISA BAKER,33,25,8,0
+Susquehanna,GIBSON TWP,State Senate,20,REP,LISA BAKER,304,265,39,0
+Susquehanna,GREAT BEND BORO,State Senate,20,REP,LISA BAKER,111,102,9,0
+Susquehanna,GREAT BEND TWP,State Senate,20,REP,LISA BAKER,453,390,63,0
+Susquehanna,HALLSTEAD BORO,State Senate,20,REP,LISA BAKER,232,213,17,2
+Susquehanna,HARFORD TWP,State Senate,20,REP,LISA BAKER,407,364,42,1
+Susquehanna,HARMONY TWP,State Senate,20,REP,LISA BAKER,155,138,17,0
+Susquehanna,HERRICK TWP,State Senate,20,REP,LISA BAKER,228,203,25,0
+Susquehanna,HOP BOTTOM BORO,State Senate,20,REP,LISA BAKER,55,54,1,0
+Susquehanna,JACKSON TWP,State Senate,20,REP,LISA BAKER,311,283,28,0
+Susquehanna,JESSUP TWP,State Senate,20,REP,LISA BAKER,160,143,17,0
+Susquehanna,LANESBORO BORO,State Senate,20,REP,LISA BAKER,104,98,6,0
+Susquehanna,LATHROP TWP,State Senate,20,REP,LISA BAKER,212,193,19,0
+Susquehanna,LENOX TWP,State Senate,20,REP,LISA BAKER,491,435,56,0
+Susquehanna,LIBERTY TWP,State Senate,20,REP,LISA BAKER,296,275,21,0
+Susquehanna,LITTLE MDWS BORO,State Senate,20,REP,LISA BAKER,97,95,2,0
+Susquehanna,MIDDLETOWN TWP,State Senate,20,REP,LISA BAKER,105,96,9,0
+Susquehanna,MONTROSE BORO-1W,State Senate,20,REP,LISA BAKER,169,144,24,1
+Susquehanna,MONTROSE BORO-2W,State Senate,20,REP,LISA BAKER,139,126,13,0
+Susquehanna,NEW MILFORD BORO,State Senate,20,REP,LISA BAKER,195,158,35,2
+Susquehanna,NEW MILFORD TWP,State Senate,20,REP,LISA BAKER,588,536,51,1
+Susquehanna,OAKLAND BORO,State Senate,20,REP,LISA BAKER,114,105,9,0
+Susquehanna,OAKLAND TWP,State Senate,20,REP,LISA BAKER,101,93,8,0
+Susquehanna,RUSH TWP,State Senate,20,REP,LISA BAKER,287,259,27,1
+Susquehanna,SILVER LAKE TWP,State Senate,20,REP,LISA BAKER,493,444,49,0
+Susquehanna,SPRINGVILLE TWP,State Senate,20,REP,LISA BAKER,332,300,28,4
+Susquehanna,SUSQUEHANNA BORO,State Senate,20,REP,LISA BAKER,226,201,24,1
+Susquehanna,THOMPSON BORO,State Senate,20,REP,LISA BAKER,41,37,4,0
+Susquehanna,THOMPSON TWP,State Senate,20,REP,LISA BAKER,138,125,13,0
+Susquehanna,UNION DALE BORO,State Senate,20,REP,LISA BAKER,71,64,7,0
+Susquehanna,APOLACON TWP,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,ARARAT TWP,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,AUBURN TWP,State Senate,20,,Write-ins,8,8,0,0
+Susquehanna,BRIDGEWATER TWP,State Senate,20,,Write-ins,1,1,0,0
+Susquehanna,BROOKLYN TWP,State Senate,20,,Write-ins,1,0,1,0
+Susquehanna,CHOCONUT TWP,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,CLIFFORD TWP,State Senate,20,,Write-ins,1,1,0,0
+Susquehanna,DIMOCK TWP,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,FOREST CITY BORO,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,FOREST LAKE TWP,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,FRANKLIN TWP,State Senate,20,,Write-ins,2,2,0,0
+Susquehanna,FRIENDSVILLE BORO,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,GIBSON TWP,State Senate,20,,Write-ins,1,0,1,0
+Susquehanna,GREAT BEND BORO,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,GREAT BEND TWP,State Senate,20,,Write-ins,1,1,0,0
+Susquehanna,HALLSTEAD BORO,State Senate,20,,Write-ins,1,1,0,0
+Susquehanna,HARFORD TWP,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,HARMONY TWP,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,HERRICK TWP,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,HOP BOTTOM BORO,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,JACKSON TWP,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,JESSUP TWP,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,LANESBORO BORO,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,LATHROP TWP,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,LENOX TWP,State Senate,20,,Write-ins,2,2,0,0
+Susquehanna,LIBERTY TWP,State Senate,20,,Write-ins,1,1,0,0
+Susquehanna,LITTLE MDWS BORO,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,MIDDLETOWN TWP,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,MONTROSE BORO-1W,State Senate,20,,Write-ins,1,0,1,0
+Susquehanna,MONTROSE BORO-2W,State Senate,20,,Write-ins,1,1,0,0
+Susquehanna,NEW MILFORD BORO,State Senate,20,,Write-ins,2,1,1,0
+Susquehanna,NEW MILFORD TWP,State Senate,20,,Write-ins,2,2,0,0
+Susquehanna,OAKLAND BORO,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,OAKLAND TWP,State Senate,20,,Write-ins,2,2,0,0
+Susquehanna,RUSH TWP,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,SILVER LAKE TWP,State Senate,20,,Write-ins,1,1,0,0
+Susquehanna,SPRINGVILLE TWP,State Senate,20,,Write-ins,1,1,0,0
+Susquehanna,SUSQUEHANNA BORO,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,THOMPSON BORO,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,THOMPSON TWP,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,UNION DALE BORO,State Senate,20,,Write-ins,0,0,0,0
+Susquehanna,APOLACON TWP,State House,111,DEM,KYLE DEVLIN,60,38,22,0
+Susquehanna,ARARAT TWP,State House,111,DEM,KYLE DEVLIN,74,54,19,1
+Susquehanna,AUBURN TWP,State House,111,DEM,KYLE DEVLIN,156,101,55,0
+Susquehanna,BRIDGEWATER TWP,State House,111,DEM,KYLE DEVLIN,312,179,132,1
+Susquehanna,BROOKLYN TWP,State House,111,DEM,KYLE DEVLIN,78,51,27,0
+Susquehanna,CHOCONUT TWP,State House,111,DEM,KYLE DEVLIN,106,74,31,1
+Susquehanna,CLIFFORD TWP,State House,111,DEM,KYLE DEVLIN,305,194,108,3
+Susquehanna,DIMOCK TWP,State House,111,DEM,KYLE DEVLIN,127,74,52,1
+Susquehanna,FOREST CITY BORO,State House,111,DEM,KYLE DEVLIN,192,127,63,2
+Susquehanna,FOREST LAKE TWP,State House,111,DEM,KYLE DEVLIN,98,77,20,1
+Susquehanna,FRANKLIN TWP,State House,111,DEM,KYLE DEVLIN,96,68,28,0
+Susquehanna,FRIENDSVILLE BORO,State House,111,DEM,KYLE DEVLIN,7,6,1,0
+Susquehanna,GIBSON TWP,State House,111,DEM,KYLE DEVLIN,99,56,43,0
+Susquehanna,GREAT BEND BORO,State House,111,DEM,KYLE DEVLIN,71,51,18,2
+Susquehanna,GREAT BEND TWP,State House,111,DEM,KYLE DEVLIN,171,124,45,2
+Susquehanna,HALLSTEAD BORO,State House,111,DEM,KYLE DEVLIN,122,86,36,0
+Susquehanna,HARFORD TWP,State House,111,DEM,KYLE DEVLIN,139,86,51,2
+Susquehanna,HARMONY TWP,State House,111,DEM,KYLE DEVLIN,55,38,17,0
+Susquehanna,HERRICK TWP,State House,111,DEM,KYLE DEVLIN,167,106,61,0
+Susquehanna,HOP BOTTOM BORO,State House,111,DEM,KYLE DEVLIN,37,33,4,0
+Susquehanna,JACKSON TWP,State House,111,DEM,KYLE DEVLIN,76,32,43,1
+Susquehanna,JESSUP TWP,State House,111,DEM,KYLE DEVLIN,57,37,20,0
+Susquehanna,LANESBORO BORO,State House,111,DEM,KYLE DEVLIN,42,32,7,3
+Susquehanna,LATHROP TWP,State House,111,DEM,KYLE DEVLIN,94,75,19,0
+Susquehanna,LENOX TWP,State House,111,DEM,KYLE DEVLIN,209,132,77,0
+Susquehanna,LIBERTY TWP,State House,111,DEM,KYLE DEVLIN,133,100,33,0
+Susquehanna,LITTLE MDWS BORO,State House,111,DEM,KYLE DEVLIN,22,17,5,0
+Susquehanna,MIDDLETOWN TWP,State House,111,DEM,KYLE DEVLIN,26,15,11,0
+Susquehanna,MONTROSE BORO-1W,State House,111,DEM,KYLE DEVLIN,148,99,48,1
+Susquehanna,MONTROSE BORO-2W,State House,111,DEM,KYLE DEVLIN,95,75,20,0
+Susquehanna,NEW MILFORD BORO,State House,111,DEM,KYLE DEVLIN,79,57,20,2
+Susquehanna,NEW MILFORD TWP,State House,111,DEM,KYLE DEVLIN,155,99,56,0
+Susquehanna,OAKLAND BORO,State House,111,DEM,KYLE DEVLIN,46,31,15,0
+Susquehanna,OAKLAND TWP,State House,111,DEM,KYLE DEVLIN,57,33,23,1
+Susquehanna,RUSH TWP,State House,111,DEM,KYLE DEVLIN,97,77,20,0
+Susquehanna,SILVER LAKE TWP,State House,111,DEM,KYLE DEVLIN,279,207,72,0
+Susquehanna,SPRINGVILLE TWP,State House,111,DEM,KYLE DEVLIN,196,127,69,0
+Susquehanna,SUSQUEHANNA BORO,State House,111,DEM,KYLE DEVLIN,167,111,56,0
+Susquehanna,THOMPSON BORO,State House,111,DEM,KYLE DEVLIN,30,19,11,0
+Susquehanna,THOMPSON TWP,State House,111,DEM,KYLE DEVLIN,76,45,30,1
+Susquehanna,UNION DALE BORO,State House,111,DEM,KYLE DEVLIN,18,10,8,0
+Susquehanna,APOLACON TWP,State House,111,REP,JONATHAN FRITZ,127,116,11,0
+Susquehanna,ARARAT TWP,State House,111,REP,JONATHAN FRITZ,153,140,13,0
+Susquehanna,AUBURN TWP,State House,111,REP,JONATHAN FRITZ,522,460,61,1
+Susquehanna,BRIDGEWATER TWP,State House,111,REP,JONATHAN FRITZ,750,635,112,3
+Susquehanna,BROOKLYN TWP,State House,111,REP,JONATHAN FRITZ,245,208,37,0
+Susquehanna,CHOCONUT TWP,State House,111,REP,JONATHAN FRITZ,190,166,23,1
+Susquehanna,CLIFFORD TWP,State House,111,REP,JONATHAN FRITZ,631,564,62,5
+Susquehanna,DIMOCK TWP,State House,111,REP,JONATHAN FRITZ,347,305,42,0
+Susquehanna,FOREST CITY BORO,State House,111,REP,JONATHAN FRITZ,274,237,37,0
+Susquehanna,FOREST LAKE TWP,State House,111,REP,JONATHAN FRITZ,380,343,35,2
+Susquehanna,FRANKLIN TWP,State House,111,REP,JONATHAN FRITZ,295,249,45,1
+Susquehanna,FRIENDSVILLE BORO,State House,111,REP,JONATHAN FRITZ,30,23,7,0
+Susquehanna,GIBSON TWP,State House,111,REP,JONATHAN FRITZ,305,263,42,0
+Susquehanna,GREAT BEND BORO,State House,111,REP,JONATHAN FRITZ,121,109,12,0
+Susquehanna,GREAT BEND TWP,State House,111,REP,JONATHAN FRITZ,463,398,65,0
+Susquehanna,HALLSTEAD BORO,State House,111,REP,JONATHAN FRITZ,243,222,19,2
+Susquehanna,HARFORD TWP,State House,111,REP,JONATHAN FRITZ,411,367,44,0
+Susquehanna,HARMONY TWP,State House,111,REP,JONATHAN FRITZ,152,133,18,1
+Susquehanna,HERRICK TWP,State House,111,REP,JONATHAN FRITZ,233,205,28,0
+Susquehanna,HOP BOTTOM BORO,State House,111,REP,JONATHAN FRITZ,57,53,4,0
+Susquehanna,JACKSON TWP,State House,111,REP,JONATHAN FRITZ,318,289,29,0
+Susquehanna,JESSUP TWP,State House,111,REP,JONATHAN FRITZ,161,144,17,0
+Susquehanna,LANESBORO BORO,State House,111,REP,JONATHAN FRITZ,101,95,6,0
+Susquehanna,LATHROP TWP,State House,111,REP,JONATHAN FRITZ,203,184,19,0
+Susquehanna,LENOX TWP,State House,111,REP,JONATHAN FRITZ,505,448,57,0
+Susquehanna,LIBERTY TWP,State House,111,REP,JONATHAN FRITZ,297,276,20,1
+Susquehanna,LITTLE MDWS BORO,State House,111,REP,JONATHAN FRITZ,94,92,2,0
+Susquehanna,MIDDLETOWN TWP,State House,111,REP,JONATHAN FRITZ,110,101,9,0
+Susquehanna,MONTROSE BORO-1W,State House,111,REP,JONATHAN FRITZ,181,148,32,1
+Susquehanna,MONTROSE BORO-2W,State House,111,REP,JONATHAN FRITZ,141,127,14,0
+Susquehanna,NEW MILFORD BORO,State House,111,REP,JONATHAN FRITZ,201,162,37,2
+Susquehanna,NEW MILFORD TWP,State House,111,REP,JONATHAN FRITZ,605,545,59,1
+Susquehanna,OAKLAND BORO,State House,111,REP,JONATHAN FRITZ,125,115,10,0
+Susquehanna,OAKLAND TWP,State House,111,REP,JONATHAN FRITZ,104,96,8,0
+Susquehanna,RUSH TWP,State House,111,REP,JONATHAN FRITZ,281,254,27,0
+Susquehanna,SILVER LAKE TWP,State House,111,REP,JONATHAN FRITZ,511,453,58,0
+Susquehanna,SPRINGVILLE TWP,State House,111,REP,JONATHAN FRITZ,329,299,26,4
+Susquehanna,SUSQUEHANNA BORO,State House,111,REP,JONATHAN FRITZ,228,201,26,1
+Susquehanna,THOMPSON BORO,State House,111,REP,JONATHAN FRITZ,41,38,3,0
+Susquehanna,THOMPSON TWP,State House,111,REP,JONATHAN FRITZ,142,128,14,0
+Susquehanna,UNION DALE BORO,State House,111,REP,JONATHAN FRITZ,73,66,7,0
+Susquehanna,APOLACON TWP,State House,111,,Write-ins,0,0,0,0
+Susquehanna,ARARAT TWP,State House,111,,Write-ins,0,0,0,0
+Susquehanna,AUBURN TWP,State House,111,,Write-ins,1,1,0,0
+Susquehanna,BRIDGEWATER TWP,State House,111,,Write-ins,1,1,0,0
+Susquehanna,BROOKLYN TWP,State House,111,,Write-ins,1,0,1,0
+Susquehanna,CHOCONUT TWP,State House,111,,Write-ins,0,0,0,0
+Susquehanna,CLIFFORD TWP,State House,111,,Write-ins,1,1,0,0
+Susquehanna,DIMOCK TWP,State House,111,,Write-ins,0,0,0,0
+Susquehanna,FOREST CITY BORO,State House,111,,Write-ins,1,1,0,0
+Susquehanna,FOREST LAKE TWP,State House,111,,Write-ins,2,2,0,0
+Susquehanna,FRANKLIN TWP,State House,111,,Write-ins,0,0,0,0
+Susquehanna,FRIENDSVILLE BORO,State House,111,,Write-ins,0,0,0,0
+Susquehanna,GIBSON TWP,State House,111,,Write-ins,1,1,0,0
+Susquehanna,GREAT BEND BORO,State House,111,,Write-ins,0,0,0,0
+Susquehanna,GREAT BEND TWP,State House,111,,Write-ins,1,1,0,0
+Susquehanna,HALLSTEAD BORO,State House,111,,Write-ins,0,0,0,0
+Susquehanna,HARFORD TWP,State House,111,,Write-ins,1,1,0,0
+Susquehanna,HARMONY TWP,State House,111,,Write-ins,0,0,0,0
+Susquehanna,HERRICK TWP,State House,111,,Write-ins,0,0,0,0
+Susquehanna,HOP BOTTOM BORO,State House,111,,Write-ins,0,0,0,0
+Susquehanna,JACKSON TWP,State House,111,,Write-ins,1,1,0,0
+Susquehanna,JESSUP TWP,State House,111,,Write-ins,0,0,0,0
+Susquehanna,LANESBORO BORO,State House,111,,Write-ins,0,0,0,0
+Susquehanna,LATHROP TWP,State House,111,,Write-ins,1,0,1,0
+Susquehanna,LENOX TWP,State House,111,,Write-ins,0,0,0,0
+Susquehanna,LIBERTY TWP,State House,111,,Write-ins,0,0,0,0
+Susquehanna,LITTLE MDWS BORO,State House,111,,Write-ins,0,0,0,0
+Susquehanna,MIDDLETOWN TWP,State House,111,,Write-ins,0,0,0,0
+Susquehanna,MONTROSE BORO-1W,State House,111,,Write-ins,1,0,1,0
+Susquehanna,MONTROSE BORO-2W,State House,111,,Write-ins,1,1,0,0
+Susquehanna,NEW MILFORD BORO,State House,111,,Write-ins,0,0,0,0
+Susquehanna,NEW MILFORD TWP,State House,111,,Write-ins,3,3,0,0
+Susquehanna,OAKLAND BORO,State House,111,,Write-ins,0,0,0,0
+Susquehanna,OAKLAND TWP,State House,111,,Write-ins,1,1,0,0
+Susquehanna,RUSH TWP,State House,111,,Write-ins,1,1,0,0
+Susquehanna,SILVER LAKE TWP,State House,111,,Write-ins,2,2,0,0
+Susquehanna,SPRINGVILLE TWP,State House,111,,Write-ins,0,0,0,0
+Susquehanna,SUSQUEHANNA BORO,State House,111,,Write-ins,1,1,0,0
+Susquehanna,THOMPSON BORO,State House,111,,Write-ins,0,0,0,0
+Susquehanna,THOMPSON TWP,State House,111,,Write-ins,0,0,0,0
+Susquehanna,UNION DALE BORO,State House,111,,Write-ins,0,0,0,0

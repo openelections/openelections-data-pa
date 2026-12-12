@@ -40,7 +40,10 @@ GOV_FULL = {"SHAPIRO": "JOSH SHAPIRO", "GARRITY": "STACY GARRITY", "KRAWCHUK": "
 BANNER = re.compile(
     r"^(Summary Results Report|Precinct Summary Results Report|OFFICIAL RESULTS|UNOFFICIAL RESULTS|"
     r"General Election|2026 General|General 2026|General November|November 3,? 2026|Precinct Summary - |"
-    r"Report generated with|Page \d+|\d+ of \d+|Statistics|STATISTICS|Voter Turnout)",
+    r"Report generated with|Page \d+|\d+ of \d+|Statistics|STATISTICS|Voter Turnout|"
+    r"2026 OFFICIAL GENERAL ELECTION|2026 Federal General|.+ General Election 2026|November 3rd,? 2026|"
+    r"- 11/\d+/\d{4}|Last Updated:|"
+    r"General Election November|.+ GENERAL ELECTION)",
     re.I,
 )
 COLHDR = re.compile(r"^[A-Z/%\s\-]*$")  # no lowercase, no digits
@@ -152,6 +155,9 @@ def run(county: str, pdf: str):
             if head.startswith("Write-In:") or head.upper() == "NOT ASSIGNED":
                 i += 1
                 continue
+            if re.match(r"^[-.]|\d+/\d+/\d{4}\b|\bLast Updated\b", head):
+                i += 1
+                continue
             if head == "Write-In Totals":
                 add(office, district, "", "Write-ins", v)
             elif head in ("Overvotes", "Undervotes"):
@@ -165,7 +171,7 @@ def run(county: str, pdf: str):
                 else:
                     party, cand = "", head
                 if office == "Governor":
-                    cand = re.sub(r"\s*/\s*.*$|\s+and\s+.*$", "", cand, flags=re.I)
+                    cand = re.sub(r"\s*/\s*.*$|\s+and\s+.*$|,\s*Governor\s*$", "", cand, flags=re.I)
                     cand = GOV_FULL.get(cand.upper(), cand)
                 add(office, district, party, cand, v)
             i += 1

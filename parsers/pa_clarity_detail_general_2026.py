@@ -33,7 +33,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pa_electionware_general_2026 import statewide_handler  # noqa: E402
 
-TICKET = re.compile(r"\s*(//|/)\s*.*$|\s+and\s+.*$", re.I)
+TICKET = re.compile(r"\s*(//|/)\s*.*$|\s+and\s+.*$|\s+-\s+.*$", re.I)
+FULL_PARTY = {"DEMOCRATIC": "DEM", "REPUBLICAN": "REP", "LIBERTARIAN": "LIB",
+              "GREEN": "GRN", "CONSTITUTION": "CST"}
 
 
 def office_of(text: str):
@@ -78,6 +80,8 @@ def main():
         has_total = any(re.match(r"write-in \(total\)", ch.get("text", ""), re.I) for ch in c.findall("Choice"))
         for ch in c.findall("Choice"):
             party = ch.get("party")
+            if party:
+                party = FULL_PARTY.get(party.upper(), party)
             text = ch.get("text").strip()
             real = party not in (None, "", "NON")
             per = {}  # precinct -> dict
@@ -96,8 +100,11 @@ def main():
                         w[k] += d[k]
                 continue
             cand = re.sub(r"^(DEM|REP|LIB|IND|GRN|NON)\s+", "", text)
+            cand = re.sub(r"^\(\d+\)\s+", "", cand)  # ticket line number
             if off == "Governor":
                 cand = TICKET.sub("", cand)
+                # Delaware prints the Lt. Gov half with no separator
+                cand = re.sub(r"\s+(AUSTIN DAVIS|JASON RICHEY|JOHN THOMAS)\s*$", "", cand, flags=re.I)
             if text.upper() in ("YES", "NO"):
                 cand = text.capitalize()
                 party = ""

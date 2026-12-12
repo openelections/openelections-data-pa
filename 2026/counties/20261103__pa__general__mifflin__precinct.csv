@@ -1,0 +1,618 @@
+county,precinct,office,district,party,candidate,votes,election_day,mail,provisional
+Mifflin,Armagh Township-East,Registered Voters,,,,0,,,
+Mifflin,Armagh Township-East,Ballots Cast,,,,402,355,46,1
+Mifflin,Armagh Township-East,Ballots Cast Blank,,,,1,1,0,0
+Mifflin,Armagh Township-East,Governor,,DEM,JOSH SHAPIRO,82,57,24,1
+Mifflin,Armagh Township-East,Governor,,REP,STACY GARRITY,309,289,20,0
+Mifflin,Armagh Township-East,Governor,,LIB,KEN KRAWCHUK,6,4,2,0
+Mifflin,Armagh Township-East,Governor,,,Write-ins,0,0,0,0
+Mifflin,Armagh Township-East,Governor,,,Overvotes,2,2,0,0
+Mifflin,Armagh Township-East,Governor,,,Undervotes,3,3,0,0
+Mifflin,Armagh Township-East,U.S. House,13,DEM,BETH FARNHAM,69,45,23,1
+Mifflin,Armagh Township-East,U.S. House,13,REP,JOHN JOYCE,328,305,23,0
+Mifflin,Armagh Township-East,U.S. House,13,,Write-ins,2,2,0,0
+Mifflin,Armagh Township-East,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Armagh Township-East,U.S. House,13,,Undervotes,3,3,0,0
+Mifflin,Armagh Township-East,State Senate,30,DEM,SEAN STEEG,65,42,22,1
+Mifflin,Armagh Township-East,State Senate,30,REP,JUDY WARD,335,311,24,0
+Mifflin,Armagh Township-East,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Armagh Township-East,State Senate,30,,Overvotes,0,0,0,0
+Mifflin,Armagh Township-East,State Senate,30,,Undervotes,2,2,0,0
+Mifflin,Armagh Township-East,State House,171,DEM,JOHN ZANGARI,62,39,22,1
+Mifflin,Armagh Township-East,State House,171,REP,KERRY A BENNINGHOFF,335,311,24,0
+Mifflin,Armagh Township-East,State House,171,,Write-ins,1,1,0,0
+Mifflin,Armagh Township-East,State House,171,,Overvotes,0,0,0,0
+Mifflin,Armagh Township-East,State House,171,,Undervotes,4,4,0,0
+Mifflin,Armagh Township-West,Registered Voters,,,,0,,,
+Mifflin,Armagh Township-West,Ballots Cast,,,,850,744,101,5
+Mifflin,Armagh Township-West,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Armagh Township-West,Governor,,DEM,JOSH SHAPIRO,249,183,63,3
+Mifflin,Armagh Township-West,Governor,,REP,STACY GARRITY,575,540,33,2
+Mifflin,Armagh Township-West,Governor,,LIB,KEN KRAWCHUK,19,15,4,0
+Mifflin,Armagh Township-West,Governor,,,Write-ins,3,3,0,0
+Mifflin,Armagh Township-West,Governor,,,Overvotes,1,1,0,0
+Mifflin,Armagh Township-West,Governor,,,Undervotes,3,2,1,0
+Mifflin,Armagh Township-West,U.S. House,13,DEM,BETH FARNHAM,219,156,60,3
+Mifflin,Armagh Township-West,U.S. House,13,REP,JOHN JOYCE,625,582,41,2
+Mifflin,Armagh Township-West,U.S. House,13,,Write-ins,1,1,0,0
+Mifflin,Armagh Township-West,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Armagh Township-West,U.S. House,13,,Undervotes,5,5,0,0
+Mifflin,Armagh Township-West,State Senate,30,DEM,SEAN STEEG,204,146,55,3
+Mifflin,Armagh Township-West,State Senate,30,REP,JUDY WARD,640,594,44,2
+Mifflin,Armagh Township-West,State Senate,30,,Write-ins,1,1,0,0
+Mifflin,Armagh Township-West,State Senate,30,,Overvotes,2,0,2,0
+Mifflin,Armagh Township-West,State Senate,30,,Undervotes,3,3,0,0
+Mifflin,Armagh Township-West,State House,171,DEM,JOHN ZANGARI,191,142,46,3
+Mifflin,Armagh Township-West,State House,171,REP,KERRY A BENNINGHOFF,655,598,55,2
+Mifflin,Armagh Township-West,State House,171,,Write-ins,0,0,0,0
+Mifflin,Armagh Township-West,State House,171,,Overvotes,0,0,0,0
+Mifflin,Armagh Township-West,State House,171,,Undervotes,4,4,0,0
+Mifflin,Bratton Township,Registered Voters,,,,0,,,
+Mifflin,Bratton Township,Ballots Cast,,,,422,395,27,0
+Mifflin,Bratton Township,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Bratton Township,Governor,,DEM,JOSH SHAPIRO,75,62,13,0
+Mifflin,Bratton Township,Governor,,REP,STACY GARRITY,327,317,10,0
+Mifflin,Bratton Township,Governor,,LIB,KEN KRAWCHUK,14,11,3,0
+Mifflin,Bratton Township,Governor,,,Write-ins,3,2,1,0
+Mifflin,Bratton Township,Governor,,,Overvotes,2,2,0,0
+Mifflin,Bratton Township,Governor,,,Undervotes,1,1,0,0
+Mifflin,Bratton Township,U.S. House,13,DEM,BETH FARNHAM,54,43,11,0
+Mifflin,Bratton Township,U.S. House,13,REP,JOHN JOYCE,365,349,16,0
+Mifflin,Bratton Township,U.S. House,13,,Write-ins,1,1,0,0
+Mifflin,Bratton Township,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Bratton Township,U.S. House,13,,Undervotes,2,2,0,0
+Mifflin,Bratton Township,State Senate,30,DEM,SEAN STEEG,50,38,12,0
+Mifflin,Bratton Township,State Senate,30,REP,JUDY WARD,368,353,15,0
+Mifflin,Bratton Township,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Bratton Township,State Senate,30,,Overvotes,0,0,0,0
+Mifflin,Bratton Township,State Senate,30,,Undervotes,4,4,0,0
+Mifflin,Bratton Township,State House,171,DEM,JOHN ZANGARI,53,42,11,0
+Mifflin,Bratton Township,State House,171,REP,KERRY A BENNINGHOFF,368,352,16,0
+Mifflin,Bratton Township,State House,171,,Write-ins,0,0,0,0
+Mifflin,Bratton Township,State House,171,,Overvotes,0,0,0,0
+Mifflin,Bratton Township,State House,171,,Undervotes,1,1,0,0
+Mifflin,Brown Township-Big Valley/Reedsville,Registered Voters,,,,0,,,
+Mifflin,Brown Township-Big Valley/Reedsville,Ballots Cast,,,,828,682,145,1
+Mifflin,Brown Township-Big Valley/Reedsville,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Brown Township-Big Valley/Reedsville,Governor,,DEM,JOSH SHAPIRO,296,199,96,1
+Mifflin,Brown Township-Big Valley/Reedsville,Governor,,REP,STACY GARRITY,508,464,44,0
+Mifflin,Brown Township-Big Valley/Reedsville,Governor,,LIB,KEN KRAWCHUK,13,9,4,0
+Mifflin,Brown Township-Big Valley/Reedsville,Governor,,,Write-ins,3,2,1,0
+Mifflin,Brown Township-Big Valley/Reedsville,Governor,,,Overvotes,6,6,0,0
+Mifflin,Brown Township-Big Valley/Reedsville,Governor,,,Undervotes,2,2,0,0
+Mifflin,Brown Township-Big Valley/Reedsville,U.S. House,13,DEM,BETH FARNHAM,236,155,81,0
+Mifflin,Brown Township-Big Valley/Reedsville,U.S. House,13,REP,JOHN JOYCE,583,520,63,0
+Mifflin,Brown Township-Big Valley/Reedsville,U.S. House,13,,Write-ins,1,1,0,0
+Mifflin,Brown Township-Big Valley/Reedsville,U.S. House,13,,Overvotes,1,1,0,0
+Mifflin,Brown Township-Big Valley/Reedsville,U.S. House,13,,Undervotes,7,5,1,1
+Mifflin,Brown Township-Big Valley/Reedsville,State Senate,30,DEM,SEAN STEEG,220,145,75,0
+Mifflin,Brown Township-Big Valley/Reedsville,State Senate,30,REP,JUDY WARD,599,531,68,0
+Mifflin,Brown Township-Big Valley/Reedsville,State Senate,30,,Write-ins,1,1,0,0
+Mifflin,Brown Township-Big Valley/Reedsville,State Senate,30,,Overvotes,1,1,0,0
+Mifflin,Brown Township-Big Valley/Reedsville,State Senate,30,,Undervotes,7,4,2,1
+Mifflin,Brown Township-Big Valley/Reedsville,State House,171,DEM,JOHN ZANGARI,202,134,68,0
+Mifflin,Brown Township-Big Valley/Reedsville,State House,171,REP,KERRY A BENNINGHOFF,623,545,77,1
+Mifflin,Brown Township-Big Valley/Reedsville,State House,171,,Write-ins,1,1,0,0
+Mifflin,Brown Township-Big Valley/Reedsville,State House,171,,Overvotes,1,1,0,0
+Mifflin,Brown Township-Big Valley/Reedsville,State House,171,,Undervotes,1,1,0,0
+Mifflin,Brown Township-Church Hill,Registered Voters,,,,0,,,
+Mifflin,Brown Township-Church Hill,Ballots Cast,,,,723,567,155,1
+Mifflin,Brown Township-Church Hill,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Brown Township-Church Hill,Governor,,DEM,JOSH SHAPIRO,307,185,122,0
+Mifflin,Brown Township-Church Hill,Governor,,REP,STACY GARRITY,400,370,29,1
+Mifflin,Brown Township-Church Hill,Governor,,LIB,KEN KRAWCHUK,10,8,2,0
+Mifflin,Brown Township-Church Hill,Governor,,,Write-ins,3,2,1,0
+Mifflin,Brown Township-Church Hill,Governor,,,Overvotes,1,1,0,0
+Mifflin,Brown Township-Church Hill,Governor,,,Undervotes,2,1,1,0
+Mifflin,Brown Township-Church Hill,U.S. House,13,DEM,BETH FARNHAM,236,131,105,0
+Mifflin,Brown Township-Church Hill,U.S. House,13,REP,JOHN JOYCE,480,429,50,1
+Mifflin,Brown Township-Church Hill,U.S. House,13,,Write-ins,0,0,0,0
+Mifflin,Brown Township-Church Hill,U.S. House,13,,Overvotes,1,1,0,0
+Mifflin,Brown Township-Church Hill,U.S. House,13,,Undervotes,6,6,0,0
+Mifflin,Brown Township-Church Hill,State Senate,30,DEM,SEAN STEEG,237,135,102,0
+Mifflin,Brown Township-Church Hill,State Senate,30,REP,JUDY WARD,476,425,50,1
+Mifflin,Brown Township-Church Hill,State Senate,30,,Write-ins,2,1,1,0
+Mifflin,Brown Township-Church Hill,State Senate,30,,Overvotes,1,0,1,0
+Mifflin,Brown Township-Church Hill,State Senate,30,,Undervotes,7,6,1,0
+Mifflin,Brown Township-Church Hill,State House,171,DEM,JOHN ZANGARI,215,118,97,0
+Mifflin,Brown Township-Church Hill,State House,171,REP,KERRY A BENNINGHOFF,504,445,58,1
+Mifflin,Brown Township-Church Hill,State House,171,,Write-ins,2,2,0,0
+Mifflin,Brown Township-Church Hill,State House,171,,Overvotes,0,0,0,0
+Mifflin,Brown Township-Church Hill,State House,171,,Undervotes,2,2,0,0
+Mifflin,Burnham Borough,Registered Voters,,,,0,,,
+Mifflin,Burnham Borough,Ballots Cast,,,,636,547,87,2
+Mifflin,Burnham Borough,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Burnham Borough,Governor,,DEM,JOSH SHAPIRO,237,173,63,1
+Mifflin,Burnham Borough,Governor,,REP,STACY GARRITY,379,357,21,1
+Mifflin,Burnham Borough,Governor,,LIB,KEN KRAWCHUK,14,13,1,0
+Mifflin,Burnham Borough,Governor,,,Write-ins,1,1,0,0
+Mifflin,Burnham Borough,Governor,,,Overvotes,3,1,2,0
+Mifflin,Burnham Borough,Governor,,,Undervotes,2,2,0,0
+Mifflin,Burnham Borough,U.S. House,13,DEM,BETH FARNHAM,189,133,55,1
+Mifflin,Burnham Borough,U.S. House,13,REP,JOHN JOYCE,442,410,31,1
+Mifflin,Burnham Borough,U.S. House,13,,Write-ins,0,0,0,0
+Mifflin,Burnham Borough,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Burnham Borough,U.S. House,13,,Undervotes,5,4,1,0
+Mifflin,Burnham Borough,State Senate,30,DEM,SEAN STEEG,186,131,54,1
+Mifflin,Burnham Borough,State Senate,30,REP,JUDY WARD,445,412,32,1
+Mifflin,Burnham Borough,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Burnham Borough,State Senate,30,,Overvotes,1,1,0,0
+Mifflin,Burnham Borough,State Senate,30,,Undervotes,4,3,1,0
+Mifflin,Burnham Borough,State House,85,REP,DAVID ROWE,504,464,40,0
+Mifflin,Burnham Borough,State House,85,,Write-ins,27,20,7,0
+Mifflin,Burnham Borough,State House,85,,Overvotes,0,0,0,0
+Mifflin,Burnham Borough,State House,85,,Undervotes,105,63,40,2
+Mifflin,Decatur Township-East,Registered Voters,,,,0,,,
+Mifflin,Decatur Township-East,Ballots Cast,,,,452,402,50,0
+Mifflin,Decatur Township-East,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Decatur Township-East,Governor,,DEM,JOSH SHAPIRO,103,76,27,0
+Mifflin,Decatur Township-East,Governor,,REP,STACY GARRITY,341,319,22,0
+Mifflin,Decatur Township-East,Governor,,LIB,KEN KRAWCHUK,4,4,0,0
+Mifflin,Decatur Township-East,Governor,,,Write-ins,0,0,0,0
+Mifflin,Decatur Township-East,Governor,,,Overvotes,3,2,1,0
+Mifflin,Decatur Township-East,Governor,,,Undervotes,1,1,0,0
+Mifflin,Decatur Township-East,U.S. House,13,DEM,BETH FARNHAM,83,60,23,0
+Mifflin,Decatur Township-East,U.S. House,13,REP,JOHN JOYCE,369,342,27,0
+Mifflin,Decatur Township-East,U.S. House,13,,Write-ins,0,0,0,0
+Mifflin,Decatur Township-East,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Decatur Township-East,U.S. House,13,,Undervotes,0,0,0,0
+Mifflin,Decatur Township-East,State Senate,30,DEM,SEAN STEEG,80,58,22,0
+Mifflin,Decatur Township-East,State Senate,30,REP,JUDY WARD,369,343,26,0
+Mifflin,Decatur Township-East,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Decatur Township-East,State Senate,30,,Overvotes,0,0,0,0
+Mifflin,Decatur Township-East,State Senate,30,,Undervotes,3,1,2,0
+Mifflin,Decatur Township-East,State House,85,REP,DAVID ROWE,396,363,33,0
+Mifflin,Decatur Township-East,State House,85,,Write-ins,8,5,3,0
+Mifflin,Decatur Township-East,State House,85,,Overvotes,0,0,0,0
+Mifflin,Decatur Township-East,State House,85,,Undervotes,48,34,14,0
+Mifflin,Decatur Township-West,Registered Voters,,,,0,,,
+Mifflin,Decatur Township-West,Ballots Cast,,,,582,501,78,3
+Mifflin,Decatur Township-West,Ballots Cast Blank,,,,1,1,0,0
+Mifflin,Decatur Township-West,Governor,,DEM,JOSH SHAPIRO,137,89,48,0
+Mifflin,Decatur Township-West,Governor,,REP,STACY GARRITY,436,404,29,3
+Mifflin,Decatur Township-West,Governor,,LIB,KEN KRAWCHUK,7,6,1,0
+Mifflin,Decatur Township-West,Governor,,,Write-ins,1,1,0,0
+Mifflin,Decatur Township-West,Governor,,,Overvotes,0,0,0,0
+Mifflin,Decatur Township-West,Governor,,,Undervotes,1,1,0,0
+Mifflin,Decatur Township-West,U.S. House,13,DEM,BETH FARNHAM,106,65,41,0
+Mifflin,Decatur Township-West,U.S. House,13,REP,JOHN JOYCE,474,434,37,3
+Mifflin,Decatur Township-West,U.S. House,13,,Write-ins,1,1,0,0
+Mifflin,Decatur Township-West,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Decatur Township-West,U.S. House,13,,Undervotes,1,1,0,0
+Mifflin,Decatur Township-West,State Senate,30,DEM,SEAN STEEG,102,64,38,0
+Mifflin,Decatur Township-West,State Senate,30,REP,JUDY WARD,478,435,40,3
+Mifflin,Decatur Township-West,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Decatur Township-West,State Senate,30,,Overvotes,0,0,0,0
+Mifflin,Decatur Township-West,State Senate,30,,Undervotes,2,2,0,0
+Mifflin,Decatur Township-West,State House,85,REP,DAVID ROWE,508,457,48,3
+Mifflin,Decatur Township-West,State House,85,,Write-ins,15,11,4,0
+Mifflin,Decatur Township-West,State House,85,,Overvotes,0,0,0,0
+Mifflin,Decatur Township-West,State House,85,,Undervotes,59,33,26,0
+Mifflin,Derry Township-East,Registered Voters,,,,0,,,
+Mifflin,Derry Township-East,Ballots Cast,,,,862,639,221,2
+Mifflin,Derry Township-East,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Derry Township-East,Governor,,DEM,JOSH SHAPIRO,313,171,142,0
+Mifflin,Derry Township-East,Governor,,REP,STACY GARRITY,530,453,75,2
+Mifflin,Derry Township-East,Governor,,LIB,KEN KRAWCHUK,11,9,2,0
+Mifflin,Derry Township-East,Governor,,,Write-ins,1,1,0,0
+Mifflin,Derry Township-East,Governor,,,Overvotes,3,2,1,0
+Mifflin,Derry Township-East,Governor,,,Undervotes,4,3,1,0
+Mifflin,Derry Township-East,U.S. House,13,DEM,BETH FARNHAM,254,136,118,0
+Mifflin,Derry Township-East,U.S. House,13,REP,JOHN JOYCE,606,501,103,2
+Mifflin,Derry Township-East,U.S. House,13,,Write-ins,1,1,0,0
+Mifflin,Derry Township-East,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Derry Township-East,U.S. House,13,,Undervotes,1,1,0,0
+Mifflin,Derry Township-East,State Senate,30,DEM,SEAN STEEG,240,132,108,0
+Mifflin,Derry Township-East,State Senate,30,REP,JUDY WARD,617,505,110,2
+Mifflin,Derry Township-East,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Derry Township-East,State Senate,30,,Overvotes,0,0,0,0
+Mifflin,Derry Township-East,State Senate,30,,Undervotes,5,2,3,0
+Mifflin,Derry Township-East,State House,85,REP,DAVID ROWE,686,542,142,2
+Mifflin,Derry Township-East,State House,85,,Write-ins,27,13,14,0
+Mifflin,Derry Township-East,State House,85,,Overvotes,1,1,0,0
+Mifflin,Derry Township-East,State House,85,,Undervotes,148,83,65,0
+Mifflin,Derry Township-North,Registered Voters,,,,0,,,
+Mifflin,Derry Township-North,Ballots Cast,,,,651,511,138,2
+Mifflin,Derry Township-North,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Derry Township-North,Governor,,DEM,JOSH SHAPIRO,194,121,72,1
+Mifflin,Derry Township-North,Governor,,REP,STACY GARRITY,431,368,62,1
+Mifflin,Derry Township-North,Governor,,LIB,KEN KRAWCHUK,18,14,4,0
+Mifflin,Derry Township-North,Governor,,,Write-ins,0,0,0,0
+Mifflin,Derry Township-North,Governor,,,Overvotes,2,2,0,0
+Mifflin,Derry Township-North,Governor,,,Undervotes,6,6,0,0
+Mifflin,Derry Township-North,U.S. House,13,DEM,BETH FARNHAM,150,89,60,1
+Mifflin,Derry Township-North,U.S. House,13,REP,JOHN JOYCE,496,421,74,1
+Mifflin,Derry Township-North,U.S. House,13,,Write-ins,1,1,0,0
+Mifflin,Derry Township-North,U.S. House,13,,Overvotes,1,0,1,0
+Mifflin,Derry Township-North,U.S. House,13,,Undervotes,3,0,3,0
+Mifflin,Derry Township-North,State Senate,30,DEM,SEAN STEEG,149,86,62,1
+Mifflin,Derry Township-North,State Senate,30,REP,JUDY WARD,499,423,75,1
+Mifflin,Derry Township-North,State Senate,30,,Write-ins,1,1,0,0
+Mifflin,Derry Township-North,State Senate,30,,Overvotes,0,0,0,0
+Mifflin,Derry Township-North,State Senate,30,,Undervotes,2,1,1,0
+Mifflin,Derry Township-North,State House,85,REP,DAVID ROWE,540,450,88,2
+Mifflin,Derry Township-North,State House,85,,Write-ins,21,13,8,0
+Mifflin,Derry Township-North,State House,85,,Overvotes,0,0,0,0
+Mifflin,Derry Township-North,State House,85,,Undervotes,90,48,42,0
+Mifflin,Derry Township-South,Registered Voters,,,,0,,,
+Mifflin,Derry Township-South,Ballots Cast,,,,764,602,161,1
+Mifflin,Derry Township-South,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Derry Township-South,Governor,,DEM,JOSH SHAPIRO,292,191,100,1
+Mifflin,Derry Township-South,Governor,,REP,STACY GARRITY,454,394,60,0
+Mifflin,Derry Township-South,Governor,,LIB,KEN KRAWCHUK,17,16,1,0
+Mifflin,Derry Township-South,Governor,,,Write-ins,0,0,0,0
+Mifflin,Derry Township-South,Governor,,,Overvotes,0,0,0,0
+Mifflin,Derry Township-South,Governor,,,Undervotes,1,1,0,0
+Mifflin,Derry Township-South,U.S. House,13,DEM,BETH FARNHAM,255,159,95,1
+Mifflin,Derry Township-South,U.S. House,13,REP,JOHN JOYCE,504,439,65,0
+Mifflin,Derry Township-South,U.S. House,13,,Write-ins,0,0,0,0
+Mifflin,Derry Township-South,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Derry Township-South,U.S. House,13,,Undervotes,5,4,1,0
+Mifflin,Derry Township-South,State Senate,30,DEM,SEAN STEEG,235,153,81,1
+Mifflin,Derry Township-South,State Senate,30,REP,JUDY WARD,523,446,77,0
+Mifflin,Derry Township-South,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Derry Township-South,State Senate,30,,Overvotes,1,0,1,0
+Mifflin,Derry Township-South,State Senate,30,,Undervotes,5,3,2,0
+Mifflin,Derry Township-South,State House,85,REP,DAVID ROWE,579,483,96,0
+Mifflin,Derry Township-South,State House,85,,Write-ins,21,19,2,0
+Mifflin,Derry Township-South,State House,85,,Overvotes,0,0,0,0
+Mifflin,Derry Township-South,State House,85,,Undervotes,164,100,63,1
+Mifflin,Derry Township-West,Registered Voters,,,,0,,,
+Mifflin,Derry Township-West,Ballots Cast,,,,478,413,65,0
+Mifflin,Derry Township-West,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Derry Township-West,Governor,,DEM,JOSH SHAPIRO,165,120,45,0
+Mifflin,Derry Township-West,Governor,,REP,STACY GARRITY,295,276,19,0
+Mifflin,Derry Township-West,Governor,,LIB,KEN KRAWCHUK,12,11,1,0
+Mifflin,Derry Township-West,Governor,,,Write-ins,3,3,0,0
+Mifflin,Derry Township-West,Governor,,,Overvotes,3,3,0,0
+Mifflin,Derry Township-West,Governor,,,Undervotes,0,0,0,0
+Mifflin,Derry Township-West,U.S. House,13,DEM,BETH FARNHAM,138,97,41,0
+Mifflin,Derry Township-West,U.S. House,13,REP,JOHN JOYCE,338,314,24,0
+Mifflin,Derry Township-West,U.S. House,13,,Write-ins,1,1,0,0
+Mifflin,Derry Township-West,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Derry Township-West,U.S. House,13,,Undervotes,1,1,0,0
+Mifflin,Derry Township-West,State Senate,30,DEM,SEAN STEEG,134,93,41,0
+Mifflin,Derry Township-West,State Senate,30,REP,JUDY WARD,340,317,23,0
+Mifflin,Derry Township-West,State Senate,30,,Write-ins,1,1,0,0
+Mifflin,Derry Township-West,State Senate,30,,Overvotes,0,0,0,0
+Mifflin,Derry Township-West,State Senate,30,,Undervotes,3,2,1,0
+Mifflin,Derry Township-West,State House,85,REP,DAVID ROWE,391,360,31,0
+Mifflin,Derry Township-West,State House,85,,Write-ins,14,10,4,0
+Mifflin,Derry Township-West,State House,85,,Overvotes,0,0,0,0
+Mifflin,Derry Township-West,State House,85,,Undervotes,73,43,30,0
+Mifflin,Granville Township-East,Registered Voters,,,,0,,,
+Mifflin,Granville Township-East,Ballots Cast,,,,528,453,75,0
+Mifflin,Granville Township-East,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Granville Township-East,Governor,,DEM,JOSH SHAPIRO,152,106,46,0
+Mifflin,Granville Township-East,Governor,,REP,STACY GARRITY,341,316,25,0
+Mifflin,Granville Township-East,Governor,,LIB,KEN KRAWCHUK,15,13,2,0
+Mifflin,Granville Township-East,Governor,,,Write-ins,12,11,1,0
+Mifflin,Granville Township-East,Governor,,,Overvotes,3,2,1,0
+Mifflin,Granville Township-East,Governor,,,Undervotes,5,5,0,0
+Mifflin,Granville Township-East,U.S. House,13,DEM,BETH FARNHAM,133,90,43,0
+Mifflin,Granville Township-East,U.S. House,13,REP,JOHN JOYCE,390,359,31,0
+Mifflin,Granville Township-East,U.S. House,13,,Write-ins,3,3,0,0
+Mifflin,Granville Township-East,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Granville Township-East,U.S. House,13,,Undervotes,2,1,1,0
+Mifflin,Granville Township-East,State Senate,30,DEM,SEAN STEEG,126,85,41,0
+Mifflin,Granville Township-East,State Senate,30,REP,JUDY WARD,398,365,33,0
+Mifflin,Granville Township-East,State Senate,30,,Write-ins,1,1,0,0
+Mifflin,Granville Township-East,State Senate,30,,Overvotes,0,0,0,0
+Mifflin,Granville Township-East,State Senate,30,,Undervotes,3,2,1,0
+Mifflin,Granville Township-East,State House,171,DEM,JOHN ZANGARI,145,106,39,0
+Mifflin,Granville Township-East,State House,171,REP,KERRY A BENNINGHOFF,377,342,35,0
+Mifflin,Granville Township-East,State House,171,,Write-ins,3,3,0,0
+Mifflin,Granville Township-East,State House,171,,Overvotes,0,0,0,0
+Mifflin,Granville Township-East,State House,171,,Undervotes,3,2,1,0
+Mifflin,Granville Township-West,Registered Voters,,,,0,,,
+Mifflin,Granville Township-West,Ballots Cast,,,,1143,932,203,8
+Mifflin,Granville Township-West,Ballots Cast Blank,,,,1,1,0,0
+Mifflin,Granville Township-West,Governor,,DEM,JOSH SHAPIRO,353,222,126,5
+Mifflin,Granville Township-West,Governor,,REP,STACY GARRITY,750,677,70,3
+Mifflin,Granville Township-West,Governor,,LIB,KEN KRAWCHUK,21,17,4,0
+Mifflin,Granville Township-West,Governor,,,Write-ins,13,11,2,0
+Mifflin,Granville Township-West,Governor,,,Overvotes,1,1,0,0
+Mifflin,Granville Township-West,Governor,,,Undervotes,5,4,1,0
+Mifflin,Granville Township-West,U.S. House,13,DEM,BETH FARNHAM,291,176,111,4
+Mifflin,Granville Township-West,U.S. House,13,REP,JOHN JOYCE,843,751,88,4
+Mifflin,Granville Township-West,U.S. House,13,,Write-ins,2,1,1,0
+Mifflin,Granville Township-West,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Granville Township-West,U.S. House,13,,Undervotes,7,4,3,0
+Mifflin,Granville Township-West,State Senate,30,DEM,SEAN STEEG,280,168,107,5
+Mifflin,Granville Township-West,State Senate,30,REP,JUDY WARD,850,758,89,3
+Mifflin,Granville Township-West,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Granville Township-West,State Senate,30,,Overvotes,3,0,3,0
+Mifflin,Granville Township-West,State Senate,30,,Undervotes,10,6,4,0
+Mifflin,Granville Township-West,State House,171,DEM,JOHN ZANGARI,307,197,105,5
+Mifflin,Granville Township-West,State House,171,REP,KERRY A BENNINGHOFF,823,725,97,1
+Mifflin,Granville Township-West,State House,171,,Write-ins,1,1,0,0
+Mifflin,Granville Township-West,State House,171,,Overvotes,1,1,0,0
+Mifflin,Granville Township-West,State House,171,,Undervotes,11,8,1,2
+Mifflin,Juniata Terrace Borough,Registered Voters,,,,0,,,
+Mifflin,Juniata Terrace Borough,Ballots Cast,,,,130,108,21,1
+Mifflin,Juniata Terrace Borough,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Juniata Terrace Borough,Governor,,DEM,JOSH SHAPIRO,62,48,13,1
+Mifflin,Juniata Terrace Borough,Governor,,REP,STACY GARRITY,63,56,7,0
+Mifflin,Juniata Terrace Borough,Governor,,LIB,KEN KRAWCHUK,3,2,1,0
+Mifflin,Juniata Terrace Borough,Governor,,,Write-ins,1,1,0,0
+Mifflin,Juniata Terrace Borough,Governor,,,Overvotes,0,0,0,0
+Mifflin,Juniata Terrace Borough,Governor,,,Undervotes,1,1,0,0
+Mifflin,Juniata Terrace Borough,U.S. House,13,DEM,BETH FARNHAM,50,38,11,1
+Mifflin,Juniata Terrace Borough,U.S. House,13,REP,JOHN JOYCE,78,68,10,0
+Mifflin,Juniata Terrace Borough,U.S. House,13,,Write-ins,0,0,0,0
+Mifflin,Juniata Terrace Borough,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Juniata Terrace Borough,U.S. House,13,,Undervotes,2,2,0,0
+Mifflin,Juniata Terrace Borough,State Senate,30,DEM,SEAN STEEG,50,38,11,1
+Mifflin,Juniata Terrace Borough,State Senate,30,REP,JUDY WARD,79,69,10,0
+Mifflin,Juniata Terrace Borough,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Juniata Terrace Borough,State Senate,30,,Overvotes,0,0,0,0
+Mifflin,Juniata Terrace Borough,State Senate,30,,Undervotes,1,1,0,0
+Mifflin,Juniata Terrace Borough,State House,171,DEM,JOHN ZANGARI,51,39,11,1
+Mifflin,Juniata Terrace Borough,State House,171,REP,KERRY A BENNINGHOFF,78,68,10,0
+Mifflin,Juniata Terrace Borough,State House,171,,Write-ins,0,0,0,0
+Mifflin,Juniata Terrace Borough,State House,171,,Overvotes,0,0,0,0
+Mifflin,Juniata Terrace Borough,State House,171,,Undervotes,1,1,0,0
+Mifflin,Kistler Borough,Registered Voters,,,,0,,,
+Mifflin,Kistler Borough,Ballots Cast,,,,82,73,8,1
+Mifflin,Kistler Borough,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Kistler Borough,Governor,,DEM,JOSH SHAPIRO,20,15,4,1
+Mifflin,Kistler Borough,Governor,,REP,STACY GARRITY,60,56,4,0
+Mifflin,Kistler Borough,Governor,,LIB,KEN KRAWCHUK,2,2,0,0
+Mifflin,Kistler Borough,Governor,,,Write-ins,0,0,0,0
+Mifflin,Kistler Borough,Governor,,,Overvotes,0,0,0,0
+Mifflin,Kistler Borough,Governor,,,Undervotes,0,0,0,0
+Mifflin,Kistler Borough,U.S. House,13,DEM,BETH FARNHAM,20,15,4,1
+Mifflin,Kistler Borough,U.S. House,13,REP,JOHN JOYCE,60,56,4,0
+Mifflin,Kistler Borough,U.S. House,13,,Write-ins,1,1,0,0
+Mifflin,Kistler Borough,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Kistler Borough,U.S. House,13,,Undervotes,1,1,0,0
+Mifflin,Kistler Borough,State Senate,30,DEM,SEAN STEEG,20,15,4,1
+Mifflin,Kistler Borough,State Senate,30,REP,JUDY WARD,61,57,4,0
+Mifflin,Kistler Borough,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Kistler Borough,State Senate,30,,Overvotes,0,0,0,0
+Mifflin,Kistler Borough,State Senate,30,,Undervotes,1,1,0,0
+Mifflin,Kistler Borough,State House,171,DEM,JOHN ZANGARI,18,13,4,1
+Mifflin,Kistler Borough,State House,171,REP,KERRY A BENNINGHOFF,61,58,3,0
+Mifflin,Kistler Borough,State House,171,,Write-ins,0,0,0,0
+Mifflin,Kistler Borough,State House,171,,Overvotes,0,0,0,0
+Mifflin,Kistler Borough,State House,171,,Undervotes,3,2,1,0
+Mifflin,Lewistown Borough-West,Registered Voters,,,,0,,,
+Mifflin,Lewistown Borough-West,Ballots Cast,,,,422,334,85,3
+Mifflin,Lewistown Borough-West,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Lewistown Borough-West,Governor,,DEM,JOSH SHAPIRO,201,141,58,2
+Mifflin,Lewistown Borough-West,Governor,,REP,STACY GARRITY,209,182,26,1
+Mifflin,Lewistown Borough-West,Governor,,LIB,KEN KRAWCHUK,9,9,0,0
+Mifflin,Lewistown Borough-West,Governor,,,Write-ins,0,0,0,0
+Mifflin,Lewistown Borough-West,Governor,,,Overvotes,1,1,0,0
+Mifflin,Lewistown Borough-West,Governor,,,Undervotes,2,1,1,0
+Mifflin,Lewistown Borough-West,U.S. House,13,DEM,BETH FARNHAM,174,119,53,2
+Mifflin,Lewistown Borough-West,U.S. House,13,REP,JOHN JOYCE,245,213,31,1
+Mifflin,Lewistown Borough-West,U.S. House,13,,Write-ins,1,1,0,0
+Mifflin,Lewistown Borough-West,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Lewistown Borough-West,U.S. House,13,,Undervotes,2,1,1,0
+Mifflin,Lewistown Borough-West,State Senate,30,DEM,SEAN STEEG,168,116,50,2
+Mifflin,Lewistown Borough-West,State Senate,30,REP,JUDY WARD,252,216,35,1
+Mifflin,Lewistown Borough-West,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Lewistown Borough-West,State Senate,30,,Overvotes,0,0,0,0
+Mifflin,Lewistown Borough-West,State Senate,30,,Undervotes,2,2,0,0
+Mifflin,Lewistown Borough-West,State House,171,DEM,JOHN ZANGARI,172,121,49,2
+Mifflin,Lewistown Borough-West,State House,171,REP,KERRY A BENNINGHOFF,249,212,36,1
+Mifflin,Lewistown Borough-West,State House,171,,Write-ins,0,0,0,0
+Mifflin,Lewistown Borough-West,State House,171,,Overvotes,0,0,0,0
+Mifflin,Lewistown Borough-West,State House,171,,Undervotes,1,1,0,0
+Mifflin,Lewistown Borough-Central,Registered Voters,,,,0,,,
+Mifflin,Lewistown Borough-Central,Ballots Cast,,,,401,296,105,0
+Mifflin,Lewistown Borough-Central,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Lewistown Borough-Central,Governor,,DEM,JOSH SHAPIRO,215,133,82,0
+Mifflin,Lewistown Borough-Central,Governor,,REP,STACY GARRITY,165,144,21,0
+Mifflin,Lewistown Borough-Central,Governor,,LIB,KEN KRAWCHUK,13,13,0,0
+Mifflin,Lewistown Borough-Central,Governor,,,Write-ins,2,2,0,0
+Mifflin,Lewistown Borough-Central,Governor,,,Overvotes,3,2,1,0
+Mifflin,Lewistown Borough-Central,Governor,,,Undervotes,3,2,1,0
+Mifflin,Lewistown Borough-Central,U.S. House,13,DEM,BETH FARNHAM,187,118,69,0
+Mifflin,Lewistown Borough-Central,U.S. House,13,REP,JOHN JOYCE,209,176,33,0
+Mifflin,Lewistown Borough-Central,U.S. House,13,,Write-ins,0,0,0,0
+Mifflin,Lewistown Borough-Central,U.S. House,13,,Overvotes,1,0,1,0
+Mifflin,Lewistown Borough-Central,U.S. House,13,,Undervotes,4,2,2,0
+Mifflin,Lewistown Borough-Central,State Senate,30,DEM,SEAN STEEG,175,109,66,0
+Mifflin,Lewistown Borough-Central,State Senate,30,REP,JUDY WARD,222,186,36,0
+Mifflin,Lewistown Borough-Central,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Lewistown Borough-Central,State Senate,30,,Overvotes,1,0,1,0
+Mifflin,Lewistown Borough-Central,State Senate,30,,Undervotes,3,1,2,0
+Mifflin,Lewistown Borough-Central,State House,171,DEM,JOHN ZANGARI,166,108,58,0
+Mifflin,Lewistown Borough-Central,State House,171,REP,KERRY A BENNINGHOFF,234,188,46,0
+Mifflin,Lewistown Borough-Central,State House,171,,Write-ins,0,0,0,0
+Mifflin,Lewistown Borough-Central,State House,171,,Overvotes,0,0,0,0
+Mifflin,Lewistown Borough-Central,State House,171,,Undervotes,1,0,1,0
+Mifflin,Lewistown Borough-North,Registered Voters,,,,0,,,
+Mifflin,Lewistown Borough-North,Ballots Cast,,,,486,400,85,1
+Mifflin,Lewistown Borough-North,Ballots Cast Blank,,,,1,1,0,0
+Mifflin,Lewistown Borough-North,Governor,,DEM,JOSH SHAPIRO,211,143,68,0
+Mifflin,Lewistown Borough-North,Governor,,REP,STACY GARRITY,250,237,12,1
+Mifflin,Lewistown Borough-North,Governor,,LIB,KEN KRAWCHUK,13,10,3,0
+Mifflin,Lewistown Borough-North,Governor,,,Write-ins,2,2,0,0
+Mifflin,Lewistown Borough-North,Governor,,,Overvotes,5,5,0,0
+Mifflin,Lewistown Borough-North,Governor,,,Undervotes,5,3,2,0
+Mifflin,Lewistown Borough-North,U.S. House,13,DEM,BETH FARNHAM,206,142,64,0
+Mifflin,Lewistown Borough-North,U.S. House,13,REP,JOHN JOYCE,277,256,20,1
+Mifflin,Lewistown Borough-North,U.S. House,13,,Write-ins,0,0,0,0
+Mifflin,Lewistown Borough-North,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Lewistown Borough-North,U.S. House,13,,Undervotes,3,2,1,0
+Mifflin,Lewistown Borough-North,State Senate,30,DEM,SEAN STEEG,191,132,59,0
+Mifflin,Lewistown Borough-North,State Senate,30,REP,JUDY WARD,293,267,25,1
+Mifflin,Lewistown Borough-North,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Lewistown Borough-North,State Senate,30,,Overvotes,0,0,0,0
+Mifflin,Lewistown Borough-North,State Senate,30,,Undervotes,2,1,1,0
+Mifflin,Lewistown Borough-North,State House,171,DEM,JOHN ZANGARI,185,130,55,0
+Mifflin,Lewistown Borough-North,State House,171,REP,KERRY A BENNINGHOFF,293,264,28,1
+Mifflin,Lewistown Borough-North,State House,171,,Write-ins,2,1,1,0
+Mifflin,Lewistown Borough-North,State House,171,,Overvotes,1,1,0,0
+Mifflin,Lewistown Borough-North,State House,171,,Undervotes,5,4,1,0
+Mifflin,Lewistown Borough-South,Registered Voters,,,,0,,,
+Mifflin,Lewistown Borough-South,Ballots Cast,,,,648,526,119,3
+Mifflin,Lewistown Borough-South,Ballots Cast Blank,,,,1,1,0,0
+Mifflin,Lewistown Borough-South,Governor,,DEM,JOSH SHAPIRO,284,193,90,1
+Mifflin,Lewistown Borough-South,Governor,,REP,STACY GARRITY,348,317,29,2
+Mifflin,Lewistown Borough-South,Governor,,LIB,KEN KRAWCHUK,11,11,0,0
+Mifflin,Lewistown Borough-South,Governor,,,Write-ins,1,1,0,0
+Mifflin,Lewistown Borough-South,Governor,,,Overvotes,1,1,0,0
+Mifflin,Lewistown Borough-South,Governor,,,Undervotes,3,3,0,0
+Mifflin,Lewistown Borough-South,U.S. House,13,DEM,BETH FARNHAM,251,162,88,1
+Mifflin,Lewistown Borough-South,U.S. House,13,REP,JOHN JOYCE,391,358,31,2
+Mifflin,Lewistown Borough-South,U.S. House,13,,Write-ins,1,1,0,0
+Mifflin,Lewistown Borough-South,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Lewistown Borough-South,U.S. House,13,,Undervotes,5,5,0,0
+Mifflin,Lewistown Borough-South,State Senate,30,DEM,SEAN STEEG,236,155,81,0
+Mifflin,Lewistown Borough-South,State Senate,30,REP,JUDY WARD,406,367,36,3
+Mifflin,Lewistown Borough-South,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Lewistown Borough-South,State Senate,30,,Overvotes,2,0,2,0
+Mifflin,Lewistown Borough-South,State Senate,30,,Undervotes,4,4,0,0
+Mifflin,Lewistown Borough-South,State House,171,DEM,JOHN ZANGARI,234,155,78,1
+Mifflin,Lewistown Borough-South,State House,171,REP,KERRY A BENNINGHOFF,409,367,41,1
+Mifflin,Lewistown Borough-South,State House,171,,Write-ins,1,1,0,0
+Mifflin,Lewistown Borough-South,State House,171,,Overvotes,0,0,0,0
+Mifflin,Lewistown Borough-South,State House,171,,Undervotes,4,3,0,1
+Mifflin,McVeytown Borough,Registered Voters,,,,0,,,
+Mifflin,McVeytown Borough,Ballots Cast,,,,132,126,5,1
+Mifflin,McVeytown Borough,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,McVeytown Borough,Governor,,DEM,JOSH SHAPIRO,46,45,1,0
+Mifflin,McVeytown Borough,Governor,,REP,STACY GARRITY,86,81,4,1
+Mifflin,McVeytown Borough,Governor,,LIB,KEN KRAWCHUK,0,0,0,0
+Mifflin,McVeytown Borough,Governor,,,Write-ins,0,0,0,0
+Mifflin,McVeytown Borough,Governor,,,Overvotes,0,0,0,0
+Mifflin,McVeytown Borough,Governor,,,Undervotes,0,0,0,0
+Mifflin,McVeytown Borough,U.S. House,13,DEM,BETH FARNHAM,30,30,0,0
+Mifflin,McVeytown Borough,U.S. House,13,REP,JOHN JOYCE,100,94,5,1
+Mifflin,McVeytown Borough,U.S. House,13,,Write-ins,1,1,0,0
+Mifflin,McVeytown Borough,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,McVeytown Borough,U.S. House,13,,Undervotes,1,1,0,0
+Mifflin,McVeytown Borough,State Senate,30,DEM,SEAN STEEG,27,27,0,0
+Mifflin,McVeytown Borough,State Senate,30,REP,JUDY WARD,105,99,5,1
+Mifflin,McVeytown Borough,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,McVeytown Borough,State Senate,30,,Overvotes,0,0,0,0
+Mifflin,McVeytown Borough,State Senate,30,,Undervotes,0,0,0,0
+Mifflin,McVeytown Borough,State House,171,DEM,JOHN ZANGARI,27,27,0,0
+Mifflin,McVeytown Borough,State House,171,REP,KERRY A BENNINGHOFF,104,98,5,1
+Mifflin,McVeytown Borough,State House,171,,Write-ins,0,0,0,0
+Mifflin,McVeytown Borough,State House,171,,Overvotes,0,0,0,0
+Mifflin,McVeytown Borough,State House,171,,Undervotes,1,1,0,0
+Mifflin,Menno Township,Registered Voters,,,,0,,,
+Mifflin,Menno Township,Ballots Cast,,,,234,217,17,0
+Mifflin,Menno Township,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Menno Township,Governor,,DEM,JOSH SHAPIRO,22,14,8,0
+Mifflin,Menno Township,Governor,,REP,STACY GARRITY,207,198,9,0
+Mifflin,Menno Township,Governor,,LIB,KEN KRAWCHUK,4,4,0,0
+Mifflin,Menno Township,Governor,,,Write-ins,0,0,0,0
+Mifflin,Menno Township,Governor,,,Overvotes,1,1,0,0
+Mifflin,Menno Township,Governor,,,Undervotes,0,0,0,0
+Mifflin,Menno Township,U.S. House,13,DEM,BETH FARNHAM,20,13,7,0
+Mifflin,Menno Township,U.S. House,13,REP,JOHN JOYCE,214,204,10,0
+Mifflin,Menno Township,U.S. House,13,,Write-ins,0,0,0,0
+Mifflin,Menno Township,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Menno Township,U.S. House,13,,Undervotes,0,0,0,0
+Mifflin,Menno Township,State Senate,30,DEM,SEAN STEEG,14,7,7,0
+Mifflin,Menno Township,State Senate,30,REP,JUDY WARD,219,209,10,0
+Mifflin,Menno Township,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Menno Township,State Senate,30,,Overvotes,0,0,0,0
+Mifflin,Menno Township,State Senate,30,,Undervotes,1,1,0,0
+Mifflin,Menno Township,State House,171,DEM,JOHN ZANGARI,19,13,6,0
+Mifflin,Menno Township,State House,171,REP,KERRY A BENNINGHOFF,213,202,11,0
+Mifflin,Menno Township,State House,171,,Write-ins,0,0,0,0
+Mifflin,Menno Township,State House,171,,Overvotes,0,0,0,0
+Mifflin,Menno Township,State House,171,,Undervotes,2,2,0,0
+Mifflin,Newton Hamilton Borough,Registered Voters,,,,0,,,
+Mifflin,Newton Hamilton Borough,Ballots Cast,,,,53,48,5,0
+Mifflin,Newton Hamilton Borough,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Newton Hamilton Borough,Governor,,DEM,JOSH SHAPIRO,4,3,1,0
+Mifflin,Newton Hamilton Borough,Governor,,REP,STACY GARRITY,47,43,4,0
+Mifflin,Newton Hamilton Borough,Governor,,LIB,KEN KRAWCHUK,2,2,0,0
+Mifflin,Newton Hamilton Borough,Governor,,,Write-ins,0,0,0,0
+Mifflin,Newton Hamilton Borough,Governor,,,Overvotes,0,0,0,0
+Mifflin,Newton Hamilton Borough,Governor,,,Undervotes,0,0,0,0
+Mifflin,Newton Hamilton Borough,U.S. House,13,DEM,BETH FARNHAM,4,3,1,0
+Mifflin,Newton Hamilton Borough,U.S. House,13,REP,JOHN JOYCE,49,45,4,0
+Mifflin,Newton Hamilton Borough,U.S. House,13,,Write-ins,0,0,0,0
+Mifflin,Newton Hamilton Borough,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Newton Hamilton Borough,U.S. House,13,,Undervotes,0,0,0,0
+Mifflin,Newton Hamilton Borough,State Senate,30,DEM,SEAN STEEG,4,3,1,0
+Mifflin,Newton Hamilton Borough,State Senate,30,REP,JUDY WARD,49,45,4,0
+Mifflin,Newton Hamilton Borough,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Newton Hamilton Borough,State Senate,30,,Overvotes,0,0,0,0
+Mifflin,Newton Hamilton Borough,State Senate,30,,Undervotes,0,0,0,0
+Mifflin,Newton Hamilton Borough,State House,171,DEM,JOHN ZANGARI,3,2,1,0
+Mifflin,Newton Hamilton Borough,State House,171,REP,KERRY A BENNINGHOFF,50,46,4,0
+Mifflin,Newton Hamilton Borough,State House,171,,Write-ins,0,0,0,0
+Mifflin,Newton Hamilton Borough,State House,171,,Overvotes,0,0,0,0
+Mifflin,Newton Hamilton Borough,State House,171,,Undervotes,0,0,0,0
+Mifflin,Oliver Township,Registered Voters,,,,0,,,
+Mifflin,Oliver Township,Ballots Cast,,,,704,603,99,2
+Mifflin,Oliver Township,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Oliver Township,Governor,,DEM,JOSH SHAPIRO,143,97,46,0
+Mifflin,Oliver Township,Governor,,REP,STACY GARRITY,538,486,50,2
+Mifflin,Oliver Township,Governor,,LIB,KEN KRAWCHUK,13,11,2,0
+Mifflin,Oliver Township,Governor,,,Write-ins,0,0,0,0
+Mifflin,Oliver Township,Governor,,,Overvotes,4,4,0,0
+Mifflin,Oliver Township,Governor,,,Undervotes,6,5,1,0
+Mifflin,Oliver Township,U.S. House,13,DEM,BETH FARNHAM,109,70,39,0
+Mifflin,Oliver Township,U.S. House,13,REP,JOHN JOYCE,592,531,59,2
+Mifflin,Oliver Township,U.S. House,13,,Write-ins,0,0,0,0
+Mifflin,Oliver Township,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Oliver Township,U.S. House,13,,Undervotes,3,2,1,0
+Mifflin,Oliver Township,State Senate,30,DEM,SEAN STEEG,104,69,35,0
+Mifflin,Oliver Township,State Senate,30,REP,JUDY WARD,597,532,63,2
+Mifflin,Oliver Township,State Senate,30,,Write-ins,2,2,0,0
+Mifflin,Oliver Township,State Senate,30,,Overvotes,1,0,1,0
+Mifflin,Oliver Township,State Senate,30,,Undervotes,0,0,0,0
+Mifflin,Oliver Township,State House,171,DEM,JOHN ZANGARI,104,74,30,0
+Mifflin,Oliver Township,State House,171,REP,KERRY A BENNINGHOFF,593,523,68,2
+Mifflin,Oliver Township,State House,171,,Write-ins,1,1,0,0
+Mifflin,Oliver Township,State House,171,,Overvotes,1,1,0,0
+Mifflin,Oliver Township,State House,171,,Undervotes,5,4,1,0
+Mifflin,Union Township,Registered Voters,,,,0,,,
+Mifflin,Union Township,Ballots Cast,,,,995,765,228,2
+Mifflin,Union Township,Ballots Cast Blank,,,,1,1,0,0
+Mifflin,Union Township,Governor,,DEM,JOSH SHAPIRO,298,179,118,1
+Mifflin,Union Township,Governor,,REP,STACY GARRITY,671,562,108,1
+Mifflin,Union Township,Governor,,LIB,KEN KRAWCHUK,15,14,1,0
+Mifflin,Union Township,Governor,,,Write-ins,0,0,0,0
+Mifflin,Union Township,Governor,,,Overvotes,2,2,0,0
+Mifflin,Union Township,Governor,,,Undervotes,9,8,1,0
+Mifflin,Union Township,U.S. House,13,DEM,BETH FARNHAM,221,135,85,1
+Mifflin,Union Township,U.S. House,13,REP,JOHN JOYCE,767,626,140,1
+Mifflin,Union Township,U.S. House,13,,Write-ins,0,0,0,0
+Mifflin,Union Township,U.S. House,13,,Overvotes,0,0,0,0
+Mifflin,Union Township,U.S. House,13,,Undervotes,7,4,3,0
+Mifflin,Union Township,State Senate,30,DEM,SEAN STEEG,207,124,82,1
+Mifflin,Union Township,State Senate,30,REP,JUDY WARD,780,638,141,1
+Mifflin,Union Township,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Union Township,State Senate,30,,Overvotes,2,0,2,0
+Mifflin,Union Township,State Senate,30,,Undervotes,6,3,3,0
+Mifflin,Union Township,State House,171,DEM,JOHN ZANGARI,186,111,74,1
+Mifflin,Union Township,State House,171,REP,KERRY A BENNINGHOFF,801,650,151,0
+Mifflin,Union Township,State House,171,,Write-ins,0,0,0,0
+Mifflin,Union Township,State House,171,,Overvotes,0,0,0,0
+Mifflin,Union Township,State House,171,,Undervotes,8,4,3,1
+Mifflin,Wayne Township,Registered Voters,,,,0,,,
+Mifflin,Wayne Township,Ballots Cast,,,,889,778,108,3
+Mifflin,Wayne Township,Ballots Cast Blank,,,,0,0,0,0
+Mifflin,Wayne Township,Governor,,DEM,JOSH SHAPIRO,188,115,72,1
+Mifflin,Wayne Township,Governor,,REP,STACY GARRITY,685,649,34,2
+Mifflin,Wayne Township,Governor,,LIB,KEN KRAWCHUK,13,11,2,0
+Mifflin,Wayne Township,Governor,,,Write-ins,0,0,0,0
+Mifflin,Wayne Township,Governor,,,Overvotes,3,3,0,0
+Mifflin,Wayne Township,Governor,,,Undervotes,0,0,0,0
+Mifflin,Wayne Township,U.S. House,13,DEM,BETH FARNHAM,160,91,68,1
+Mifflin,Wayne Township,U.S. House,13,REP,JOHN JOYCE,725,684,39,2
+Mifflin,Wayne Township,U.S. House,13,,Write-ins,0,0,0,0
+Mifflin,Wayne Township,U.S. House,13,,Overvotes,2,1,1,0
+Mifflin,Wayne Township,U.S. House,13,,Undervotes,2,2,0,0
+Mifflin,Wayne Township,State Senate,30,DEM,SEAN STEEG,149,82,66,1
+Mifflin,Wayne Township,State Senate,30,REP,JUDY WARD,738,694,42,2
+Mifflin,Wayne Township,State Senate,30,,Write-ins,0,0,0,0
+Mifflin,Wayne Township,State Senate,30,,Overvotes,1,1,0,0
+Mifflin,Wayne Township,State Senate,30,,Undervotes,1,1,0,0
+Mifflin,Wayne Township,State House,171,DEM,JOHN ZANGARI,147,82,64,1
+Mifflin,Wayne Township,State House,171,REP,KERRY A BENNINGHOFF,736,690,44,2
+Mifflin,Wayne Township,State House,171,,Write-ins,0,0,0,0
+Mifflin,Wayne Township,State House,171,,Overvotes,1,1,0,0
+Mifflin,Wayne Township,State House,171,,Undervotes,5,5,0,0

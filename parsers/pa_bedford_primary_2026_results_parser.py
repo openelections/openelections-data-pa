@@ -261,7 +261,12 @@ def parse_bedford(pdf_path: Path) -> list[dict]:
             continue
         office_raw = m.group(1)
         district_grp = m.group(2) or ""
-        party = m.group(3)
+        party = ""
+        try:
+            party = m.group(3)
+        except IndexError:
+            # general reports carry no party token in the contest header
+            pass
         office_raw_full = office_raw
         if district_grp:
             office_raw_full = f"{office_raw} -{district_grp} District"

@@ -1,0 +1,1784 @@
+county,precinct,office,district,party,candidate,votes,election_day,mail,provisional
+Butler,BUTLER TWP 3,Registered Voters,,,,838,,,
+Butler,BUTLER TWP 3,Ballots Cast,,,,571,461,107,3
+Butler,BUTLER TWP 3,Ballots Cast Blank,,,,0,0,0,0
+Butler,BUTLER TWP 3,Governor,,DEM,JOSH SHAPIRO,262,183,76,3
+Butler,BUTLER TWP 3,Governor,,REP,STACY GARRITY,300,270,30,0
+Butler,BUTLER TWP 3,Governor,,LIB,KEN KRAWCHUK,3,3,0,0
+Butler,BUTLER TWP 3,Governor,,,Write-ins,1,1,0,0
+Butler,BUTLER TWP 3,Governor,,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 3,Governor,,,Undervotes,5,4,1,0
+Butler,BUTLER TWP 3,U.S. House,16,DEM,JUSTIN WAGNER,243,166,74,3
+Butler,BUTLER TWP 3,U.S. House,16,REP,MIKE KELLY,323,290,33,0
+Butler,BUTLER TWP 3,U.S. House,16,,Write-ins,1,1,0,0
+Butler,BUTLER TWP 3,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 3,U.S. House,16,,Undervotes,4,4,0,0
+Butler,BUTLER TWP 3,State House,11,REP,MARCI MUSTELLO,425,371,54,0
+Butler,BUTLER TWP 3,State House,11,,Write-ins,80,55,24,1
+Butler,BUTLER TWP 3,State House,11,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 3,State House,11,,Undervotes,66,35,29,2
+Butler,BUTLER TWP 4,Registered Voters,,,,2243,,,
+Butler,BUTLER TWP 4,Ballots Cast,,,,1448,1213,230,5
+Butler,BUTLER TWP 4,Ballots Cast Blank,,,,0,0,0,0
+Butler,BUTLER TWP 4,Governor,,DEM,JOSH SHAPIRO,605,431,171,3
+Butler,BUTLER TWP 4,Governor,,REP,STACY GARRITY,816,758,56,2
+Butler,BUTLER TWP 4,Governor,,LIB,KEN KRAWCHUK,20,18,2,0
+Butler,BUTLER TWP 4,Governor,,,Write-ins,2,2,0,0
+Butler,BUTLER TWP 4,Governor,,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 4,Governor,,,Undervotes,5,4,1,0
+Butler,BUTLER TWP 4,U.S. House,16,DEM,JUSTIN WAGNER,585,416,166,3
+Butler,BUTLER TWP 4,U.S. House,16,REP,MIKE KELLY,859,793,64,2
+Butler,BUTLER TWP 4,U.S. House,16,,Write-ins,3,3,0,0
+Butler,BUTLER TWP 4,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 4,U.S. House,16,,Undervotes,1,1,0,0
+Butler,BUTLER TWP 4,State House,11,REP,MARCI MUSTELLO,1087,950,134,3
+Butler,BUTLER TWP 4,State House,11,,Write-ins,236,200,36,0
+Butler,BUTLER TWP 4,State House,11,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 4,State House,11,,Undervotes,125,63,60,2
+Butler,BUTLER TWP 6 NORTH,Registered Voters,,,,1600,,,
+Butler,BUTLER TWP 6 NORTH,Ballots Cast,,,,1003,794,204,5
+Butler,BUTLER TWP 6 NORTH,Ballots Cast Blank,,,,0,0,0,0
+Butler,BUTLER TWP 6 NORTH,Governor,,DEM,JOSH SHAPIRO,467,315,151,1
+Butler,BUTLER TWP 6 NORTH,Governor,,REP,STACY GARRITY,512,463,45,4
+Butler,BUTLER TWP 6 NORTH,Governor,,LIB,KEN KRAWCHUK,18,16,2,0
+Butler,BUTLER TWP 6 NORTH,Governor,,,Write-ins,0,0,0,0
+Butler,BUTLER TWP 6 NORTH,Governor,,,Overvotes,3,0,3,0
+Butler,BUTLER TWP 6 NORTH,Governor,,,Undervotes,3,0,3,0
+Butler,BUTLER TWP 6 NORTH,U.S. House,16,DEM,JUSTIN WAGNER,444,304,139,1
+Butler,BUTLER TWP 6 NORTH,U.S. House,16,REP,MIKE KELLY,549,482,63,4
+Butler,BUTLER TWP 6 NORTH,U.S. House,16,,Write-ins,2,2,0,0
+Butler,BUTLER TWP 6 NORTH,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 6 NORTH,U.S. House,16,,Undervotes,8,6,2,0
+Butler,BUTLER TWP 6 NORTH,State House,11,REP,MARCI MUSTELLO,762,632,126,4
+Butler,BUTLER TWP 6 NORTH,State House,11,,Write-ins,116,87,29,0
+Butler,BUTLER TWP 6 NORTH,State House,11,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 6 NORTH,State House,11,,Undervotes,125,75,49,1
+Butler,ADAMS TWP 5,Registered Voters,,,,1505,,,
+Butler,ADAMS TWP 5,Ballots Cast,,,,987,712,271,4
+Butler,ADAMS TWP 5,Ballots Cast Blank,,,,0,0,0,0
+Butler,ADAMS TWP 5,Governor,,DEM,JOSH SHAPIRO,447,275,169,3
+Butler,ADAMS TWP 5,Governor,,REP,STACY GARRITY,522,425,96,1
+Butler,ADAMS TWP 5,Governor,,LIB,KEN KRAWCHUK,10,6,4,0
+Butler,ADAMS TWP 5,Governor,,,Write-ins,3,3,0,0
+Butler,ADAMS TWP 5,Governor,,,Overvotes,2,2,0,0
+Butler,ADAMS TWP 5,Governor,,,Undervotes,3,1,2,0
+Butler,ADAMS TWP 5,U.S. House,16,DEM,JUSTIN WAGNER,352,209,142,1
+Butler,ADAMS TWP 5,U.S. House,16,REP,MIKE KELLY,628,498,127,3
+Butler,ADAMS TWP 5,U.S. House,16,,Write-ins,3,3,0,0
+Butler,ADAMS TWP 5,U.S. House,16,,Overvotes,0,0,0,0
+Butler,ADAMS TWP 5,U.S. House,16,,Undervotes,4,2,2,0
+Butler,ADAMS TWP 5,State House,12,DEM,BRANDON DUKES,376,222,152,2
+Butler,ADAMS TWP 5,State House,12,REP,SCOTT TIMKO,603,488,114,1
+Butler,ADAMS TWP 5,State House,12,,Write-ins,0,0,0,0
+Butler,ADAMS TWP 5,State House,12,,Overvotes,0,0,0,0
+Butler,ADAMS TWP 5,State House,12,,Undervotes,8,2,5,1
+Butler,ADAMS TWP 5,Referendum,,,Yes,770,549,219,2
+Butler,ADAMS TWP 5,Referendum,,,No,202,155,45,2
+Butler,ADAMS TWP 5,Referendum,,,Overvotes,0,0,0,0
+Butler,ADAMS TWP 5,Referendum,,,Undervotes,15,8,7,0
+Butler,BRADY TWP,Registered Voters,,,,743,,,
+Butler,BRADY TWP,Ballots Cast,,,,418,353,64,1
+Butler,BRADY TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,BRADY TWP,Governor,,DEM,JOSH SHAPIRO,154,110,43,1
+Butler,BRADY TWP,Governor,,REP,STACY GARRITY,256,236,20,0
+Butler,BRADY TWP,Governor,,LIB,KEN KRAWCHUK,8,7,1,0
+Butler,BRADY TWP,Governor,,,Write-ins,0,0,0,0
+Butler,BRADY TWP,Governor,,,Overvotes,0,0,0,0
+Butler,BRADY TWP,Governor,,,Undervotes,0,0,0,0
+Butler,BRADY TWP,U.S. House,16,DEM,JUSTIN WAGNER,143,99,43,1
+Butler,BRADY TWP,U.S. House,16,REP,MIKE KELLY,272,251,21,0
+Butler,BRADY TWP,U.S. House,16,,Write-ins,1,1,0,0
+Butler,BRADY TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BRADY TWP,U.S. House,16,,Undervotes,2,2,0,0
+Butler,BRADY TWP,State House,8,DEM,RICK TELESZ,143,101,42,0
+Butler,BRADY TWP,State House,8,REP,AARON BERNSTINE,272,250,22,0
+Butler,BRADY TWP,State House,8,,Write-ins,0,0,0,0
+Butler,BRADY TWP,State House,8,,Overvotes,0,0,0,0
+Butler,BRADY TWP,State House,8,,Undervotes,3,2,0,1
+Butler,BUFFALO TWP 2,Registered Voters,,,,1953,,,
+Butler,BUFFALO TWP 2,Ballots Cast,,,,1194,961,232,1
+Butler,BUFFALO TWP 2,Ballots Cast Blank,,,,0,0,0,0
+Butler,BUFFALO TWP 2,Governor,,DEM,JOSH SHAPIRO,502,329,172,1
+Butler,BUFFALO TWP 2,Governor,,REP,STACY GARRITY,673,618,55,0
+Butler,BUFFALO TWP 2,Governor,,LIB,KEN KRAWCHUK,14,11,3,0
+Butler,BUFFALO TWP 2,Governor,,,Write-ins,0,0,0,0
+Butler,BUFFALO TWP 2,Governor,,,Overvotes,3,1,2,0
+Butler,BUFFALO TWP 2,Governor,,,Undervotes,2,2,0,0
+Butler,BUFFALO TWP 2,U.S. House,16,DEM,JUSTIN WAGNER,441,287,153,1
+Butler,BUFFALO TWP 2,U.S. House,16,REP,MIKE KELLY,747,668,79,0
+Butler,BUFFALO TWP 2,U.S. House,16,,Write-ins,2,2,0,0
+Butler,BUFFALO TWP 2,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BUFFALO TWP 2,U.S. House,16,,Undervotes,4,4,0,0
+Butler,BUFFALO TWP 2,State House,11,REP,MARCI MUSTELLO,839,737,102,0
+Butler,BUFFALO TWP 2,State House,11,,Write-ins,134,105,29,0
+Butler,BUFFALO TWP 2,State House,11,,Overvotes,0,0,0,0
+Butler,BUFFALO TWP 2,State House,11,,Undervotes,221,119,101,1
+Butler,BUFFALO TWP 3,Registered Voters,,,,1773,,,
+Butler,BUFFALO TWP 3,Ballots Cast,,,,1149,919,229,1
+Butler,BUFFALO TWP 3,Ballots Cast Blank,,,,0,0,0,0
+Butler,BUFFALO TWP 3,Governor,,DEM,JOSH SHAPIRO,551,374,177,0
+Butler,BUFFALO TWP 3,Governor,,REP,STACY GARRITY,576,526,49,1
+Butler,BUFFALO TWP 3,Governor,,LIB,KEN KRAWCHUK,16,14,2,0
+Butler,BUFFALO TWP 3,Governor,,,Write-ins,2,2,0,0
+Butler,BUFFALO TWP 3,Governor,,,Overvotes,1,0,1,0
+Butler,BUFFALO TWP 3,Governor,,,Undervotes,3,3,0,0
+Butler,BUFFALO TWP 3,U.S. House,16,DEM,JUSTIN WAGNER,496,328,168,0
+Butler,BUFFALO TWP 3,U.S. House,16,REP,MIKE KELLY,650,589,60,1
+Butler,BUFFALO TWP 3,U.S. House,16,,Write-ins,1,1,0,0
+Butler,BUFFALO TWP 3,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BUFFALO TWP 3,U.S. House,16,,Undervotes,2,1,1,0
+Butler,BUFFALO TWP 3,State House,11,REP,MARCI MUSTELLO,772,687,84,1
+Butler,BUFFALO TWP 3,State House,11,,Write-ins,171,109,62,0
+Butler,BUFFALO TWP 3,State House,11,,Overvotes,0,0,0,0
+Butler,BUFFALO TWP 3,State House,11,,Undervotes,206,123,83,0
+Butler,BUTLER TWP 1-2,Registered Voters,,,,1431,,,
+Butler,BUTLER TWP 1-2,Ballots Cast,,,,915,729,184,2
+Butler,BUTLER TWP 1-2,Ballots Cast Blank,,,,0,0,0,0
+Butler,BUTLER TWP 1-2,Governor,,DEM,JOSH SHAPIRO,453,310,142,1
+Butler,BUTLER TWP 1-2,Governor,,REP,STACY GARRITY,440,400,39,1
+Butler,BUTLER TWP 1-2,Governor,,LIB,KEN KRAWCHUK,18,17,1,0
+Butler,BUTLER TWP 1-2,Governor,,,Write-ins,0,0,0,0
+Butler,BUTLER TWP 1-2,Governor,,,Overvotes,1,0,1,0
+Butler,BUTLER TWP 1-2,Governor,,,Undervotes,3,2,1,0
+Butler,BUTLER TWP 1-2,U.S. House,16,DEM,JUSTIN WAGNER,416,291,124,1
+Butler,BUTLER TWP 1-2,U.S. House,16,REP,MIKE KELLY,493,433,59,1
+Butler,BUTLER TWP 1-2,U.S. House,16,,Write-ins,1,1,0,0
+Butler,BUTLER TWP 1-2,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 1-2,U.S. House,16,,Undervotes,5,4,1,0
+Butler,BUTLER TWP 1-2,State House,11,REP,MARCI MUSTELLO,675,557,117,1
+Butler,BUTLER TWP 1-2,State House,11,,Write-ins,137,107,29,1
+Butler,BUTLER TWP 1-2,State House,11,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 1-2,State House,11,,Undervotes,103,65,38,0
+Butler,BUTLER TWP 2,Registered Voters,,,,911,,,
+Butler,BUTLER TWP 2,Ballots Cast,,,,421,345,75,1
+Butler,BUTLER TWP 2,Ballots Cast Blank,,,,0,0,0,0
+Butler,BUTLER TWP 2,Governor,,DEM,JOSH SHAPIRO,217,156,60,1
+Butler,BUTLER TWP 2,Governor,,REP,STACY GARRITY,190,175,15,0
+Butler,BUTLER TWP 2,Governor,,LIB,KEN KRAWCHUK,9,9,0,0
+Butler,BUTLER TWP 2,Governor,,,Write-ins,1,1,0,0
+Butler,BUTLER TWP 2,Governor,,,Overvotes,1,1,0,0
+Butler,BUTLER TWP 2,Governor,,,Undervotes,3,3,0,0
+Butler,BUTLER TWP 2,U.S. House,16,DEM,JUSTIN WAGNER,213,159,54,0
+Butler,BUTLER TWP 2,U.S. House,16,REP,MIKE KELLY,207,185,21,1
+Butler,BUTLER TWP 2,U.S. House,16,,Write-ins,0,0,0,0
+Butler,BUTLER TWP 2,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 2,U.S. House,16,,Undervotes,1,1,0,0
+Butler,BUTLER TWP 2,State House,11,REP,MARCI MUSTELLO,298,255,42,1
+Butler,BUTLER TWP 2,State House,11,,Write-ins,63,46,17,0
+Butler,BUTLER TWP 2,State House,11,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 2,State House,11,,Undervotes,60,44,16,0
+Butler,CLEARFIELD TWP,Registered Voters,,,,1596,,,
+Butler,CLEARFIELD TWP,Ballots Cast,,,,914,744,168,2
+Butler,CLEARFIELD TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,CLEARFIELD TWP,Governor,,DEM,JOSH SHAPIRO,271,160,111,0
+Butler,CLEARFIELD TWP,Governor,,REP,STACY GARRITY,621,563,56,2
+Butler,CLEARFIELD TWP,Governor,,LIB,KEN KRAWCHUK,17,17,0,0
+Butler,CLEARFIELD TWP,Governor,,,Write-ins,2,2,0,0
+Butler,CLEARFIELD TWP,Governor,,,Overvotes,1,1,0,0
+Butler,CLEARFIELD TWP,Governor,,,Undervotes,2,1,1,0
+Butler,CLEARFIELD TWP,U.S. House,16,DEM,JUSTIN WAGNER,261,159,102,0
+Butler,CLEARFIELD TWP,U.S. House,16,REP,MIKE KELLY,647,582,63,2
+Butler,CLEARFIELD TWP,U.S. House,16,,Write-ins,2,2,0,0
+Butler,CLEARFIELD TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CLEARFIELD TWP,U.S. House,16,,Undervotes,4,1,3,0
+Butler,CLEARFIELD TWP,State House,11,REP,MARCI MUSTELLO,759,648,109,2
+Butler,CLEARFIELD TWP,State House,11,,Write-ins,71,48,23,0
+Butler,CLEARFIELD TWP,State House,11,,Overvotes,0,0,0,0
+Butler,CLEARFIELD TWP,State House,11,,Undervotes,84,48,36,0
+Butler,CLINTON TWP,Registered Voters,,,,2134,,,
+Butler,CLINTON TWP,Ballots Cast,,,,1296,1073,222,1
+Butler,CLINTON TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,CLINTON TWP,Governor,,DEM,JOSH SHAPIRO,461,304,156,1
+Butler,CLINTON TWP,Governor,,REP,STACY GARRITY,804,743,61,0
+Butler,CLINTON TWP,Governor,,LIB,KEN KRAWCHUK,21,20,1,0
+Butler,CLINTON TWP,Governor,,,Write-ins,3,2,1,0
+Butler,CLINTON TWP,Governor,,,Overvotes,1,0,1,0
+Butler,CLINTON TWP,Governor,,,Undervotes,6,4,2,0
+Butler,CLINTON TWP,U.S. House,16,DEM,JUSTIN WAGNER,410,272,137,1
+Butler,CLINTON TWP,U.S. House,16,REP,MIKE KELLY,874,795,79,0
+Butler,CLINTON TWP,U.S. House,16,,Write-ins,2,1,1,0
+Butler,CLINTON TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CLINTON TWP,U.S. House,16,,Undervotes,10,5,5,0
+Butler,CLINTON TWP,State House,11,REP,MARCI MUSTELLO,1004,891,112,1
+Butler,CLINTON TWP,State House,11,,Write-ins,113,77,36,0
+Butler,CLINTON TWP,State House,11,,Overvotes,0,0,0,0
+Butler,CLINTON TWP,State House,11,,Undervotes,179,105,74,0
+Butler,CONCORD TWP,Registered Voters,,,,977,,,
+Butler,CONCORD TWP,Ballots Cast,,,,541,453,85,3
+Butler,CONCORD TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,CONCORD TWP,Governor,,DEM,JOSH SHAPIRO,167,103,63,1
+Butler,CONCORD TWP,Governor,,REP,STACY GARRITY,362,338,22,2
+Butler,CONCORD TWP,Governor,,LIB,KEN KRAWCHUK,12,12,0,0
+Butler,CONCORD TWP,Governor,,,Write-ins,0,0,0,0
+Butler,CONCORD TWP,Governor,,,Overvotes,0,0,0,0
+Butler,CONCORD TWP,Governor,,,Undervotes,0,0,0,0
+Butler,CONCORD TWP,U.S. House,16,DEM,JUSTIN WAGNER,157,97,59,1
+Butler,CONCORD TWP,U.S. House,16,REP,MIKE KELLY,381,353,26,2
+Butler,CONCORD TWP,U.S. House,16,,Write-ins,1,1,0,0
+Butler,CONCORD TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CONCORD TWP,U.S. House,16,,Undervotes,2,2,0,0
+Butler,CONCORD TWP,State House,17,REP,TIM BONNER,440,400,39,1
+Butler,CONCORD TWP,State House,17,,Write-ins,22,13,9,0
+Butler,CONCORD TWP,State House,17,,Overvotes,0,0,0,0
+Butler,CONCORD TWP,State House,17,,Undervotes,79,40,37,2
+Butler,BUTLER TWP 1-1,Registered Voters,,,,2339,,,
+Butler,BUTLER TWP 1-1,Ballots Cast,,,,1401,1070,321,10
+Butler,BUTLER TWP 1-1,Ballots Cast Blank,,,,0,0,0,0
+Butler,BUTLER TWP 1-1,Governor,,DEM,JOSH SHAPIRO,677,424,247,6
+Butler,BUTLER TWP 1-1,Governor,,REP,STACY GARRITY,692,620,69,3
+Butler,BUTLER TWP 1-1,Governor,,LIB,KEN KRAWCHUK,25,23,1,1
+Butler,BUTLER TWP 1-1,Governor,,,Write-ins,1,1,0,0
+Butler,BUTLER TWP 1-1,Governor,,,Overvotes,2,2,0,0
+Butler,BUTLER TWP 1-1,Governor,,,Undervotes,4,0,4,0
+Butler,BUTLER TWP 1-1,U.S. House,16,DEM,JUSTIN WAGNER,630,399,225,6
+Butler,BUTLER TWP 1-1,U.S. House,16,REP,MIKE KELLY,764,666,95,3
+Butler,BUTLER TWP 1-1,U.S. House,16,,Write-ins,3,2,1,0
+Butler,BUTLER TWP 1-1,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 1-1,U.S. House,16,,Undervotes,4,3,0,1
+Butler,BUTLER TWP 1-1,State House,11,REP,MARCI MUSTELLO,968,791,172,5
+Butler,BUTLER TWP 1-1,State House,11,,Write-ins,260,200,60,0
+Butler,BUTLER TWP 1-1,State House,11,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 1-1,State House,11,,Undervotes,173,79,89,5
+Butler,BUTLER TWP 6 SOUTH,Registered Voters,,,,1658,,,
+Butler,BUTLER TWP 6 SOUTH,Ballots Cast,,,,1009,793,214,2
+Butler,BUTLER TWP 6 SOUTH,Ballots Cast Blank,,,,0,0,0,0
+Butler,BUTLER TWP 6 SOUTH,Governor,,DEM,JOSH SHAPIRO,448,294,153,1
+Butler,BUTLER TWP 6 SOUTH,Governor,,REP,STACY GARRITY,538,476,61,1
+Butler,BUTLER TWP 6 SOUTH,Governor,,LIB,KEN KRAWCHUK,17,17,0,0
+Butler,BUTLER TWP 6 SOUTH,Governor,,,Write-ins,2,2,0,0
+Butler,BUTLER TWP 6 SOUTH,Governor,,,Overvotes,1,1,0,0
+Butler,BUTLER TWP 6 SOUTH,Governor,,,Undervotes,3,3,0,0
+Butler,BUTLER TWP 6 SOUTH,U.S. House,16,DEM,JUSTIN WAGNER,425,280,144,1
+Butler,BUTLER TWP 6 SOUTH,U.S. House,16,REP,MIKE KELLY,580,509,70,1
+Butler,BUTLER TWP 6 SOUTH,U.S. House,16,,Write-ins,1,1,0,0
+Butler,BUTLER TWP 6 SOUTH,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 6 SOUTH,U.S. House,16,,Undervotes,3,3,0,0
+Butler,BUTLER TWP 6 SOUTH,State House,11,REP,MARCI MUSTELLO,739,620,118,1
+Butler,BUTLER TWP 6 SOUTH,State House,11,,Write-ins,144,108,36,0
+Butler,BUTLER TWP 6 SOUTH,State House,11,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 6 SOUTH,State House,11,,Undervotes,126,65,60,1
+Butler,CENTER TWP 1,Registered Voters,,,,2149,,,
+Butler,CENTER TWP 1,Ballots Cast,,,,1278,1023,250,5
+Butler,CENTER TWP 1,Ballots Cast Blank,,,,0,0,0,0
+Butler,CENTER TWP 1,Governor,,DEM,JOSH SHAPIRO,630,437,191,2
+Butler,CENTER TWP 1,Governor,,REP,STACY GARRITY,622,563,56,3
+Butler,CENTER TWP 1,Governor,,LIB,KEN KRAWCHUK,17,16,1,0
+Butler,CENTER TWP 1,Governor,,,Write-ins,5,5,0,0
+Butler,CENTER TWP 1,Governor,,,Overvotes,1,1,0,0
+Butler,CENTER TWP 1,Governor,,,Undervotes,3,1,2,0
+Butler,CENTER TWP 1,U.S. House,16,DEM,JUSTIN WAGNER,571,389,180,2
+Butler,CENTER TWP 1,U.S. House,16,REP,MIKE KELLY,702,630,69,3
+Butler,CENTER TWP 1,U.S. House,16,,Write-ins,2,2,0,0
+Butler,CENTER TWP 1,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CENTER TWP 1,U.S. House,16,,Undervotes,3,2,1,0
+Butler,CENTER TWP 1,State House,8,DEM,RICK TELESZ,551,371,178,2
+Butler,CENTER TWP 1,State House,8,REP,AARON BERNSTINE,713,646,65,2
+Butler,CENTER TWP 1,State House,8,,Write-ins,2,2,0,0
+Butler,CENTER TWP 1,State House,8,,Overvotes,0,0,0,0
+Butler,CENTER TWP 1,State House,8,,Undervotes,12,4,7,1
+Butler,CENTER TWP 2,Registered Voters,,,,2055,,,
+Butler,CENTER TWP 2,Ballots Cast,,,,1250,954,290,6
+Butler,CENTER TWP 2,Ballots Cast Blank,,,,0,0,0,0
+Butler,CENTER TWP 2,Governor,,DEM,JOSH SHAPIRO,549,338,209,2
+Butler,CENTER TWP 2,Governor,,REP,STACY GARRITY,678,597,77,4
+Butler,CENTER TWP 2,Governor,,LIB,KEN KRAWCHUK,17,16,1,0
+Butler,CENTER TWP 2,Governor,,,Write-ins,1,1,0,0
+Butler,CENTER TWP 2,Governor,,,Overvotes,3,1,2,0
+Butler,CENTER TWP 2,Governor,,,Undervotes,2,1,1,0
+Butler,CENTER TWP 2,U.S. House,16,DEM,JUSTIN WAGNER,515,316,197,2
+Butler,CENTER TWP 2,U.S. House,16,REP,MIKE KELLY,726,630,92,4
+Butler,CENTER TWP 2,U.S. House,16,,Write-ins,3,3,0,0
+Butler,CENTER TWP 2,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CENTER TWP 2,U.S. House,16,,Undervotes,6,5,1,0
+Butler,CENTER TWP 2,State House,8,DEM,RICK TELESZ,484,288,195,1
+Butler,CENTER TWP 2,State House,8,REP,AARON BERNSTINE,763,663,95,5
+Butler,CENTER TWP 2,State House,8,,Write-ins,2,2,0,0
+Butler,CENTER TWP 2,State House,8,,Overvotes,0,0,0,0
+Butler,CENTER TWP 2,State House,8,,Undervotes,1,1,0,0
+Butler,CENTER TWP 3,Registered Voters,,,,2113,,,
+Butler,CENTER TWP 3,Ballots Cast,,,,1277,1022,249,6
+Butler,CENTER TWP 3,Ballots Cast Blank,,,,0,0,0,0
+Butler,CENTER TWP 3,Governor,,DEM,JOSH SHAPIRO,518,334,183,1
+Butler,CENTER TWP 3,Governor,,REP,STACY GARRITY,729,660,64,5
+Butler,CENTER TWP 3,Governor,,LIB,KEN KRAWCHUK,20,19,1,0
+Butler,CENTER TWP 3,Governor,,,Write-ins,2,2,0,0
+Butler,CENTER TWP 3,Governor,,,Overvotes,1,0,1,0
+Butler,CENTER TWP 3,Governor,,,Undervotes,7,7,0,0
+Butler,CENTER TWP 3,U.S. House,16,DEM,JUSTIN WAGNER,452,289,162,1
+Butler,CENTER TWP 3,U.S. House,16,REP,MIKE KELLY,817,725,87,5
+Butler,CENTER TWP 3,U.S. House,16,,Write-ins,2,2,0,0
+Butler,CENTER TWP 3,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CENTER TWP 3,U.S. House,16,,Undervotes,6,6,0,0
+Butler,CENTER TWP 3,State House,8,DEM,RICK TELESZ,446,279,166,1
+Butler,CENTER TWP 3,State House,8,REP,AARON BERNSTINE,820,734,82,4
+Butler,CENTER TWP 3,State House,8,,Write-ins,2,2,0,0
+Butler,CENTER TWP 3,State House,8,,Overvotes,0,0,0,0
+Butler,CENTER TWP 3,State House,8,,Undervotes,9,7,1,1
+Butler,CHERRY TWP,Registered Voters,,,,729,,,
+Butler,CHERRY TWP,Ballots Cast,,,,401,348,52,1
+Butler,CHERRY TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,CHERRY TWP,Governor,,DEM,JOSH SHAPIRO,147,112,35,0
+Butler,CHERRY TWP,Governor,,REP,STACY GARRITY,251,234,16,1
+Butler,CHERRY TWP,Governor,,LIB,KEN KRAWCHUK,1,1,0,0
+Butler,CHERRY TWP,Governor,,,Write-ins,1,1,0,0
+Butler,CHERRY TWP,Governor,,,Overvotes,0,0,0,0
+Butler,CHERRY TWP,Governor,,,Undervotes,1,0,1,0
+Butler,CHERRY TWP,U.S. House,16,DEM,JUSTIN WAGNER,145,110,35,0
+Butler,CHERRY TWP,U.S. House,16,REP,MIKE KELLY,255,238,16,1
+Butler,CHERRY TWP,U.S. House,16,,Write-ins,0,0,0,0
+Butler,CHERRY TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CHERRY TWP,U.S. House,16,,Undervotes,1,0,1,0
+Butler,CHERRY TWP,State House,17,REP,TIM BONNER,303,279,23,1
+Butler,CHERRY TWP,State House,17,,Write-ins,13,11,2,0
+Butler,CHERRY TWP,State House,17,,Overvotes,0,0,0,0
+Butler,CHERRY TWP,State House,17,,Undervotes,85,58,27,0
+Butler,CLAY TWP,Registered Voters,,,,1681,,,
+Butler,CLAY TWP,Ballots Cast,,,,969,842,125,2
+Butler,CLAY TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,CLAY TWP,Governor,,DEM,JOSH SHAPIRO,285,215,69,1
+Butler,CLAY TWP,Governor,,REP,STACY GARRITY,665,611,53,1
+Butler,CLAY TWP,Governor,,LIB,KEN KRAWCHUK,16,14,2,0
+Butler,CLAY TWP,Governor,,,Write-ins,0,0,0,0
+Butler,CLAY TWP,Governor,,,Overvotes,0,0,0,0
+Butler,CLAY TWP,Governor,,,Undervotes,3,2,1,0
+Butler,CLAY TWP,U.S. House,16,DEM,JUSTIN WAGNER,250,186,64,0
+Butler,CLAY TWP,U.S. House,16,REP,MIKE KELLY,716,653,61,2
+Butler,CLAY TWP,U.S. House,16,,Write-ins,2,2,0,0
+Butler,CLAY TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CLAY TWP,U.S. House,16,,Undervotes,1,1,0,0
+Butler,CLAY TWP,State House,8,DEM,RICK TELESZ,235,176,59,0
+Butler,CLAY TWP,State House,8,REP,AARON BERNSTINE,728,664,64,0
+Butler,CLAY TWP,State House,8,,Write-ins,0,0,0,0
+Butler,CLAY TWP,State House,8,,Overvotes,0,0,0,0
+Butler,CLAY TWP,State House,8,,Undervotes,6,2,2,2
+Butler,CRANBERRY TWP WEST 2,Registered Voters,,,,2852,,,
+Butler,CRANBERRY TWP WEST 2,Ballots Cast,,,,1693,1204,480,9
+Butler,CRANBERRY TWP WEST 2,Ballots Cast Blank,,,,0,0,0,0
+Butler,CRANBERRY TWP WEST 2,Governor,,DEM,JOSH SHAPIRO,1035,649,381,5
+Butler,CRANBERRY TWP WEST 2,Governor,,REP,STACY GARRITY,628,538,87,3
+Butler,CRANBERRY TWP WEST 2,Governor,,LIB,KEN KRAWCHUK,15,12,3,0
+Butler,CRANBERRY TWP WEST 2,Governor,,,Write-ins,1,1,0,0
+Butler,CRANBERRY TWP WEST 2,Governor,,,Overvotes,2,1,1,0
+Butler,CRANBERRY TWP WEST 2,Governor,,,Undervotes,12,3,8,1
+Butler,CRANBERRY TWP WEST 2,U.S. House,16,DEM,JUSTIN WAGNER,966,601,361,4
+Butler,CRANBERRY TWP WEST 2,U.S. House,16,REP,MIKE KELLY,721,598,118,5
+Butler,CRANBERRY TWP WEST 2,U.S. House,16,,Write-ins,2,2,0,0
+Butler,CRANBERRY TWP WEST 2,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 2,U.S. House,16,,Undervotes,4,3,1,0
+Butler,CRANBERRY TWP WEST 2,State House,12,DEM,BRANDON DUKES,985,621,359,5
+Butler,CRANBERRY TWP WEST 2,State House,12,REP,SCOTT TIMKO,698,578,116,4
+Butler,CRANBERRY TWP WEST 2,State House,12,,Write-ins,3,3,0,0
+Butler,CRANBERRY TWP WEST 2,State House,12,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 2,State House,12,,Undervotes,7,2,5,0
+Butler,CRANBERRY TWP WEST 6,Registered Voters,,,,2535,,,
+Butler,CRANBERRY TWP WEST 6,Ballots Cast,,,,1534,1214,317,3
+Butler,CRANBERRY TWP WEST 6,Ballots Cast Blank,,,,0,0,0,0
+Butler,CRANBERRY TWP WEST 6,Governor,,DEM,JOSH SHAPIRO,905,650,253,2
+Butler,CRANBERRY TWP WEST 6,Governor,,REP,STACY GARRITY,610,548,62,0
+Butler,CRANBERRY TWP WEST 6,Governor,,LIB,KEN KRAWCHUK,16,15,0,1
+Butler,CRANBERRY TWP WEST 6,Governor,,,Write-ins,0,0,0,0
+Butler,CRANBERRY TWP WEST 6,Governor,,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 6,Governor,,,Undervotes,3,1,2,0
+Butler,CRANBERRY TWP WEST 6,U.S. House,16,DEM,JUSTIN WAGNER,800,570,228,2
+Butler,CRANBERRY TWP WEST 6,U.S. House,16,REP,MIKE KELLY,726,639,86,1
+Butler,CRANBERRY TWP WEST 6,U.S. House,16,,Write-ins,2,2,0,0
+Butler,CRANBERRY TWP WEST 6,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 6,U.S. House,16,,Undervotes,6,3,3,0
+Butler,CRANBERRY TWP WEST 6,State House,12,DEM,BRANDON DUKES,832,592,238,2
+Butler,CRANBERRY TWP WEST 6,State House,12,REP,SCOTT TIMKO,692,616,75,1
+Butler,CRANBERRY TWP WEST 6,State House,12,,Write-ins,5,4,1,0
+Butler,CRANBERRY TWP WEST 6,State House,12,,Overvotes,1,1,0,0
+Butler,CRANBERRY TWP WEST 6,State House,12,,Undervotes,4,1,3,0
+Butler,CRANBERRY TWP WEST 8,Registered Voters,,,,1443,,,
+Butler,CRANBERRY TWP WEST 8,Ballots Cast,,,,836,643,191,2
+Butler,CRANBERRY TWP WEST 8,Ballots Cast Blank,,,,0,0,0,0
+Butler,CRANBERRY TWP WEST 8,Governor,,DEM,JOSH SHAPIRO,436,294,141,1
+Butler,CRANBERRY TWP WEST 8,Governor,,REP,STACY GARRITY,387,340,46,1
+Butler,CRANBERRY TWP WEST 8,Governor,,LIB,KEN KRAWCHUK,10,7,3,0
+Butler,CRANBERRY TWP WEST 8,Governor,,,Write-ins,1,0,1,0
+Butler,CRANBERRY TWP WEST 8,Governor,,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 8,Governor,,,Undervotes,2,2,0,0
+Butler,CRANBERRY TWP WEST 8,U.S. House,16,DEM,JUSTIN WAGNER,394,259,134,1
+Butler,CRANBERRY TWP WEST 8,U.S. House,16,REP,MIKE KELLY,440,383,56,1
+Butler,CRANBERRY TWP WEST 8,U.S. House,16,,Write-ins,0,0,0,0
+Butler,CRANBERRY TWP WEST 8,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 8,U.S. House,16,,Undervotes,2,1,1,0
+Butler,CRANBERRY TWP WEST 8,State House,12,DEM,BRANDON DUKES,410,269,140,1
+Butler,CRANBERRY TWP WEST 8,State House,12,REP,SCOTT TIMKO,425,373,51,1
+Butler,CRANBERRY TWP WEST 8,State House,12,,Write-ins,0,0,0,0
+Butler,CRANBERRY TWP WEST 8,State House,12,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 8,State House,12,,Undervotes,1,1,0,0
+Butler,CONNOQUENESSING TWP 1,Registered Voters,,,,2095,,,
+Butler,CONNOQUENESSING TWP 1,Ballots Cast,,,,1329,1008,317,4
+Butler,CONNOQUENESSING TWP 1,Ballots Cast Blank,,,,0,0,0,0
+Butler,CONNOQUENESSING TWP 1,Governor,,DEM,JOSH SHAPIRO,515,300,212,3
+Butler,CONNOQUENESSING TWP 1,Governor,,REP,STACY GARRITY,777,681,95,1
+Butler,CONNOQUENESSING TWP 1,Governor,,LIB,KEN KRAWCHUK,26,23,3,0
+Butler,CONNOQUENESSING TWP 1,Governor,,,Write-ins,3,0,3,0
+Butler,CONNOQUENESSING TWP 1,Governor,,,Overvotes,2,1,1,0
+Butler,CONNOQUENESSING TWP 1,Governor,,,Undervotes,6,3,3,0
+Butler,CONNOQUENESSING TWP 1,U.S. House,16,DEM,JUSTIN WAGNER,462,277,183,2
+Butler,CONNOQUENESSING TWP 1,U.S. House,16,REP,MIKE KELLY,860,727,131,2
+Butler,CONNOQUENESSING TWP 1,U.S. House,16,,Write-ins,1,1,0,0
+Butler,CONNOQUENESSING TWP 1,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CONNOQUENESSING TWP 1,U.S. House,16,,Undervotes,6,3,3,0
+Butler,CONNOQUENESSING TWP 1,State House,8,DEM,RICK TELESZ,440,259,179,2
+Butler,CONNOQUENESSING TWP 1,State House,8,REP,AARON BERNSTINE,871,743,126,2
+Butler,CONNOQUENESSING TWP 1,State House,8,,Write-ins,5,3,2,0
+Butler,CONNOQUENESSING TWP 1,State House,8,,Overvotes,0,0,0,0
+Butler,CONNOQUENESSING TWP 1,State House,8,,Undervotes,13,3,10,0
+Butler,CONNOQUENESSING TWP 2,Registered Voters,,,,1181,,,
+Butler,CONNOQUENESSING TWP 2,Ballots Cast,,,,693,531,162,0
+Butler,CONNOQUENESSING TWP 2,Ballots Cast Blank,,,,0,0,0,0
+Butler,CONNOQUENESSING TWP 2,Governor,,DEM,JOSH SHAPIRO,275,153,122,0
+Butler,CONNOQUENESSING TWP 2,Governor,,REP,STACY GARRITY,406,369,37,0
+Butler,CONNOQUENESSING TWP 2,Governor,,LIB,KEN KRAWCHUK,9,7,2,0
+Butler,CONNOQUENESSING TWP 2,Governor,,,Write-ins,0,0,0,0
+Butler,CONNOQUENESSING TWP 2,Governor,,,Overvotes,1,0,1,0
+Butler,CONNOQUENESSING TWP 2,Governor,,,Undervotes,2,2,0,0
+Butler,CONNOQUENESSING TWP 2,U.S. House,16,DEM,JUSTIN WAGNER,257,144,113,0
+Butler,CONNOQUENESSING TWP 2,U.S. House,16,REP,MIKE KELLY,434,387,47,0
+Butler,CONNOQUENESSING TWP 2,U.S. House,16,,Write-ins,0,0,0,0
+Butler,CONNOQUENESSING TWP 2,U.S. House,16,,Overvotes,1,0,1,0
+Butler,CONNOQUENESSING TWP 2,U.S. House,16,,Undervotes,1,0,1,0
+Butler,CONNOQUENESSING TWP 2,State House,8,DEM,RICK TELESZ,259,145,114,0
+Butler,CONNOQUENESSING TWP 2,State House,8,REP,AARON BERNSTINE,423,379,44,0
+Butler,CONNOQUENESSING TWP 2,State House,8,,Write-ins,2,2,0,0
+Butler,CONNOQUENESSING TWP 2,State House,8,,Overvotes,0,0,0,0
+Butler,CONNOQUENESSING TWP 2,State House,8,,Undervotes,9,5,4,0
+Butler,CRANBERRY TWP EAST 1,Registered Voters,,,,2891,,,
+Butler,CRANBERRY TWP EAST 1,Ballots Cast,,,,1781,1318,452,11
+Butler,CRANBERRY TWP EAST 1,Ballots Cast Blank,,,,0,0,0,0
+Butler,CRANBERRY TWP EAST 1,Governor,,DEM,JOSH SHAPIRO,881,574,301,6
+Butler,CRANBERRY TWP EAST 1,Governor,,REP,STACY GARRITY,874,725,144,5
+Butler,CRANBERRY TWP EAST 1,Governor,,LIB,KEN KRAWCHUK,16,13,3,0
+Butler,CRANBERRY TWP EAST 1,Governor,,,Write-ins,3,3,0,0
+Butler,CRANBERRY TWP EAST 1,Governor,,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP EAST 1,Governor,,,Undervotes,7,3,4,0
+Butler,CRANBERRY TWP EAST 1,U.S. House,16,DEM,JUSTIN WAGNER,767,490,272,5
+Butler,CRANBERRY TWP EAST 1,U.S. House,16,REP,MIKE KELLY,1009,823,180,6
+Butler,CRANBERRY TWP EAST 1,U.S. House,16,,Write-ins,0,0,0,0
+Butler,CRANBERRY TWP EAST 1,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP EAST 1,U.S. House,16,,Undervotes,5,5,0,0
+Butler,CRANBERRY TWP EAST 1,State House,12,DEM,BRANDON DUKES,814,521,288,5
+Butler,CRANBERRY TWP EAST 1,State House,12,REP,SCOTT TIMKO,961,795,160,6
+Butler,CRANBERRY TWP EAST 1,State House,12,,Write-ins,0,0,0,0
+Butler,CRANBERRY TWP EAST 1,State House,12,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP EAST 1,State House,12,,Undervotes,6,2,4,0
+Butler,FORWARD TWP,Registered Voters,,,,2626,,,
+Butler,FORWARD TWP,Ballots Cast,,,,1598,1261,332,5
+Butler,FORWARD TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,FORWARD TWP,Governor,,DEM,JOSH SHAPIRO,657,425,229,3
+Butler,FORWARD TWP,Governor,,REP,STACY GARRITY,904,806,96,2
+Butler,FORWARD TWP,Governor,,LIB,KEN KRAWCHUK,27,24,3,0
+Butler,FORWARD TWP,Governor,,,Write-ins,2,1,1,0
+Butler,FORWARD TWP,Governor,,,Overvotes,0,0,0,0
+Butler,FORWARD TWP,Governor,,,Undervotes,8,5,3,0
+Butler,FORWARD TWP,U.S. House,16,DEM,JUSTIN WAGNER,606,385,218,3
+Butler,FORWARD TWP,U.S. House,16,REP,MIKE KELLY,987,872,113,2
+Butler,FORWARD TWP,U.S. House,16,,Write-ins,2,2,0,0
+Butler,FORWARD TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,FORWARD TWP,U.S. House,16,,Undervotes,3,2,1,0
+Butler,FORWARD TWP,State House,8,DEM,RICK TELESZ,586,368,216,2
+Butler,FORWARD TWP,State House,8,REP,AARON BERNSTINE,999,888,111,0
+Butler,FORWARD TWP,State House,8,,Write-ins,2,2,0,0
+Butler,FORWARD TWP,State House,8,,Overvotes,0,0,0,0
+Butler,FORWARD TWP,State House,8,,Undervotes,11,3,5,3
+Butler,FRANKLIN TWP,Registered Voters,,,,1984,,,
+Butler,FRANKLIN TWP,Ballots Cast,,,,1286,1062,221,3
+Butler,FRANKLIN TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,FRANKLIN TWP,Governor,,DEM,JOSH SHAPIRO,483,331,149,3
+Butler,FRANKLIN TWP,Governor,,REP,STACY GARRITY,781,716,65,0
+Butler,FRANKLIN TWP,Governor,,LIB,KEN KRAWCHUK,14,12,2,0
+Butler,FRANKLIN TWP,Governor,,,Write-ins,1,1,0,0
+Butler,FRANKLIN TWP,Governor,,,Overvotes,3,1,2,0
+Butler,FRANKLIN TWP,Governor,,,Undervotes,4,1,3,0
+Butler,FRANKLIN TWP,U.S. House,16,DEM,JUSTIN WAGNER,422,291,129,2
+Butler,FRANKLIN TWP,U.S. House,16,REP,MIKE KELLY,854,763,90,1
+Butler,FRANKLIN TWP,U.S. House,16,,Write-ins,3,3,0,0
+Butler,FRANKLIN TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,FRANKLIN TWP,U.S. House,16,,Undervotes,7,5,2,0
+Butler,FRANKLIN TWP,State House,8,DEM,RICK TELESZ,414,284,128,2
+Butler,FRANKLIN TWP,State House,8,REP,AARON BERNSTINE,860,769,90,1
+Butler,FRANKLIN TWP,State House,8,,Write-ins,2,2,0,0
+Butler,FRANKLIN TWP,State House,8,,Overvotes,0,0,0,0
+Butler,FRANKLIN TWP,State House,8,,Undervotes,10,7,3,0
+Butler,ADAMS TWP 2,Registered Voters,,,,2659,,,
+Butler,ADAMS TWP 2,Ballots Cast,,,,1663,1227,428,8
+Butler,ADAMS TWP 2,Ballots Cast Blank,,,,0,0,0,0
+Butler,ADAMS TWP 2,Governor,,DEM,JOSH SHAPIRO,759,467,287,5
+Butler,ADAMS TWP 2,Governor,,REP,STACY GARRITY,879,742,134,3
+Butler,ADAMS TWP 2,Governor,,LIB,KEN KRAWCHUK,18,14,4,0
+Butler,ADAMS TWP 2,Governor,,,Write-ins,2,1,1,0
+Butler,ADAMS TWP 2,Governor,,,Overvotes,1,0,1,0
+Butler,ADAMS TWP 2,Governor,,,Undervotes,4,3,1,0
+Butler,ADAMS TWP 2,U.S. House,16,DEM,JUSTIN WAGNER,661,393,264,4
+Butler,ADAMS TWP 2,U.S. House,16,REP,MIKE KELLY,997,829,164,4
+Butler,ADAMS TWP 2,U.S. House,16,,Write-ins,0,0,0,0
+Butler,ADAMS TWP 2,U.S. House,16,,Overvotes,0,0,0,0
+Butler,ADAMS TWP 2,U.S. House,16,,Undervotes,5,5,0,0
+Butler,ADAMS TWP 2,State House,12,DEM,BRANDON DUKES,686,409,273,4
+Butler,ADAMS TWP 2,State House,12,REP,SCOTT TIMKO,967,811,153,3
+Butler,ADAMS TWP 2,State House,12,,Write-ins,0,0,0,0
+Butler,ADAMS TWP 2,State House,12,,Overvotes,0,0,0,0
+Butler,ADAMS TWP 2,State House,12,,Undervotes,10,7,2,1
+Butler,ADAMS TWP 2,Referendum,,,Yes,1165,829,330,6
+Butler,ADAMS TWP 2,Referendum,,,No,466,377,89,0
+Butler,ADAMS TWP 2,Referendum,,,Overvotes,1,1,0,0
+Butler,ADAMS TWP 2,Referendum,,,Undervotes,31,20,9,2
+Butler,ADAMS TWP 4,Registered Voters,,,,1730,,,
+Butler,ADAMS TWP 4,Ballots Cast,,,,1188,775,410,3
+Butler,ADAMS TWP 4,Ballots Cast Blank,,,,0,0,0,0
+Butler,ADAMS TWP 4,Governor,,DEM,JOSH SHAPIRO,556,290,265,1
+Butler,ADAMS TWP 4,Governor,,REP,STACY GARRITY,605,469,134,2
+Butler,ADAMS TWP 4,Governor,,LIB,KEN KRAWCHUK,17,12,5,0
+Butler,ADAMS TWP 4,Governor,,,Write-ins,0,0,0,0
+Butler,ADAMS TWP 4,Governor,,,Overvotes,2,0,2,0
+Butler,ADAMS TWP 4,Governor,,,Undervotes,8,4,4,0
+Butler,ADAMS TWP 4,U.S. House,16,DEM,JUSTIN WAGNER,473,240,232,1
+Butler,ADAMS TWP 4,U.S. House,16,REP,MIKE KELLY,705,527,176,2
+Butler,ADAMS TWP 4,U.S. House,16,,Write-ins,1,0,1,0
+Butler,ADAMS TWP 4,U.S. House,16,,Overvotes,0,0,0,0
+Butler,ADAMS TWP 4,U.S. House,16,,Undervotes,9,8,1,0
+Butler,ADAMS TWP 4,State House,12,DEM,BRANDON DUKES,510,259,250,1
+Butler,ADAMS TWP 4,State House,12,REP,SCOTT TIMKO,669,511,156,2
+Butler,ADAMS TWP 4,State House,12,,Write-ins,1,1,0,0
+Butler,ADAMS TWP 4,State House,12,,Overvotes,0,0,0,0
+Butler,ADAMS TWP 4,State House,12,,Undervotes,8,4,4,0
+Butler,ADAMS TWP 4,Referendum,,,Yes,816,522,291,3
+Butler,ADAMS TWP 4,Referendum,,,No,343,245,98,0
+Butler,ADAMS TWP 4,Referendum,,,Overvotes,0,0,0,0
+Butler,ADAMS TWP 4,Referendum,,,Undervotes,29,8,21,0
+Butler,ALLEGHENY TWP,Registered Voters,,,,397,,,
+Butler,ALLEGHENY TWP,Ballots Cast,,,,208,190,18,0
+Butler,ALLEGHENY TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,ALLEGHENY TWP,Governor,,DEM,JOSH SHAPIRO,57,40,17,0
+Butler,ALLEGHENY TWP,Governor,,REP,STACY GARRITY,144,143,1,0
+Butler,ALLEGHENY TWP,Governor,,LIB,KEN KRAWCHUK,4,4,0,0
+Butler,ALLEGHENY TWP,Governor,,,Write-ins,0,0,0,0
+Butler,ALLEGHENY TWP,Governor,,,Overvotes,1,1,0,0
+Butler,ALLEGHENY TWP,Governor,,,Undervotes,2,2,0,0
+Butler,ALLEGHENY TWP,U.S. House,16,DEM,JUSTIN WAGNER,49,34,15,0
+Butler,ALLEGHENY TWP,U.S. House,16,REP,MIKE KELLY,158,156,2,0
+Butler,ALLEGHENY TWP,U.S. House,16,,Write-ins,0,0,0,0
+Butler,ALLEGHENY TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,ALLEGHENY TWP,U.S. House,16,,Undervotes,1,0,1,0
+Butler,ALLEGHENY TWP,State House,17,REP,TIM BONNER,169,165,4,0
+Butler,ALLEGHENY TWP,State House,17,,Write-ins,9,8,1,0
+Butler,ALLEGHENY TWP,State House,17,,Overvotes,0,0,0,0
+Butler,ALLEGHENY TWP,State House,17,,Undervotes,30,17,13,0
+Butler,BUTLER TWP 5,Registered Voters,,,,1749,,,
+Butler,BUTLER TWP 5,Ballots Cast,,,,997,800,189,8
+Butler,BUTLER TWP 5,Ballots Cast Blank,,,,0,0,0,0
+Butler,BUTLER TWP 5,Governor,,DEM,JOSH SHAPIRO,456,323,129,4
+Butler,BUTLER TWP 5,Governor,,REP,STACY GARRITY,523,462,57,4
+Butler,BUTLER TWP 5,Governor,,LIB,KEN KRAWCHUK,14,12,2,0
+Butler,BUTLER TWP 5,Governor,,,Write-ins,2,2,0,0
+Butler,BUTLER TWP 5,Governor,,,Overvotes,1,0,1,0
+Butler,BUTLER TWP 5,Governor,,,Undervotes,1,1,0,0
+Butler,BUTLER TWP 5,U.S. House,16,DEM,JUSTIN WAGNER,445,317,124,4
+Butler,BUTLER TWP 5,U.S. House,16,REP,MIKE KELLY,549,480,65,4
+Butler,BUTLER TWP 5,U.S. House,16,,Write-ins,1,1,0,0
+Butler,BUTLER TWP 5,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 5,U.S. House,16,,Undervotes,2,2,0,0
+Butler,BUTLER TWP 5,State House,11,REP,MARCI MUSTELLO,753,635,114,4
+Butler,BUTLER TWP 5,State House,11,,Write-ins,128,99,29,0
+Butler,BUTLER TWP 5,State House,11,,Overvotes,0,0,0,0
+Butler,BUTLER TWP 5,State House,11,,Undervotes,116,66,46,4
+Butler,CRANBERRY TWP WEST 1,Registered Voters,,,,1743,,,
+Butler,CRANBERRY TWP WEST 1,Ballots Cast,,,,1007,822,176,9
+Butler,CRANBERRY TWP WEST 1,Ballots Cast Blank,,,,0,0,0,0
+Butler,CRANBERRY TWP WEST 1,Governor,,DEM,JOSH SHAPIRO,552,412,136,4
+Butler,CRANBERRY TWP WEST 1,Governor,,REP,STACY GARRITY,437,397,35,5
+Butler,CRANBERRY TWP WEST 1,Governor,,LIB,KEN KRAWCHUK,16,12,4,0
+Butler,CRANBERRY TWP WEST 1,Governor,,,Write-ins,1,1,0,0
+Butler,CRANBERRY TWP WEST 1,Governor,,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 1,Governor,,,Undervotes,1,0,1,0
+Butler,CRANBERRY TWP WEST 1,U.S. House,16,DEM,JUSTIN WAGNER,512,377,131,4
+Butler,CRANBERRY TWP WEST 1,U.S. House,16,REP,MIKE KELLY,492,443,44,5
+Butler,CRANBERRY TWP WEST 1,U.S. House,16,,Write-ins,1,1,0,0
+Butler,CRANBERRY TWP WEST 1,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 1,U.S. House,16,,Undervotes,2,1,1,0
+Butler,CRANBERRY TWP WEST 1,State House,12,DEM,BRANDON DUKES,529,390,135,4
+Butler,CRANBERRY TWP WEST 1,State House,12,REP,SCOTT TIMKO,475,430,40,5
+Butler,CRANBERRY TWP WEST 1,State House,12,,Write-ins,1,1,0,0
+Butler,CRANBERRY TWP WEST 1,State House,12,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 1,State House,12,,Undervotes,2,1,1,0
+Butler,CRANBERRY TWP WEST 3,Registered Voters,,,,2444,,,
+Butler,CRANBERRY TWP WEST 3,Ballots Cast,,,,1496,1109,383,4
+Butler,CRANBERRY TWP WEST 3,Ballots Cast Blank,,,,0,0,0,0
+Butler,CRANBERRY TWP WEST 3,Governor,,DEM,JOSH SHAPIRO,847,558,287,2
+Butler,CRANBERRY TWP WEST 3,Governor,,REP,STACY GARRITY,630,538,90,2
+Butler,CRANBERRY TWP WEST 3,Governor,,LIB,KEN KRAWCHUK,15,10,5,0
+Butler,CRANBERRY TWP WEST 3,Governor,,,Write-ins,4,3,1,0
+Butler,CRANBERRY TWP WEST 3,Governor,,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 3,Governor,,,Undervotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 3,U.S. House,16,DEM,JUSTIN WAGNER,771,512,257,2
+Butler,CRANBERRY TWP WEST 3,U.S. House,16,REP,MIKE KELLY,718,591,125,2
+Butler,CRANBERRY TWP WEST 3,U.S. House,16,,Write-ins,4,4,0,0
+Butler,CRANBERRY TWP WEST 3,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 3,U.S. House,16,,Undervotes,3,2,1,0
+Butler,CRANBERRY TWP WEST 3,State House,12,DEM,BRANDON DUKES,799,526,271,2
+Butler,CRANBERRY TWP WEST 3,State House,12,REP,SCOTT TIMKO,691,579,110,2
+Butler,CRANBERRY TWP WEST 3,State House,12,,Write-ins,3,3,0,0
+Butler,CRANBERRY TWP WEST 3,State House,12,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 3,State House,12,,Undervotes,3,1,2,0
+Butler,CRANBERRY TWP WEST 5,Registered Voters,,,,2278,,,
+Butler,CRANBERRY TWP WEST 5,Ballots Cast,,,,1288,953,332,3
+Butler,CRANBERRY TWP WEST 5,Ballots Cast Blank,,,,0,0,0,0
+Butler,CRANBERRY TWP WEST 5,Governor,,DEM,JOSH SHAPIRO,760,493,266,1
+Butler,CRANBERRY TWP WEST 5,Governor,,REP,STACY GARRITY,506,443,61,2
+Butler,CRANBERRY TWP WEST 5,Governor,,LIB,KEN KRAWCHUK,17,15,2,0
+Butler,CRANBERRY TWP WEST 5,Governor,,,Write-ins,0,0,0,0
+Butler,CRANBERRY TWP WEST 5,Governor,,,Overvotes,1,1,0,0
+Butler,CRANBERRY TWP WEST 5,Governor,,,Undervotes,4,1,3,0
+Butler,CRANBERRY TWP WEST 5,U.S. House,16,DEM,JUSTIN WAGNER,692,444,247,1
+Butler,CRANBERRY TWP WEST 5,U.S. House,16,REP,MIKE KELLY,592,507,83,2
+Butler,CRANBERRY TWP WEST 5,U.S. House,16,,Write-ins,1,1,0,0
+Butler,CRANBERRY TWP WEST 5,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 5,U.S. House,16,,Undervotes,3,1,2,0
+Butler,CRANBERRY TWP WEST 5,State House,12,DEM,BRANDON DUKES,724,462,261,1
+Butler,CRANBERRY TWP WEST 5,State House,12,REP,SCOTT TIMKO,553,486,66,1
+Butler,CRANBERRY TWP WEST 5,State House,12,,Write-ins,2,2,0,0
+Butler,CRANBERRY TWP WEST 5,State House,12,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 5,State House,12,,Undervotes,9,3,5,1
+Butler,CRANBERRY TWP WEST 7,Registered Voters,,,,1815,,,
+Butler,CRANBERRY TWP WEST 7,Ballots Cast,,,,1065,781,282,2
+Butler,CRANBERRY TWP WEST 7,Ballots Cast Blank,,,,0,0,0,0
+Butler,CRANBERRY TWP WEST 7,Governor,,DEM,JOSH SHAPIRO,564,352,211,1
+Butler,CRANBERRY TWP WEST 7,Governor,,REP,STACY GARRITY,488,417,70,1
+Butler,CRANBERRY TWP WEST 7,Governor,,LIB,KEN KRAWCHUK,9,8,1,0
+Butler,CRANBERRY TWP WEST 7,Governor,,,Write-ins,1,1,0,0
+Butler,CRANBERRY TWP WEST 7,Governor,,,Overvotes,1,1,0,0
+Butler,CRANBERRY TWP WEST 7,Governor,,,Undervotes,2,2,0,0
+Butler,CRANBERRY TWP WEST 7,U.S. House,16,DEM,JUSTIN WAGNER,517,321,196,0
+Butler,CRANBERRY TWP WEST 7,U.S. House,16,REP,MIKE KELLY,546,458,86,2
+Butler,CRANBERRY TWP WEST 7,U.S. House,16,,Write-ins,0,0,0,0
+Butler,CRANBERRY TWP WEST 7,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 7,U.S. House,16,,Undervotes,2,2,0,0
+Butler,CRANBERRY TWP WEST 7,State House,12,DEM,BRANDON DUKES,539,335,203,1
+Butler,CRANBERRY TWP WEST 7,State House,12,REP,SCOTT TIMKO,521,442,78,1
+Butler,CRANBERRY TWP WEST 7,State House,12,,Write-ins,2,2,0,0
+Butler,CRANBERRY TWP WEST 7,State House,12,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 7,State House,12,,Undervotes,3,2,1,0
+Butler,DONEGAL TWP,Registered Voters,,,,1239,,,
+Butler,DONEGAL TWP,Ballots Cast,,,,696,609,87,0
+Butler,DONEGAL TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,DONEGAL TWP,Governor,,DEM,JOSH SHAPIRO,214,157,57,0
+Butler,DONEGAL TWP,Governor,,REP,STACY GARRITY,470,442,28,0
+Butler,DONEGAL TWP,Governor,,LIB,KEN KRAWCHUK,9,9,0,0
+Butler,DONEGAL TWP,Governor,,,Write-ins,1,1,0,0
+Butler,DONEGAL TWP,Governor,,,Overvotes,1,0,1,0
+Butler,DONEGAL TWP,Governor,,,Undervotes,1,0,1,0
+Butler,DONEGAL TWP,U.S. House,16,DEM,JUSTIN WAGNER,194,147,47,0
+Butler,DONEGAL TWP,U.S. House,16,REP,MIKE KELLY,497,458,39,0
+Butler,DONEGAL TWP,U.S. House,16,,Write-ins,2,1,1,0
+Butler,DONEGAL TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,DONEGAL TWP,U.S. House,16,,Undervotes,3,3,0,0
+Butler,DONEGAL TWP,State House,11,REP,MARCI MUSTELLO,593,544,49,0
+Butler,DONEGAL TWP,State House,11,,Write-ins,48,33,15,0
+Butler,DONEGAL TWP,State House,11,,Overvotes,0,0,0,0
+Butler,DONEGAL TWP,State House,11,,Undervotes,55,32,23,0
+Butler,MIDDLESEX TWP 1,Registered Voters,,,,2232,,,
+Butler,MIDDLESEX TWP 1,Ballots Cast,,,,1356,1055,294,7
+Butler,MIDDLESEX TWP 1,Ballots Cast Blank,,,,0,0,0,0
+Butler,MIDDLESEX TWP 1,Governor,,DEM,JOSH SHAPIRO,543,343,197,3
+Butler,MIDDLESEX TWP 1,Governor,,REP,STACY GARRITY,784,687,93,4
+Butler,MIDDLESEX TWP 1,Governor,,LIB,KEN KRAWCHUK,26,24,2,0
+Butler,MIDDLESEX TWP 1,Governor,,,Write-ins,0,0,0,0
+Butler,MIDDLESEX TWP 1,Governor,,,Overvotes,1,0,1,0
+Butler,MIDDLESEX TWP 1,Governor,,,Undervotes,2,1,1,0
+Butler,MIDDLESEX TWP 1,U.S. House,16,DEM,JUSTIN WAGNER,484,298,183,3
+Butler,MIDDLESEX TWP 1,U.S. House,16,REP,MIKE KELLY,870,755,111,4
+Butler,MIDDLESEX TWP 1,U.S. House,16,,Write-ins,0,0,0,0
+Butler,MIDDLESEX TWP 1,U.S. House,16,,Overvotes,0,0,0,0
+Butler,MIDDLESEX TWP 1,U.S. House,16,,Undervotes,2,2,0,0
+Butler,MIDDLESEX TWP 1,State House,8,DEM,RICK TELESZ,479,291,185,3
+Butler,MIDDLESEX TWP 1,State House,8,REP,AARON BERNSTINE,871,762,105,4
+Butler,MIDDLESEX TWP 1,State House,8,,Write-ins,3,2,1,0
+Butler,MIDDLESEX TWP 1,State House,8,,Overvotes,0,0,0,0
+Butler,MIDDLESEX TWP 1,State House,8,,Undervotes,3,0,3,0
+Butler,MIDDLESEX TWP 2,Registered Voters,,,,1815,,,
+Butler,MIDDLESEX TWP 2,Ballots Cast,,,,1154,884,265,5
+Butler,MIDDLESEX TWP 2,Ballots Cast Blank,,,,0,0,0,0
+Butler,MIDDLESEX TWP 2,Governor,,DEM,JOSH SHAPIRO,530,326,200,4
+Butler,MIDDLESEX TWP 2,Governor,,REP,STACY GARRITY,607,547,60,0
+Butler,MIDDLESEX TWP 2,Governor,,LIB,KEN KRAWCHUK,9,6,2,1
+Butler,MIDDLESEX TWP 2,Governor,,,Write-ins,1,1,0,0
+Butler,MIDDLESEX TWP 2,Governor,,,Overvotes,1,1,0,0
+Butler,MIDDLESEX TWP 2,Governor,,,Undervotes,6,3,3,0
+Butler,MIDDLESEX TWP 2,U.S. House,16,DEM,JUSTIN WAGNER,476,286,185,5
+Butler,MIDDLESEX TWP 2,U.S. House,16,REP,MIKE KELLY,674,595,79,0
+Butler,MIDDLESEX TWP 2,U.S. House,16,,Write-ins,0,0,0,0
+Butler,MIDDLESEX TWP 2,U.S. House,16,,Overvotes,0,0,0,0
+Butler,MIDDLESEX TWP 2,U.S. House,16,,Undervotes,4,3,1,0
+Butler,MIDDLESEX TWP 2,State House,8,DEM,RICK TELESZ,471,289,178,4
+Butler,MIDDLESEX TWP 2,State House,8,REP,AARON BERNSTINE,674,590,84,0
+Butler,MIDDLESEX TWP 2,State House,8,,Write-ins,2,2,0,0
+Butler,MIDDLESEX TWP 2,State House,8,,Overvotes,0,0,0,0
+Butler,MIDDLESEX TWP 2,State House,8,,Undervotes,7,3,3,1
+Butler,MIDDLESEX TWP 3,Registered Voters,,,,1471,,,
+Butler,MIDDLESEX TWP 3,Ballots Cast,,,,899,686,213,0
+Butler,MIDDLESEX TWP 3,Ballots Cast Blank,,,,0,0,0,0
+Butler,MIDDLESEX TWP 3,Governor,,DEM,JOSH SHAPIRO,403,248,155,0
+Butler,MIDDLESEX TWP 3,Governor,,REP,STACY GARRITY,489,433,56,0
+Butler,MIDDLESEX TWP 3,Governor,,LIB,KEN KRAWCHUK,6,4,2,0
+Butler,MIDDLESEX TWP 3,Governor,,,Write-ins,0,0,0,0
+Butler,MIDDLESEX TWP 3,Governor,,,Overvotes,0,0,0,0
+Butler,MIDDLESEX TWP 3,Governor,,,Undervotes,1,1,0,0
+Butler,MIDDLESEX TWP 3,U.S. House,16,DEM,JUSTIN WAGNER,364,217,147,0
+Butler,MIDDLESEX TWP 3,U.S. House,16,REP,MIKE KELLY,531,466,65,0
+Butler,MIDDLESEX TWP 3,U.S. House,16,,Write-ins,2,2,0,0
+Butler,MIDDLESEX TWP 3,U.S. House,16,,Overvotes,0,0,0,0
+Butler,MIDDLESEX TWP 3,U.S. House,16,,Undervotes,2,1,1,0
+Butler,MIDDLESEX TWP 3,State House,8,DEM,RICK TELESZ,361,213,148,0
+Butler,MIDDLESEX TWP 3,State House,8,REP,AARON BERNSTINE,534,472,62,0
+Butler,MIDDLESEX TWP 3,State House,8,,Write-ins,0,0,0,0
+Butler,MIDDLESEX TWP 3,State House,8,,Overvotes,0,0,0,0
+Butler,MIDDLESEX TWP 3,State House,8,,Undervotes,4,1,3,0
+Butler,MUDDYCREEK TWP,Registered Voters,,,,1480,,,
+Butler,MUDDYCREEK TWP,Ballots Cast,,,,882,751,131,0
+Butler,MUDDYCREEK TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,MUDDYCREEK TWP,Governor,,DEM,JOSH SHAPIRO,256,177,79,0
+Butler,MUDDYCREEK TWP,Governor,,REP,STACY GARRITY,604,555,49,0
+Butler,MUDDYCREEK TWP,Governor,,LIB,KEN KRAWCHUK,14,13,1,0
+Butler,MUDDYCREEK TWP,Governor,,,Write-ins,1,1,0,0
+Butler,MUDDYCREEK TWP,Governor,,,Overvotes,2,1,1,0
+Butler,MUDDYCREEK TWP,Governor,,,Undervotes,5,4,1,0
+Butler,MUDDYCREEK TWP,U.S. House,16,DEM,JUSTIN WAGNER,239,172,67,0
+Butler,MUDDYCREEK TWP,U.S. House,16,REP,MIKE KELLY,635,574,61,0
+Butler,MUDDYCREEK TWP,U.S. House,16,,Write-ins,4,2,2,0
+Butler,MUDDYCREEK TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,MUDDYCREEK TWP,U.S. House,16,,Undervotes,4,3,1,0
+Butler,MUDDYCREEK TWP,State House,8,DEM,RICK TELESZ,232,166,66,0
+Butler,MUDDYCREEK TWP,State House,8,REP,AARON BERNSTINE,644,582,62,0
+Butler,MUDDYCREEK TWP,State House,8,,Write-ins,1,0,1,0
+Butler,MUDDYCREEK TWP,State House,8,,Overvotes,0,0,0,0
+Butler,MUDDYCREEK TWP,State House,8,,Undervotes,5,3,2,0
+Butler,OAKLAND TWP,Registered Voters,,,,1947,,,
+Butler,OAKLAND TWP,Ballots Cast,,,,1159,993,166,0
+Butler,OAKLAND TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,OAKLAND TWP,Governor,,DEM,JOSH SHAPIRO,392,274,118,0
+Butler,OAKLAND TWP,Governor,,REP,STACY GARRITY,742,697,45,0
+Butler,OAKLAND TWP,Governor,,LIB,KEN KRAWCHUK,20,19,1,0
+Butler,OAKLAND TWP,Governor,,,Write-ins,1,1,0,0
+Butler,OAKLAND TWP,Governor,,,Overvotes,1,0,1,0
+Butler,OAKLAND TWP,Governor,,,Undervotes,3,2,1,0
+Butler,OAKLAND TWP,U.S. House,16,DEM,JUSTIN WAGNER,357,249,108,0
+Butler,OAKLAND TWP,U.S. House,16,REP,MIKE KELLY,800,742,58,0
+Butler,OAKLAND TWP,U.S. House,16,,Write-ins,2,2,0,0
+Butler,OAKLAND TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,OAKLAND TWP,U.S. House,16,,Undervotes,0,0,0,0
+Butler,OAKLAND TWP,State House,11,REP,MARCI MUSTELLO,939,832,107,0
+Butler,OAKLAND TWP,State House,11,,Write-ins,123,96,27,0
+Butler,OAKLAND TWP,State House,11,,Overvotes,0,0,0,0
+Butler,OAKLAND TWP,State House,11,,Undervotes,97,65,32,0
+Butler,PARKER TWP,Registered Voters,,,,428,,,
+Butler,PARKER TWP,Ballots Cast,,,,235,218,16,1
+Butler,PARKER TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,PARKER TWP,Governor,,DEM,JOSH SHAPIRO,53,44,9,0
+Butler,PARKER TWP,Governor,,REP,STACY GARRITY,173,166,6,1
+Butler,PARKER TWP,Governor,,LIB,KEN KRAWCHUK,8,8,0,0
+Butler,PARKER TWP,Governor,,,Write-ins,0,0,0,0
+Butler,PARKER TWP,Governor,,,Overvotes,0,0,0,0
+Butler,PARKER TWP,Governor,,,Undervotes,1,0,1,0
+Butler,PARKER TWP,U.S. House,16,DEM,JUSTIN WAGNER,53,48,5,0
+Butler,PARKER TWP,U.S. House,16,REP,MIKE KELLY,182,170,11,1
+Butler,PARKER TWP,U.S. House,16,,Write-ins,0,0,0,0
+Butler,PARKER TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,PARKER TWP,U.S. House,16,,Undervotes,0,0,0,0
+Butler,PARKER TWP,State House,17,REP,TIM BONNER,202,189,12,1
+Butler,PARKER TWP,State House,17,,Write-ins,5,5,0,0
+Butler,PARKER TWP,State House,17,,Overvotes,0,0,0,0
+Butler,PARKER TWP,State House,17,,Undervotes,28,24,4,0
+Butler,PENN TWP EAST,Registered Voters,,,,1910,,,
+Butler,PENN TWP EAST,Ballots Cast,,,,1235,1029,204,2
+Butler,PENN TWP EAST,Ballots Cast Blank,,,,1,0,1,0
+Butler,PENN TWP EAST,Governor,,DEM,JOSH SHAPIRO,417,296,120,1
+Butler,PENN TWP EAST,Governor,,REP,STACY GARRITY,789,710,78,1
+Butler,PENN TWP EAST,Governor,,LIB,KEN KRAWCHUK,24,21,3,0
+Butler,PENN TWP EAST,Governor,,,Write-ins,2,1,1,0
+Butler,PENN TWP EAST,Governor,,,Overvotes,1,1,0,0
+Butler,PENN TWP EAST,Governor,,,Undervotes,2,0,2,0
+Butler,PENN TWP EAST,U.S. House,16,DEM,JUSTIN WAGNER,385,271,113,1
+Butler,PENN TWP EAST,U.S. House,16,REP,MIKE KELLY,841,751,89,1
+Butler,PENN TWP EAST,U.S. House,16,,Write-ins,4,4,0,0
+Butler,PENN TWP EAST,U.S. House,16,,Overvotes,0,0,0,0
+Butler,PENN TWP EAST,U.S. House,16,,Undervotes,5,3,2,0
+Butler,PENN TWP EAST,State House,8,DEM,RICK TELESZ,375,259,115,1
+Butler,PENN TWP EAST,State House,8,REP,AARON BERNSTINE,848,766,82,0
+Butler,PENN TWP EAST,State House,8,,Write-ins,2,1,1,0
+Butler,PENN TWP EAST,State House,8,,Overvotes,0,0,0,0
+Butler,PENN TWP EAST,State House,8,,Undervotes,10,3,6,1
+Butler,PENN TWP WEST,Registered Voters,,,,1860,,,
+Butler,PENN TWP WEST,Ballots Cast,,,,1160,962,197,1
+Butler,PENN TWP WEST,Ballots Cast Blank,,,,0,0,0,0
+Butler,PENN TWP WEST,Governor,,DEM,JOSH SHAPIRO,412,284,127,1
+Butler,PENN TWP WEST,Governor,,REP,STACY GARRITY,725,661,64,0
+Butler,PENN TWP WEST,Governor,,LIB,KEN KRAWCHUK,20,15,5,0
+Butler,PENN TWP WEST,Governor,,,Write-ins,1,1,0,0
+Butler,PENN TWP WEST,Governor,,,Overvotes,0,0,0,0
+Butler,PENN TWP WEST,Governor,,,Undervotes,2,1,1,0
+Butler,PENN TWP WEST,U.S. House,16,DEM,JUSTIN WAGNER,370,253,116,1
+Butler,PENN TWP WEST,U.S. House,16,REP,MIKE KELLY,786,705,81,0
+Butler,PENN TWP WEST,U.S. House,16,,Write-ins,2,2,0,0
+Butler,PENN TWP WEST,U.S. House,16,,Overvotes,0,0,0,0
+Butler,PENN TWP WEST,U.S. House,16,,Undervotes,2,2,0,0
+Butler,PENN TWP WEST,State House,8,DEM,RICK TELESZ,365,247,117,1
+Butler,PENN TWP WEST,State House,8,REP,AARON BERNSTINE,785,705,80,0
+Butler,PENN TWP WEST,State House,8,,Write-ins,2,2,0,0
+Butler,PENN TWP WEST,State House,8,,Overvotes,0,0,0,0
+Butler,PENN TWP WEST,State House,8,,Undervotes,8,8,0,0
+Butler,SLIPPERY ROCK TWP,Registered Voters,,,,2708,,,
+Butler,SLIPPERY ROCK TWP,Ballots Cast,,,,1418,1151,261,6
+Butler,SLIPPERY ROCK TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,SLIPPERY ROCK TWP,Governor,,DEM,JOSH SHAPIRO,684,480,200,4
+Butler,SLIPPERY ROCK TWP,Governor,,REP,STACY GARRITY,701,642,57,2
+Butler,SLIPPERY ROCK TWP,Governor,,LIB,KEN KRAWCHUK,30,29,1,0
+Butler,SLIPPERY ROCK TWP,Governor,,,Write-ins,0,0,0,0
+Butler,SLIPPERY ROCK TWP,Governor,,,Overvotes,1,0,1,0
+Butler,SLIPPERY ROCK TWP,Governor,,,Undervotes,2,0,2,0
+Butler,SLIPPERY ROCK TWP,U.S. House,16,DEM,JUSTIN WAGNER,655,463,188,4
+Butler,SLIPPERY ROCK TWP,U.S. House,16,REP,MIKE KELLY,756,682,72,2
+Butler,SLIPPERY ROCK TWP,U.S. House,16,,Write-ins,2,2,0,0
+Butler,SLIPPERY ROCK TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,SLIPPERY ROCK TWP,U.S. House,16,,Undervotes,5,4,1,0
+Butler,SLIPPERY ROCK TWP,State House,17,REP,TIM BONNER,957,838,117,2
+Butler,SLIPPERY ROCK TWP,State House,17,,Write-ins,118,99,17,2
+Butler,SLIPPERY ROCK TWP,State House,17,,Overvotes,0,0,0,0
+Butler,SLIPPERY ROCK TWP,State House,17,,Undervotes,343,214,127,2
+Butler,SUMMIT TWP NORTH,Registered Voters,,,,1234,,,
+Butler,SUMMIT TWP NORTH,Ballots Cast,,,,671,568,102,1
+Butler,SUMMIT TWP NORTH,Ballots Cast Blank,,,,0,0,0,0
+Butler,SUMMIT TWP NORTH,Governor,,DEM,JOSH SHAPIRO,242,165,77,0
+Butler,SUMMIT TWP NORTH,Governor,,REP,STACY GARRITY,409,388,20,1
+Butler,SUMMIT TWP NORTH,Governor,,LIB,KEN KRAWCHUK,17,13,4,0
+Butler,SUMMIT TWP NORTH,Governor,,,Write-ins,2,2,0,0
+Butler,SUMMIT TWP NORTH,Governor,,,Overvotes,1,0,1,0
+Butler,SUMMIT TWP NORTH,Governor,,,Undervotes,0,0,0,0
+Butler,SUMMIT TWP NORTH,U.S. House,16,DEM,JUSTIN WAGNER,220,148,72,0
+Butler,SUMMIT TWP NORTH,U.S. House,16,REP,MIKE KELLY,443,414,28,1
+Butler,SUMMIT TWP NORTH,U.S. House,16,,Write-ins,4,4,0,0
+Butler,SUMMIT TWP NORTH,U.S. House,16,,Overvotes,0,0,0,0
+Butler,SUMMIT TWP NORTH,U.S. House,16,,Undervotes,4,2,2,0
+Butler,SUMMIT TWP NORTH,State House,11,REP,MARCI MUSTELLO,555,492,62,1
+Butler,SUMMIT TWP NORTH,State House,11,,Write-ins,44,33,11,0
+Butler,SUMMIT TWP NORTH,State House,11,,Overvotes,0,0,0,0
+Butler,SUMMIT TWP NORTH,State House,11,,Undervotes,72,43,29,0
+Butler,SUMMIT TWP SOUTH,Registered Voters,,,,1772,,,
+Butler,SUMMIT TWP SOUTH,Ballots Cast,,,,1030,887,141,2
+Butler,SUMMIT TWP SOUTH,Ballots Cast Blank,,,,0,0,0,0
+Butler,SUMMIT TWP SOUTH,Governor,,DEM,JOSH SHAPIRO,345,246,99,0
+Butler,SUMMIT TWP SOUTH,Governor,,REP,STACY GARRITY,662,625,35,2
+Butler,SUMMIT TWP SOUTH,Governor,,LIB,KEN KRAWCHUK,17,14,3,0
+Butler,SUMMIT TWP SOUTH,Governor,,,Write-ins,1,0,1,0
+Butler,SUMMIT TWP SOUTH,Governor,,,Overvotes,1,0,1,0
+Butler,SUMMIT TWP SOUTH,Governor,,,Undervotes,4,2,2,0
+Butler,SUMMIT TWP SOUTH,U.S. House,16,DEM,JUSTIN WAGNER,324,227,97,0
+Butler,SUMMIT TWP SOUTH,U.S. House,16,REP,MIKE KELLY,703,657,44,2
+Butler,SUMMIT TWP SOUTH,U.S. House,16,,Write-ins,2,2,0,0
+Butler,SUMMIT TWP SOUTH,U.S. House,16,,Overvotes,0,0,0,0
+Butler,SUMMIT TWP SOUTH,U.S. House,16,,Undervotes,1,1,0,0
+Butler,SUMMIT TWP SOUTH,State House,11,REP,MARCI MUSTELLO,835,759,74,2
+Butler,SUMMIT TWP SOUTH,State House,11,,Write-ins,86,63,23,0
+Butler,SUMMIT TWP SOUTH,State House,11,,Overvotes,0,0,0,0
+Butler,SUMMIT TWP SOUTH,State House,11,,Undervotes,109,65,44,0
+Butler,JACKSON TWP 1,Registered Voters,,,,3177,,,
+Butler,JACKSON TWP 1,Ballots Cast,,,,1908,1466,434,8
+Butler,JACKSON TWP 1,Ballots Cast Blank,,,,0,0,0,0
+Butler,JACKSON TWP 1,Governor,,DEM,JOSH SHAPIRO,909,604,302,3
+Butler,JACKSON TWP 1,Governor,,REP,STACY GARRITY,969,839,125,5
+Butler,JACKSON TWP 1,Governor,,LIB,KEN KRAWCHUK,24,21,3,0
+Butler,JACKSON TWP 1,Governor,,,Write-ins,2,1,1,0
+Butler,JACKSON TWP 1,Governor,,,Overvotes,2,0,2,0
+Butler,JACKSON TWP 1,Governor,,,Undervotes,2,1,1,0
+Butler,JACKSON TWP 1,U.S. House,16,DEM,JUSTIN WAGNER,837,558,276,3
+Butler,JACKSON TWP 1,U.S. House,16,REP,MIKE KELLY,1061,901,156,4
+Butler,JACKSON TWP 1,U.S. House,16,,Write-ins,3,3,0,0
+Butler,JACKSON TWP 1,U.S. House,16,,Overvotes,0,0,0,0
+Butler,JACKSON TWP 1,U.S. House,16,,Undervotes,7,4,2,1
+Butler,JACKSON TWP 1,State House,12,DEM,BRANDON DUKES,863,570,290,3
+Butler,JACKSON TWP 1,State House,12,REP,SCOTT TIMKO,1031,887,140,4
+Butler,JACKSON TWP 1,State House,12,,Write-ins,5,5,0,0
+Butler,JACKSON TWP 1,State House,12,,Overvotes,0,0,0,0
+Butler,JACKSON TWP 1,State House,12,,Undervotes,9,4,4,1
+Butler,JACKSON TWP 2,Registered Voters,,,,1791,,,
+Butler,JACKSON TWP 2,Ballots Cast,,,,1190,852,333,5
+Butler,JACKSON TWP 2,Ballots Cast Blank,,,,0,0,0,0
+Butler,JACKSON TWP 2,Governor,,DEM,JOSH SHAPIRO,624,377,243,4
+Butler,JACKSON TWP 2,Governor,,REP,STACY GARRITY,554,465,88,1
+Butler,JACKSON TWP 2,Governor,,LIB,KEN KRAWCHUK,12,10,2,0
+Butler,JACKSON TWP 2,Governor,,,Write-ins,0,0,0,0
+Butler,JACKSON TWP 2,Governor,,,Overvotes,0,0,0,0
+Butler,JACKSON TWP 2,Governor,,,Undervotes,0,0,0,0
+Butler,JACKSON TWP 2,U.S. House,16,DEM,JUSTIN WAGNER,536,326,206,4
+Butler,JACKSON TWP 2,U.S. House,16,REP,MIKE KELLY,651,523,127,1
+Butler,JACKSON TWP 2,U.S. House,16,,Write-ins,2,2,0,0
+Butler,JACKSON TWP 2,U.S. House,16,,Overvotes,0,0,0,0
+Butler,JACKSON TWP 2,U.S. House,16,,Undervotes,1,1,0,0
+Butler,JACKSON TWP 2,State House,12,DEM,BRANDON DUKES,565,340,221,4
+Butler,JACKSON TWP 2,State House,12,REP,SCOTT TIMKO,619,508,110,1
+Butler,JACKSON TWP 2,State House,12,,Write-ins,3,3,0,0
+Butler,JACKSON TWP 2,State House,12,,Overvotes,1,0,1,0
+Butler,JACKSON TWP 2,State House,12,,Undervotes,2,1,1,0
+Butler,JEFFERSON TWP 1,Registered Voters,,,,1903,,,
+Butler,JEFFERSON TWP 1,Ballots Cast,,,,1149,899,245,5
+Butler,JEFFERSON TWP 1,Ballots Cast Blank,,,,0,0,0,0
+Butler,JEFFERSON TWP 1,Governor,,DEM,JOSH SHAPIRO,389,241,146,2
+Butler,JEFFERSON TWP 1,Governor,,REP,STACY GARRITY,741,645,93,3
+Butler,JEFFERSON TWP 1,Governor,,LIB,KEN KRAWCHUK,14,10,4,0
+Butler,JEFFERSON TWP 1,Governor,,,Write-ins,0,0,0,0
+Butler,JEFFERSON TWP 1,Governor,,,Overvotes,1,0,1,0
+Butler,JEFFERSON TWP 1,Governor,,,Undervotes,4,3,1,0
+Butler,JEFFERSON TWP 1,U.S. House,16,DEM,JUSTIN WAGNER,328,206,121,1
+Butler,JEFFERSON TWP 1,U.S. House,16,REP,MIKE KELLY,811,687,121,3
+Butler,JEFFERSON TWP 1,U.S. House,16,,Write-ins,1,1,0,0
+Butler,JEFFERSON TWP 1,U.S. House,16,,Overvotes,0,0,0,0
+Butler,JEFFERSON TWP 1,U.S. House,16,,Undervotes,9,5,3,1
+Butler,JEFFERSON TWP 1,State House,11,REP,MARCI MUSTELLO,961,792,165,4
+Butler,JEFFERSON TWP 1,State House,11,,Write-ins,65,48,17,0
+Butler,JEFFERSON TWP 1,State House,11,,Overvotes,0,0,0,0
+Butler,JEFFERSON TWP 1,State House,11,,Undervotes,123,59,63,1
+Butler,JEFFERSON TWP 2,Registered Voters,,,,1833,,,
+Butler,JEFFERSON TWP 2,Ballots Cast,,,,1106,895,208,3
+Butler,JEFFERSON TWP 2,Ballots Cast Blank,,,,0,0,0,0
+Butler,JEFFERSON TWP 2,Governor,,DEM,JOSH SHAPIRO,390,256,132,2
+Butler,JEFFERSON TWP 2,Governor,,REP,STACY GARRITY,693,620,72,1
+Butler,JEFFERSON TWP 2,Governor,,LIB,KEN KRAWCHUK,19,16,3,0
+Butler,JEFFERSON TWP 2,Governor,,,Write-ins,0,0,0,0
+Butler,JEFFERSON TWP 2,Governor,,,Overvotes,2,2,0,0
+Butler,JEFFERSON TWP 2,Governor,,,Undervotes,2,1,1,0
+Butler,JEFFERSON TWP 2,U.S. House,16,DEM,JUSTIN WAGNER,342,217,123,2
+Butler,JEFFERSON TWP 2,U.S. House,16,REP,MIKE KELLY,757,671,85,1
+Butler,JEFFERSON TWP 2,U.S. House,16,,Write-ins,1,1,0,0
+Butler,JEFFERSON TWP 2,U.S. House,16,,Overvotes,0,0,0,0
+Butler,JEFFERSON TWP 2,U.S. House,16,,Undervotes,6,6,0,0
+Butler,JEFFERSON TWP 2,State House,11,REP,MARCI MUSTELLO,899,772,125,2
+Butler,JEFFERSON TWP 2,State House,11,,Write-ins,59,43,16,0
+Butler,JEFFERSON TWP 2,State House,11,,Overvotes,0,0,0,0
+Butler,JEFFERSON TWP 2,State House,11,,Undervotes,148,80,67,1
+Butler,LANCASTER TWP,Registered Voters,,,,2879,,,
+Butler,LANCASTER TWP,Ballots Cast,,,,1902,1482,412,8
+Butler,LANCASTER TWP,Ballots Cast Blank,,,,1,1,0,0
+Butler,LANCASTER TWP,Governor,,DEM,JOSH SHAPIRO,825,527,292,6
+Butler,LANCASTER TWP,Governor,,REP,STACY GARRITY,1048,929,117,2
+Butler,LANCASTER TWP,Governor,,LIB,KEN KRAWCHUK,25,22,3,0
+Butler,LANCASTER TWP,Governor,,,Write-ins,2,2,0,0
+Butler,LANCASTER TWP,Governor,,,Overvotes,0,0,0,0
+Butler,LANCASTER TWP,Governor,,,Undervotes,2,2,0,0
+Butler,LANCASTER TWP,U.S. House,16,DEM,JUSTIN WAGNER,747,474,266,7
+Butler,LANCASTER TWP,U.S. House,16,REP,MIKE KELLY,1146,1001,144,1
+Butler,LANCASTER TWP,U.S. House,16,,Write-ins,6,5,1,0
+Butler,LANCASTER TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,LANCASTER TWP,U.S. House,16,,Undervotes,3,2,1,0
+Butler,LANCASTER TWP,State House,8,DEM,RICK TELESZ,757,486,266,5
+Butler,LANCASTER TWP,State House,8,REP,AARON BERNSTINE,1131,989,142,0
+Butler,LANCASTER TWP,State House,8,,Write-ins,3,3,0,0
+Butler,LANCASTER TWP,State House,8,,Overvotes,0,0,0,0
+Butler,LANCASTER TWP,State House,8,,Undervotes,11,4,4,3
+Butler,MARION TWP,Registered Voters,,,,750,,,
+Butler,MARION TWP,Ballots Cast,,,,437,373,63,1
+Butler,MARION TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,MARION TWP,Governor,,DEM,JOSH SHAPIRO,147,103,43,1
+Butler,MARION TWP,Governor,,REP,STACY GARRITY,282,265,17,0
+Butler,MARION TWP,Governor,,LIB,KEN KRAWCHUK,6,5,1,0
+Butler,MARION TWP,Governor,,,Write-ins,0,0,0,0
+Butler,MARION TWP,Governor,,,Overvotes,0,0,0,0
+Butler,MARION TWP,Governor,,,Undervotes,2,0,2,0
+Butler,MARION TWP,U.S. House,16,DEM,JUSTIN WAGNER,136,94,41,1
+Butler,MARION TWP,U.S. House,16,REP,MIKE KELLY,299,277,22,0
+Butler,MARION TWP,U.S. House,16,,Write-ins,0,0,0,0
+Butler,MARION TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,MARION TWP,U.S. House,16,,Undervotes,2,2,0,0
+Butler,MARION TWP,State House,17,REP,TIM BONNER,349,315,34,0
+Butler,MARION TWP,State House,17,,Write-ins,8,4,3,1
+Butler,MARION TWP,State House,17,,Overvotes,0,0,0,0
+Butler,MARION TWP,State House,17,,Undervotes,80,54,26,0
+Butler,HARMONY BORO,Registered Voters,,,,708,,,
+Butler,HARMONY BORO,Ballots Cast,,,,464,377,85,2
+Butler,HARMONY BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,HARMONY BORO,Governor,,DEM,JOSH SHAPIRO,251,183,67,1
+Butler,HARMONY BORO,Governor,,REP,STACY GARRITY,204,186,17,1
+Butler,HARMONY BORO,Governor,,LIB,KEN KRAWCHUK,6,5,1,0
+Butler,HARMONY BORO,Governor,,,Write-ins,1,1,0,0
+Butler,HARMONY BORO,Governor,,,Overvotes,1,1,0,0
+Butler,HARMONY BORO,Governor,,,Undervotes,1,1,0,0
+Butler,HARMONY BORO,U.S. House,16,DEM,JUSTIN WAGNER,230,164,66,0
+Butler,HARMONY BORO,U.S. House,16,REP,MIKE KELLY,231,210,19,2
+Butler,HARMONY BORO,U.S. House,16,,Write-ins,0,0,0,0
+Butler,HARMONY BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,HARMONY BORO,U.S. House,16,,Undervotes,3,3,0,0
+Butler,HARMONY BORO,State House,12,DEM,BRANDON DUKES,239,173,65,1
+Butler,HARMONY BORO,State House,12,REP,SCOTT TIMKO,223,203,19,1
+Butler,HARMONY BORO,State House,12,,Write-ins,1,1,0,0
+Butler,HARMONY BORO,State House,12,,Overvotes,0,0,0,0
+Butler,HARMONY BORO,State House,12,,Undervotes,1,0,1,0
+Butler,HARRISVILLE BORO,Registered Voters,,,,566,,,
+Butler,HARRISVILLE BORO,Ballots Cast,,,,311,270,40,1
+Butler,HARRISVILLE BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,HARRISVILLE BORO,Governor,,DEM,JOSH SHAPIRO,120,92,27,1
+Butler,HARRISVILLE BORO,Governor,,REP,STACY GARRITY,182,170,12,0
+Butler,HARRISVILLE BORO,Governor,,LIB,KEN KRAWCHUK,8,8,0,0
+Butler,HARRISVILLE BORO,Governor,,,Write-ins,0,0,0,0
+Butler,HARRISVILLE BORO,Governor,,,Overvotes,1,0,1,0
+Butler,HARRISVILLE BORO,Governor,,,Undervotes,0,0,0,0
+Butler,HARRISVILLE BORO,U.S. House,16,DEM,JUSTIN WAGNER,102,81,20,1
+Butler,HARRISVILLE BORO,U.S. House,16,REP,MIKE KELLY,209,189,20,0
+Butler,HARRISVILLE BORO,U.S. House,16,,Write-ins,0,0,0,0
+Butler,HARRISVILLE BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,HARRISVILLE BORO,U.S. House,16,,Undervotes,0,0,0,0
+Butler,HARRISVILLE BORO,State House,17,REP,TIM BONNER,246,220,26,0
+Butler,HARRISVILLE BORO,State House,17,,Write-ins,15,13,2,0
+Butler,HARRISVILLE BORO,State House,17,,Overvotes,0,0,0,0
+Butler,HARRISVILLE BORO,State House,17,,Undervotes,50,37,12,1
+Butler,KARNS CITY BORO,Registered Voters,,,,111,,,
+Butler,KARNS CITY BORO,Ballots Cast,,,,47,43,4,0
+Butler,KARNS CITY BORO,Ballots Cast Blank,,,,1,1,0,0
+Butler,KARNS CITY BORO,Governor,,DEM,JOSH SHAPIRO,11,9,2,0
+Butler,KARNS CITY BORO,Governor,,REP,STACY GARRITY,29,27,2,0
+Butler,KARNS CITY BORO,Governor,,LIB,KEN KRAWCHUK,3,3,0,0
+Butler,KARNS CITY BORO,Governor,,,Write-ins,2,2,0,0
+Butler,KARNS CITY BORO,Governor,,,Overvotes,1,1,0,0
+Butler,KARNS CITY BORO,Governor,,,Undervotes,1,1,0,0
+Butler,KARNS CITY BORO,U.S. House,16,DEM,JUSTIN WAGNER,10,8,2,0
+Butler,KARNS CITY BORO,U.S. House,16,REP,MIKE KELLY,34,32,2,0
+Butler,KARNS CITY BORO,U.S. House,16,,Write-ins,2,2,0,0
+Butler,KARNS CITY BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,KARNS CITY BORO,U.S. House,16,,Undervotes,1,1,0,0
+Butler,KARNS CITY BORO,State House,17,REP,TIM BONNER,35,33,2,0
+Butler,KARNS CITY BORO,State House,17,,Write-ins,4,4,0,0
+Butler,KARNS CITY BORO,State House,17,,Overvotes,0,0,0,0
+Butler,KARNS CITY BORO,State House,17,,Undervotes,8,6,2,0
+Butler,MARS BORO,Registered Voters,,,,1049,,,
+Butler,MARS BORO,Ballots Cast,,,,700,549,150,1
+Butler,MARS BORO,Ballots Cast Blank,,,,5,0,5,0
+Butler,MARS BORO,Governor,,DEM,JOSH SHAPIRO,354,260,93,1
+Butler,MARS BORO,Governor,,REP,STACY GARRITY,315,271,44,0
+Butler,MARS BORO,Governor,,LIB,KEN KRAWCHUK,17,11,6,0
+Butler,MARS BORO,Governor,,,Write-ins,1,1,0,0
+Butler,MARS BORO,Governor,,,Overvotes,0,0,0,0
+Butler,MARS BORO,Governor,,,Undervotes,13,6,7,0
+Butler,MARS BORO,U.S. House,16,DEM,JUSTIN WAGNER,306,230,75,1
+Butler,MARS BORO,U.S. House,16,REP,MIKE KELLY,379,311,68,0
+Butler,MARS BORO,U.S. House,16,,Write-ins,2,2,0,0
+Butler,MARS BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,MARS BORO,U.S. House,16,,Undervotes,13,6,7,0
+Butler,MARS BORO,State House,12,DEM,BRANDON DUKES,328,242,85,1
+Butler,MARS BORO,State House,12,REP,SCOTT TIMKO,348,292,56,0
+Butler,MARS BORO,State House,12,,Write-ins,3,2,1,0
+Butler,MARS BORO,State House,12,,Overvotes,0,0,0,0
+Butler,MARS BORO,State House,12,,Undervotes,21,13,8,0
+Butler,MARS BORO,Referendum,,,Yes,540,442,97,1
+Butler,MARS BORO,Referendum,,,No,138,100,38,0
+Butler,MARS BORO,Referendum,,,Overvotes,0,0,0,0
+Butler,MARS BORO,Referendum,,,Undervotes,22,7,15,0
+Butler,VENANGO TWP,Registered Voters,,,,562,,,
+Butler,VENANGO TWP,Ballots Cast,,,,274,246,27,1
+Butler,VENANGO TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,VENANGO TWP,Governor,,DEM,JOSH SHAPIRO,76,59,17,0
+Butler,VENANGO TWP,Governor,,REP,STACY GARRITY,189,179,9,1
+Butler,VENANGO TWP,Governor,,LIB,KEN KRAWCHUK,8,7,1,0
+Butler,VENANGO TWP,Governor,,,Write-ins,1,1,0,0
+Butler,VENANGO TWP,Governor,,,Overvotes,0,0,0,0
+Butler,VENANGO TWP,Governor,,,Undervotes,0,0,0,0
+Butler,VENANGO TWP,U.S. House,16,DEM,JUSTIN WAGNER,71,55,16,0
+Butler,VENANGO TWP,U.S. House,16,REP,MIKE KELLY,201,189,11,1
+Butler,VENANGO TWP,U.S. House,16,,Write-ins,0,0,0,0
+Butler,VENANGO TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,VENANGO TWP,U.S. House,16,,Undervotes,2,2,0,0
+Butler,VENANGO TWP,State House,17,REP,TIM BONNER,234,217,16,1
+Butler,VENANGO TWP,State House,17,,Write-ins,12,8,4,0
+Butler,VENANGO TWP,State House,17,,Overvotes,0,0,0,0
+Butler,VENANGO TWP,State House,17,,Undervotes,28,21,7,0
+Butler,WASHINGTON TWP,Registered Voters,,,,787,,,
+Butler,WASHINGTON TWP,Ballots Cast,,,,440,383,56,1
+Butler,WASHINGTON TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,WASHINGTON TWP,Governor,,DEM,JOSH SHAPIRO,131,94,37,0
+Butler,WASHINGTON TWP,Governor,,REP,STACY GARRITY,297,280,16,1
+Butler,WASHINGTON TWP,Governor,,LIB,KEN KRAWCHUK,8,7,1,0
+Butler,WASHINGTON TWP,Governor,,,Write-ins,0,0,0,0
+Butler,WASHINGTON TWP,Governor,,,Overvotes,2,1,1,0
+Butler,WASHINGTON TWP,Governor,,,Undervotes,2,1,1,0
+Butler,WASHINGTON TWP,U.S. House,16,DEM,JUSTIN WAGNER,124,85,39,0
+Butler,WASHINGTON TWP,U.S. House,16,REP,MIKE KELLY,312,294,17,1
+Butler,WASHINGTON TWP,U.S. House,16,,Write-ins,3,3,0,0
+Butler,WASHINGTON TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,WASHINGTON TWP,U.S. House,16,,Undervotes,1,1,0,0
+Butler,WASHINGTON TWP,State House,17,REP,TIM BONNER,363,336,27,0
+Butler,WASHINGTON TWP,State House,17,,Write-ins,10,8,2,0
+Butler,WASHINGTON TWP,State House,17,,Overvotes,0,0,0,0
+Butler,WASHINGTON TWP,State House,17,,Undervotes,67,39,27,1
+Butler,WINFIELD TWP,Registered Voters,,,,2499,,,
+Butler,WINFIELD TWP,Ballots Cast,,,,1503,1228,275,0
+Butler,WINFIELD TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,WINFIELD TWP,Governor,,DEM,JOSH SHAPIRO,495,305,190,0
+Butler,WINFIELD TWP,Governor,,REP,STACY GARRITY,980,900,80,0
+Butler,WINFIELD TWP,Governor,,LIB,KEN KRAWCHUK,23,19,4,0
+Butler,WINFIELD TWP,Governor,,,Write-ins,1,1,0,0
+Butler,WINFIELD TWP,Governor,,,Overvotes,3,2,1,0
+Butler,WINFIELD TWP,Governor,,,Undervotes,1,1,0,0
+Butler,WINFIELD TWP,U.S. House,16,DEM,JUSTIN WAGNER,448,283,165,0
+Butler,WINFIELD TWP,U.S. House,16,REP,MIKE KELLY,1043,936,107,0
+Butler,WINFIELD TWP,U.S. House,16,,Write-ins,4,4,0,0
+Butler,WINFIELD TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,WINFIELD TWP,U.S. House,16,,Undervotes,8,5,3,0
+Butler,WINFIELD TWP,State House,11,REP,MARCI MUSTELLO,1223,1067,156,0
+Butler,WINFIELD TWP,State House,11,,Write-ins,112,81,31,0
+Butler,WINFIELD TWP,State House,11,,Overvotes,0,0,0,0
+Butler,WINFIELD TWP,State House,11,,Undervotes,168,80,88,0
+Butler,WORTH TWP,Registered Voters,,,,1092,,,
+Butler,WORTH TWP,Ballots Cast,,,,665,571,93,1
+Butler,WORTH TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,WORTH TWP,Governor,,DEM,JOSH SHAPIRO,228,156,72,0
+Butler,WORTH TWP,Governor,,REP,STACY GARRITY,425,403,21,1
+Butler,WORTH TWP,Governor,,LIB,KEN KRAWCHUK,11,11,0,0
+Butler,WORTH TWP,Governor,,,Write-ins,0,0,0,0
+Butler,WORTH TWP,Governor,,,Overvotes,0,0,0,0
+Butler,WORTH TWP,Governor,,,Undervotes,1,1,0,0
+Butler,WORTH TWP,U.S. House,16,DEM,JUSTIN WAGNER,201,139,62,0
+Butler,WORTH TWP,U.S. House,16,REP,MIKE KELLY,463,431,31,1
+Butler,WORTH TWP,U.S. House,16,,Write-ins,0,0,0,0
+Butler,WORTH TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,WORTH TWP,U.S. House,16,,Undervotes,1,1,0,0
+Butler,WORTH TWP,State House,8,DEM,RICK TELESZ,210,144,66,0
+Butler,WORTH TWP,State House,8,REP,AARON BERNSTINE,452,424,27,1
+Butler,WORTH TWP,State House,8,,Write-ins,1,1,0,0
+Butler,WORTH TWP,State House,8,,Overvotes,0,0,0,0
+Butler,WORTH TWP,State House,8,,Undervotes,2,2,0,0
+Butler,BRUIN BORO,Registered Voters,,,,250,,,
+Butler,BRUIN BORO,Ballots Cast,,,,130,124,6,0
+Butler,BRUIN BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,BRUIN BORO,Governor,,DEM,JOSH SHAPIRO,35,34,1,0
+Butler,BRUIN BORO,Governor,,REP,STACY GARRITY,91,87,4,0
+Butler,BRUIN BORO,Governor,,LIB,KEN KRAWCHUK,2,1,1,0
+Butler,BRUIN BORO,Governor,,,Write-ins,0,0,0,0
+Butler,BRUIN BORO,Governor,,,Overvotes,0,0,0,0
+Butler,BRUIN BORO,Governor,,,Undervotes,2,2,0,0
+Butler,BRUIN BORO,U.S. House,16,DEM,JUSTIN WAGNER,27,27,0,0
+Butler,BRUIN BORO,U.S. House,16,REP,MIKE KELLY,103,97,6,0
+Butler,BRUIN BORO,U.S. House,16,,Write-ins,0,0,0,0
+Butler,BRUIN BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BRUIN BORO,U.S. House,16,,Undervotes,0,0,0,0
+Butler,BRUIN BORO,State House,17,REP,TIM BONNER,112,106,6,0
+Butler,BRUIN BORO,State House,17,,Write-ins,2,2,0,0
+Butler,BRUIN BORO,State House,17,,Overvotes,0,0,0,0
+Butler,BRUIN BORO,State House,17,,Undervotes,16,16,0,0
+Butler,CALLERY BORO,Registered Voters,,,,252,,,
+Butler,CALLERY BORO,Ballots Cast,,,,150,124,22,4
+Butler,CALLERY BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,CALLERY BORO,Governor,,DEM,JOSH SHAPIRO,52,33,16,3
+Butler,CALLERY BORO,Governor,,REP,STACY GARRITY,95,88,6,1
+Butler,CALLERY BORO,Governor,,LIB,KEN KRAWCHUK,2,2,0,0
+Butler,CALLERY BORO,Governor,,,Write-ins,0,0,0,0
+Butler,CALLERY BORO,Governor,,,Overvotes,0,0,0,0
+Butler,CALLERY BORO,Governor,,,Undervotes,1,1,0,0
+Butler,CALLERY BORO,U.S. House,16,DEM,JUSTIN WAGNER,52,34,15,3
+Butler,CALLERY BORO,U.S. House,16,REP,MIKE KELLY,94,87,6,1
+Butler,CALLERY BORO,U.S. House,16,,Write-ins,1,1,0,0
+Butler,CALLERY BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CALLERY BORO,U.S. House,16,,Undervotes,3,2,1,0
+Butler,CALLERY BORO,State House,12,DEM,BRANDON DUKES,51,33,15,3
+Butler,CALLERY BORO,State House,12,REP,SCOTT TIMKO,98,91,6,1
+Butler,CALLERY BORO,State House,12,,Write-ins,0,0,0,0
+Butler,CALLERY BORO,State House,12,,Overvotes,0,0,0,0
+Butler,CALLERY BORO,State House,12,,Undervotes,1,0,1,0
+Butler,CHERRY VALLEY BORO,Registered Voters,,,,51,,,
+Butler,CHERRY VALLEY BORO,Ballots Cast,,,,26,24,2,0
+Butler,CHERRY VALLEY BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,CHERRY VALLEY BORO,Governor,,DEM,JOSH SHAPIRO,10,10,0,0
+Butler,CHERRY VALLEY BORO,Governor,,REP,STACY GARRITY,14,13,1,0
+Butler,CHERRY VALLEY BORO,Governor,,LIB,KEN KRAWCHUK,2,1,1,0
+Butler,CHERRY VALLEY BORO,Governor,,,Write-ins,0,0,0,0
+Butler,CHERRY VALLEY BORO,Governor,,,Overvotes,0,0,0,0
+Butler,CHERRY VALLEY BORO,Governor,,,Undervotes,0,0,0,0
+Butler,CHERRY VALLEY BORO,U.S. House,16,DEM,JUSTIN WAGNER,10,9,1,0
+Butler,CHERRY VALLEY BORO,U.S. House,16,REP,MIKE KELLY,14,13,1,0
+Butler,CHERRY VALLEY BORO,U.S. House,16,,Write-ins,0,0,0,0
+Butler,CHERRY VALLEY BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CHERRY VALLEY BORO,U.S. House,16,,Undervotes,2,2,0,0
+Butler,CHERRY VALLEY BORO,State House,17,REP,TIM BONNER,19,17,2,0
+Butler,CHERRY VALLEY BORO,State House,17,,Write-ins,0,0,0,0
+Butler,CHERRY VALLEY BORO,State House,17,,Overvotes,0,0,0,0
+Butler,CHERRY VALLEY BORO,State House,17,,Undervotes,7,7,0,0
+Butler,CHICORA BORO,Registered Voters,,,,583,,,
+Butler,CHICORA BORO,Ballots Cast,,,,326,306,18,2
+Butler,CHICORA BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,CHICORA BORO,Governor,,DEM,JOSH SHAPIRO,111,97,13,1
+Butler,CHICORA BORO,Governor,,REP,STACY GARRITY,203,199,4,0
+Butler,CHICORA BORO,Governor,,LIB,KEN KRAWCHUK,10,9,0,1
+Butler,CHICORA BORO,Governor,,,Write-ins,0,0,0,0
+Butler,CHICORA BORO,Governor,,,Overvotes,1,1,0,0
+Butler,CHICORA BORO,Governor,,,Undervotes,1,0,1,0
+Butler,CHICORA BORO,U.S. House,16,DEM,JUSTIN WAGNER,100,85,14,1
+Butler,CHICORA BORO,U.S. House,16,REP,MIKE KELLY,223,218,4,1
+Butler,CHICORA BORO,U.S. House,16,,Write-ins,0,0,0,0
+Butler,CHICORA BORO,U.S. House,16,,Overvotes,1,1,0,0
+Butler,CHICORA BORO,U.S. House,16,,Undervotes,2,2,0,0
+Butler,CHICORA BORO,State House,11,REP,MARCI MUSTELLO,279,270,8,1
+Butler,CHICORA BORO,State House,11,,Write-ins,19,17,2,0
+Butler,CHICORA BORO,State House,11,,Overvotes,0,0,0,0
+Butler,CHICORA BORO,State House,11,,Undervotes,28,19,8,1
+Butler,CONNOQUENESSING BORO,Registered Voters,,,,752,,,
+Butler,CONNOQUENESSING BORO,Ballots Cast,,,,452,373,77,2
+Butler,CONNOQUENESSING BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,CONNOQUENESSING BORO,Governor,,DEM,JOSH SHAPIRO,212,146,64,2
+Butler,CONNOQUENESSING BORO,Governor,,REP,STACY GARRITY,231,219,12,0
+Butler,CONNOQUENESSING BORO,Governor,,LIB,KEN KRAWCHUK,7,7,0,0
+Butler,CONNOQUENESSING BORO,Governor,,,Write-ins,0,0,0,0
+Butler,CONNOQUENESSING BORO,Governor,,,Overvotes,0,0,0,0
+Butler,CONNOQUENESSING BORO,Governor,,,Undervotes,2,1,1,0
+Butler,CONNOQUENESSING BORO,U.S. House,16,DEM,JUSTIN WAGNER,197,134,61,2
+Butler,CONNOQUENESSING BORO,U.S. House,16,REP,MIKE KELLY,254,238,16,0
+Butler,CONNOQUENESSING BORO,U.S. House,16,,Write-ins,0,0,0,0
+Butler,CONNOQUENESSING BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CONNOQUENESSING BORO,U.S. House,16,,Undervotes,1,1,0,0
+Butler,CONNOQUENESSING BORO,State House,8,DEM,RICK TELESZ,190,128,61,1
+Butler,CONNOQUENESSING BORO,State House,8,REP,AARON BERNSTINE,261,245,16,0
+Butler,CONNOQUENESSING BORO,State House,8,,Write-ins,0,0,0,0
+Butler,CONNOQUENESSING BORO,State House,8,,Overvotes,0,0,0,0
+Butler,CONNOQUENESSING BORO,State House,8,,Undervotes,1,0,0,1
+Butler,EAST BUTLER BORO,Registered Voters,,,,502,,,
+Butler,EAST BUTLER BORO,Ballots Cast,,,,283,262,21,0
+Butler,EAST BUTLER BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,EAST BUTLER BORO,Governor,,DEM,JOSH SHAPIRO,104,88,16,0
+Butler,EAST BUTLER BORO,Governor,,REP,STACY GARRITY,176,171,5,0
+Butler,EAST BUTLER BORO,Governor,,LIB,KEN KRAWCHUK,3,3,0,0
+Butler,EAST BUTLER BORO,Governor,,,Write-ins,0,0,0,0
+Butler,EAST BUTLER BORO,Governor,,,Overvotes,0,0,0,0
+Butler,EAST BUTLER BORO,Governor,,,Undervotes,0,0,0,0
+Butler,EAST BUTLER BORO,U.S. House,16,DEM,JUSTIN WAGNER,102,87,15,0
+Butler,EAST BUTLER BORO,U.S. House,16,REP,MIKE KELLY,179,174,5,0
+Butler,EAST BUTLER BORO,U.S. House,16,,Write-ins,0,0,0,0
+Butler,EAST BUTLER BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,EAST BUTLER BORO,U.S. House,16,,Undervotes,2,1,1,0
+Butler,EAST BUTLER BORO,State House,11,REP,MARCI MUSTELLO,231,224,7,0
+Butler,EAST BUTLER BORO,State House,11,,Write-ins,26,22,4,0
+Butler,EAST BUTLER BORO,State House,11,,Overvotes,0,0,0,0
+Butler,EAST BUTLER BORO,State House,11,,Undervotes,26,16,10,0
+Butler,EAU CLAIRE BORO,Registered Voters,,,,156,,,
+Butler,EAU CLAIRE BORO,Ballots Cast,,,,84,77,7,0
+Butler,EAU CLAIRE BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,EAU CLAIRE BORO,Governor,,DEM,JOSH SHAPIRO,38,31,7,0
+Butler,EAU CLAIRE BORO,Governor,,REP,STACY GARRITY,45,45,0,0
+Butler,EAU CLAIRE BORO,Governor,,LIB,KEN KRAWCHUK,1,1,0,0
+Butler,EAU CLAIRE BORO,Governor,,,Write-ins,0,0,0,0
+Butler,EAU CLAIRE BORO,Governor,,,Overvotes,0,0,0,0
+Butler,EAU CLAIRE BORO,Governor,,,Undervotes,0,0,0,0
+Butler,EAU CLAIRE BORO,U.S. House,16,DEM,JUSTIN WAGNER,34,28,6,0
+Butler,EAU CLAIRE BORO,U.S. House,16,REP,MIKE KELLY,50,49,1,0
+Butler,EAU CLAIRE BORO,U.S. House,16,,Write-ins,0,0,0,0
+Butler,EAU CLAIRE BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,EAU CLAIRE BORO,U.S. House,16,,Undervotes,0,0,0,0
+Butler,EAU CLAIRE BORO,State House,17,REP,TIM BONNER,62,59,3,0
+Butler,EAU CLAIRE BORO,State House,17,,Write-ins,8,8,0,0
+Butler,EAU CLAIRE BORO,State House,17,,Overvotes,0,0,0,0
+Butler,EAU CLAIRE BORO,State House,17,,Undervotes,14,10,4,0
+Butler,EVANS CITY BORO,Registered Voters,,,,1191,,,
+Butler,EVANS CITY BORO,Ballots Cast,,,,758,653,103,2
+Butler,EVANS CITY BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,EVANS CITY BORO,Governor,,DEM,JOSH SHAPIRO,351,272,78,1
+Butler,EVANS CITY BORO,Governor,,REP,STACY GARRITY,392,369,22,1
+Butler,EVANS CITY BORO,Governor,,LIB,KEN KRAWCHUK,11,8,3,0
+Butler,EVANS CITY BORO,Governor,,,Write-ins,3,3,0,0
+Butler,EVANS CITY BORO,Governor,,,Overvotes,0,0,0,0
+Butler,EVANS CITY BORO,Governor,,,Undervotes,1,1,0,0
+Butler,EVANS CITY BORO,U.S. House,16,DEM,JUSTIN WAGNER,336,256,79,1
+Butler,EVANS CITY BORO,U.S. House,16,REP,MIKE KELLY,418,393,24,1
+Butler,EVANS CITY BORO,U.S. House,16,,Write-ins,2,2,0,0
+Butler,EVANS CITY BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,EVANS CITY BORO,U.S. House,16,,Undervotes,2,2,0,0
+Butler,EVANS CITY BORO,State House,12,DEM,BRANDON DUKES,341,260,80,1
+Butler,EVANS CITY BORO,State House,12,REP,SCOTT TIMKO,414,390,23,1
+Butler,EVANS CITY BORO,State House,12,,Write-ins,3,3,0,0
+Butler,EVANS CITY BORO,State House,12,,Overvotes,0,0,0,0
+Butler,EVANS CITY BORO,State House,12,,Undervotes,0,0,0,0
+Butler,FAIRVIEW BORO,Registered Voters,,,,101,,,
+Butler,FAIRVIEW BORO,Ballots Cast,,,,55,50,5,0
+Butler,FAIRVIEW BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,FAIRVIEW BORO,Governor,,DEM,JOSH SHAPIRO,25,21,4,0
+Butler,FAIRVIEW BORO,Governor,,REP,STACY GARRITY,27,26,1,0
+Butler,FAIRVIEW BORO,Governor,,LIB,KEN KRAWCHUK,3,3,0,0
+Butler,FAIRVIEW BORO,Governor,,,Write-ins,0,0,0,0
+Butler,FAIRVIEW BORO,Governor,,,Overvotes,0,0,0,0
+Butler,FAIRVIEW BORO,Governor,,,Undervotes,0,0,0,0
+Butler,FAIRVIEW BORO,U.S. House,16,DEM,JUSTIN WAGNER,22,18,4,0
+Butler,FAIRVIEW BORO,U.S. House,16,REP,MIKE KELLY,31,30,1,0
+Butler,FAIRVIEW BORO,U.S. House,16,,Write-ins,0,0,0,0
+Butler,FAIRVIEW BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,FAIRVIEW BORO,U.S. House,16,,Undervotes,2,2,0,0
+Butler,FAIRVIEW BORO,State House,17,REP,TIM BONNER,41,37,4,0
+Butler,FAIRVIEW BORO,State House,17,,Write-ins,1,1,0,0
+Butler,FAIRVIEW BORO,State House,17,,Overvotes,0,0,0,0
+Butler,FAIRVIEW BORO,State House,17,,Undervotes,13,12,1,0
+Butler,BUTLER CITY 2,Registered Voters,,,,960,,,
+Butler,BUTLER CITY 2,Ballots Cast,,,,394,307,85,2
+Butler,BUTLER CITY 2,Ballots Cast Blank,,,,0,0,0,0
+Butler,BUTLER CITY 2,Governor,,DEM,JOSH SHAPIRO,234,168,64,2
+Butler,BUTLER CITY 2,Governor,,REP,STACY GARRITY,149,130,19,0
+Butler,BUTLER CITY 2,Governor,,LIB,KEN KRAWCHUK,7,6,1,0
+Butler,BUTLER CITY 2,Governor,,,Write-ins,0,0,0,0
+Butler,BUTLER CITY 2,Governor,,,Overvotes,0,0,0,0
+Butler,BUTLER CITY 2,Governor,,,Undervotes,4,3,1,0
+Butler,BUTLER CITY 2,U.S. House,16,DEM,JUSTIN WAGNER,229,166,61,2
+Butler,BUTLER CITY 2,U.S. House,16,REP,MIKE KELLY,161,139,22,0
+Butler,BUTLER CITY 2,U.S. House,16,,Write-ins,2,2,0,0
+Butler,BUTLER CITY 2,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BUTLER CITY 2,U.S. House,16,,Undervotes,2,0,2,0
+Butler,BUTLER CITY 2,State House,11,REP,MARCI MUSTELLO,244,196,48,0
+Butler,BUTLER CITY 2,State House,11,,Write-ins,92,71,20,1
+Butler,BUTLER CITY 2,State House,11,,Overvotes,0,0,0,0
+Butler,BUTLER CITY 2,State House,11,,Undervotes,58,40,17,1
+Butler,BUTLER CITY 3,Registered Voters,,,,1392,,,
+Butler,BUTLER CITY 3,Ballots Cast,,,,466,357,109,0
+Butler,BUTLER CITY 3,Ballots Cast Blank,,,,0,0,0,0
+Butler,BUTLER CITY 3,Governor,,DEM,JOSH SHAPIRO,271,184,87,0
+Butler,BUTLER CITY 3,Governor,,REP,STACY GARRITY,181,162,19,0
+Butler,BUTLER CITY 3,Governor,,LIB,KEN KRAWCHUK,13,11,2,0
+Butler,BUTLER CITY 3,Governor,,,Write-ins,0,0,0,0
+Butler,BUTLER CITY 3,Governor,,,Overvotes,0,0,0,0
+Butler,BUTLER CITY 3,Governor,,,Undervotes,1,0,1,0
+Butler,BUTLER CITY 3,U.S. House,16,DEM,JUSTIN WAGNER,261,186,75,0
+Butler,BUTLER CITY 3,U.S. House,16,REP,MIKE KELLY,201,170,31,0
+Butler,BUTLER CITY 3,U.S. House,16,,Write-ins,1,0,1,0
+Butler,BUTLER CITY 3,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BUTLER CITY 3,U.S. House,16,,Undervotes,3,1,2,0
+Butler,BUTLER CITY 3,State House,11,REP,MARCI MUSTELLO,312,251,61,0
+Butler,BUTLER CITY 3,State House,11,,Write-ins,60,44,16,0
+Butler,BUTLER CITY 3,State House,11,,Overvotes,0,0,0,0
+Butler,BUTLER CITY 3,State House,11,,Undervotes,94,62,32,0
+Butler,BUTLER CITY 4,Registered Voters,,,,1641,,,
+Butler,BUTLER CITY 4,Ballots Cast,,,,850,681,167,2
+Butler,BUTLER CITY 4,Ballots Cast Blank,,,,0,0,0,0
+Butler,BUTLER CITY 4,Governor,,DEM,JOSH SHAPIRO,517,377,139,1
+Butler,BUTLER CITY 4,Governor,,REP,STACY GARRITY,311,287,23,1
+Butler,BUTLER CITY 4,Governor,,LIB,KEN KRAWCHUK,15,14,1,0
+Butler,BUTLER CITY 4,Governor,,,Write-ins,0,0,0,0
+Butler,BUTLER CITY 4,Governor,,,Overvotes,2,0,2,0
+Butler,BUTLER CITY 4,Governor,,,Undervotes,5,3,2,0
+Butler,BUTLER CITY 4,U.S. House,16,DEM,JUSTIN WAGNER,486,359,127,0
+Butler,BUTLER CITY 4,U.S. House,16,REP,MIKE KELLY,356,314,40,2
+Butler,BUTLER CITY 4,U.S. House,16,,Write-ins,3,3,0,0
+Butler,BUTLER CITY 4,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BUTLER CITY 4,U.S. House,16,,Undervotes,5,5,0,0
+Butler,BUTLER CITY 4,State House,11,REP,MARCI MUSTELLO,528,454,73,1
+Butler,BUTLER CITY 4,State House,11,,Write-ins,181,134,47,0
+Butler,BUTLER CITY 4,State House,11,,Overvotes,0,0,0,0
+Butler,BUTLER CITY 4,State House,11,,Undervotes,141,93,47,1
+Butler,BUTLER CITY 5,Registered Voters,,,,2169,,,
+Butler,BUTLER CITY 5,Ballots Cast,,,,942,756,183,3
+Butler,BUTLER CITY 5,Ballots Cast Blank,,,,0,0,0,0
+Butler,BUTLER CITY 5,Governor,,DEM,JOSH SHAPIRO,521,383,137,1
+Butler,BUTLER CITY 5,Governor,,REP,STACY GARRITY,381,342,37,2
+Butler,BUTLER CITY 5,Governor,,LIB,KEN KRAWCHUK,25,22,3,0
+Butler,BUTLER CITY 5,Governor,,,Write-ins,5,5,0,0
+Butler,BUTLER CITY 5,Governor,,,Overvotes,2,0,2,0
+Butler,BUTLER CITY 5,Governor,,,Undervotes,8,4,4,0
+Butler,BUTLER CITY 5,U.S. House,16,DEM,JUSTIN WAGNER,508,378,129,1
+Butler,BUTLER CITY 5,U.S. House,16,REP,MIKE KELLY,426,372,53,1
+Butler,BUTLER CITY 5,U.S. House,16,,Write-ins,4,2,1,1
+Butler,BUTLER CITY 5,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BUTLER CITY 5,U.S. House,16,,Undervotes,4,4,0,0
+Butler,BUTLER CITY 5,State House,11,REP,MARCI MUSTELLO,632,532,98,2
+Butler,BUTLER CITY 5,State House,11,,Write-ins,168,125,43,0
+Butler,BUTLER CITY 5,State House,11,,Overvotes,0,0,0,0
+Butler,BUTLER CITY 5,State House,11,,Undervotes,142,99,42,1
+Butler,CRANBERRY TWP EAST 2,Registered Voters,,,,2651,,,
+Butler,CRANBERRY TWP EAST 2,Ballots Cast,,,,1663,1258,403,2
+Butler,CRANBERRY TWP EAST 2,Ballots Cast Blank,,,,0,0,0,0
+Butler,CRANBERRY TWP EAST 2,Governor,,DEM,JOSH SHAPIRO,802,518,283,1
+Butler,CRANBERRY TWP EAST 2,Governor,,REP,STACY GARRITY,844,727,116,1
+Butler,CRANBERRY TWP EAST 2,Governor,,LIB,KEN KRAWCHUK,13,11,2,0
+Butler,CRANBERRY TWP EAST 2,Governor,,,Write-ins,1,1,0,0
+Butler,CRANBERRY TWP EAST 2,Governor,,,Overvotes,1,0,1,0
+Butler,CRANBERRY TWP EAST 2,Governor,,,Undervotes,2,1,1,0
+Butler,CRANBERRY TWP EAST 2,U.S. House,16,DEM,JUSTIN WAGNER,692,442,249,1
+Butler,CRANBERRY TWP EAST 2,U.S. House,16,REP,MIKE KELLY,969,814,154,1
+Butler,CRANBERRY TWP EAST 2,U.S. House,16,,Write-ins,0,0,0,0
+Butler,CRANBERRY TWP EAST 2,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP EAST 2,U.S. House,16,,Undervotes,2,2,0,0
+Butler,CRANBERRY TWP EAST 2,State House,12,DEM,BRANDON DUKES,713,449,263,1
+Butler,CRANBERRY TWP EAST 2,State House,12,REP,SCOTT TIMKO,940,803,136,1
+Butler,CRANBERRY TWP EAST 2,State House,12,,Write-ins,4,3,1,0
+Butler,CRANBERRY TWP EAST 2,State House,12,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP EAST 2,State House,12,,Undervotes,6,3,3,0
+Butler,CRANBERRY TWP EAST 3,Registered Voters,,,,3372,,,
+Butler,CRANBERRY TWP EAST 3,Ballots Cast,,,,1965,1447,506,12
+Butler,CRANBERRY TWP EAST 3,Ballots Cast Blank,,,,0,0,0,0
+Butler,CRANBERRY TWP EAST 3,Governor,,DEM,JOSH SHAPIRO,1134,748,380,6
+Butler,CRANBERRY TWP EAST 3,Governor,,REP,STACY GARRITY,796,678,112,6
+Butler,CRANBERRY TWP EAST 3,Governor,,LIB,KEN KRAWCHUK,19,15,4,0
+Butler,CRANBERRY TWP EAST 3,Governor,,,Write-ins,3,2,1,0
+Butler,CRANBERRY TWP EAST 3,Governor,,,Overvotes,5,0,5,0
+Butler,CRANBERRY TWP EAST 3,Governor,,,Undervotes,8,4,4,0
+Butler,CRANBERRY TWP EAST 3,U.S. House,16,DEM,JUSTIN WAGNER,1049,688,355,6
+Butler,CRANBERRY TWP EAST 3,U.S. House,16,REP,MIKE KELLY,911,756,149,6
+Butler,CRANBERRY TWP EAST 3,U.S. House,16,,Write-ins,2,2,0,0
+Butler,CRANBERRY TWP EAST 3,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP EAST 3,U.S. House,16,,Undervotes,3,1,2,0
+Butler,CRANBERRY TWP EAST 3,State House,12,DEM,BRANDON DUKES,1091,713,372,6
+Butler,CRANBERRY TWP EAST 3,State House,12,REP,SCOTT TIMKO,866,730,130,6
+Butler,CRANBERRY TWP EAST 3,State House,12,,Write-ins,3,3,0,0
+Butler,CRANBERRY TWP EAST 3,State House,12,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP EAST 3,State House,12,,Undervotes,5,1,4,0
+Butler,CRANBERRY TWP WEST 4,Registered Voters,,,,2284,,,
+Butler,CRANBERRY TWP WEST 4,Ballots Cast,,,,1397,1072,322,3
+Butler,CRANBERRY TWP WEST 4,Ballots Cast Blank,,,,0,0,0,0
+Butler,CRANBERRY TWP WEST 4,Governor,,DEM,JOSH SHAPIRO,795,545,249,1
+Butler,CRANBERRY TWP WEST 4,Governor,,REP,STACY GARRITY,582,511,69,2
+Butler,CRANBERRY TWP WEST 4,Governor,,LIB,KEN KRAWCHUK,13,12,1,0
+Butler,CRANBERRY TWP WEST 4,Governor,,,Write-ins,2,1,1,0
+Butler,CRANBERRY TWP WEST 4,Governor,,,Overvotes,3,1,2,0
+Butler,CRANBERRY TWP WEST 4,Governor,,,Undervotes,2,2,0,0
+Butler,CRANBERRY TWP WEST 4,U.S. House,16,DEM,JUSTIN WAGNER,729,503,225,1
+Butler,CRANBERRY TWP WEST 4,U.S. House,16,REP,MIKE KELLY,663,566,95,2
+Butler,CRANBERRY TWP WEST 4,U.S. House,16,,Write-ins,2,1,1,0
+Butler,CRANBERRY TWP WEST 4,U.S. House,16,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 4,U.S. House,16,,Undervotes,3,2,1,0
+Butler,CRANBERRY TWP WEST 4,State House,12,DEM,BRANDON DUKES,773,528,244,1
+Butler,CRANBERRY TWP WEST 4,State House,12,REP,SCOTT TIMKO,618,540,76,2
+Butler,CRANBERRY TWP WEST 4,State House,12,,Write-ins,3,1,2,0
+Butler,CRANBERRY TWP WEST 4,State House,12,,Overvotes,0,0,0,0
+Butler,CRANBERRY TWP WEST 4,State House,12,,Undervotes,3,3,0,0
+Butler,FAIRVIEW TWP,Registered Voters,,,,1449,,,
+Butler,FAIRVIEW TWP,Ballots Cast,,,,809,702,105,2
+Butler,FAIRVIEW TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,FAIRVIEW TWP,Governor,,DEM,JOSH SHAPIRO,243,180,61,2
+Butler,FAIRVIEW TWP,Governor,,REP,STACY GARRITY,550,507,43,0
+Butler,FAIRVIEW TWP,Governor,,LIB,KEN KRAWCHUK,14,14,0,0
+Butler,FAIRVIEW TWP,Governor,,,Write-ins,0,0,0,0
+Butler,FAIRVIEW TWP,Governor,,,Overvotes,1,0,1,0
+Butler,FAIRVIEW TWP,Governor,,,Undervotes,1,1,0,0
+Butler,FAIRVIEW TWP,U.S. House,16,DEM,JUSTIN WAGNER,214,157,55,2
+Butler,FAIRVIEW TWP,U.S. House,16,REP,MIKE KELLY,589,540,49,0
+Butler,FAIRVIEW TWP,U.S. House,16,,Write-ins,0,0,0,0
+Butler,FAIRVIEW TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,FAIRVIEW TWP,U.S. House,16,,Undervotes,6,5,1,0
+Butler,FAIRVIEW TWP,State House,17,REP,TIM BONNER,671,616,55,0
+Butler,FAIRVIEW TWP,State House,17,,Write-ins,24,20,3,1
+Butler,FAIRVIEW TWP,State House,17,,Overvotes,0,0,0,0
+Butler,FAIRVIEW TWP,State House,17,,Undervotes,114,66,47,1
+Butler,PETROLIA BORO,Registered Voters,,,,97,,,
+Butler,PETROLIA BORO,Ballots Cast,,,,38,35,2,1
+Butler,PETROLIA BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,PETROLIA BORO,Governor,,DEM,JOSH SHAPIRO,11,8,2,1
+Butler,PETROLIA BORO,Governor,,REP,STACY GARRITY,25,25,0,0
+Butler,PETROLIA BORO,Governor,,LIB,KEN KRAWCHUK,1,1,0,0
+Butler,PETROLIA BORO,Governor,,,Write-ins,1,1,0,0
+Butler,PETROLIA BORO,Governor,,,Overvotes,0,0,0,0
+Butler,PETROLIA BORO,Governor,,,Undervotes,0,0,0,0
+Butler,PETROLIA BORO,U.S. House,16,DEM,JUSTIN WAGNER,10,7,2,1
+Butler,PETROLIA BORO,U.S. House,16,REP,MIKE KELLY,28,28,0,0
+Butler,PETROLIA BORO,U.S. House,16,,Write-ins,0,0,0,0
+Butler,PETROLIA BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,PETROLIA BORO,U.S. House,16,,Undervotes,0,0,0,0
+Butler,PETROLIA BORO,State House,17,REP,TIM BONNER,32,32,0,0
+Butler,PETROLIA BORO,State House,17,,Write-ins,0,0,0,0
+Butler,PETROLIA BORO,State House,17,,Overvotes,0,0,0,0
+Butler,PETROLIA BORO,State House,17,,Undervotes,6,3,2,1
+Butler,PORTERSVILLE BORO,Registered Voters,,,,164,,,
+Butler,PORTERSVILLE BORO,Ballots Cast,,,,104,86,18,0
+Butler,PORTERSVILLE BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,PORTERSVILLE BORO,Governor,,DEM,JOSH SHAPIRO,44,33,11,0
+Butler,PORTERSVILLE BORO,Governor,,REP,STACY GARRITY,55,49,6,0
+Butler,PORTERSVILLE BORO,Governor,,LIB,KEN KRAWCHUK,3,3,0,0
+Butler,PORTERSVILLE BORO,Governor,,,Write-ins,0,0,0,0
+Butler,PORTERSVILLE BORO,Governor,,,Overvotes,1,1,0,0
+Butler,PORTERSVILLE BORO,Governor,,,Undervotes,1,0,1,0
+Butler,PORTERSVILLE BORO,U.S. House,16,DEM,JUSTIN WAGNER,37,26,11,0
+Butler,PORTERSVILLE BORO,U.S. House,16,REP,MIKE KELLY,67,60,7,0
+Butler,PORTERSVILLE BORO,U.S. House,16,,Write-ins,0,0,0,0
+Butler,PORTERSVILLE BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,PORTERSVILLE BORO,U.S. House,16,,Undervotes,0,0,0,0
+Butler,PORTERSVILLE BORO,State House,8,DEM,RICK TELESZ,37,29,8,0
+Butler,PORTERSVILLE BORO,State House,8,REP,AARON BERNSTINE,65,56,9,0
+Butler,PORTERSVILLE BORO,State House,8,,Write-ins,0,0,0,0
+Butler,PORTERSVILLE BORO,State House,8,,Overvotes,0,0,0,0
+Butler,PORTERSVILLE BORO,State House,8,,Undervotes,2,1,1,0
+Butler,PROSPECT BORO,Registered Voters,,,,775,,,
+Butler,PROSPECT BORO,Ballots Cast,,,,496,433,63,0
+Butler,PROSPECT BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,PROSPECT BORO,Governor,,DEM,JOSH SHAPIRO,204,152,52,0
+Butler,PROSPECT BORO,Governor,,REP,STACY GARRITY,278,270,8,0
+Butler,PROSPECT BORO,Governor,,LIB,KEN KRAWCHUK,12,10,2,0
+Butler,PROSPECT BORO,Governor,,,Write-ins,0,0,0,0
+Butler,PROSPECT BORO,Governor,,,Overvotes,0,0,0,0
+Butler,PROSPECT BORO,Governor,,,Undervotes,2,1,1,0
+Butler,PROSPECT BORO,U.S. House,16,DEM,JUSTIN WAGNER,189,139,50,0
+Butler,PROSPECT BORO,U.S. House,16,REP,MIKE KELLY,301,291,10,0
+Butler,PROSPECT BORO,U.S. House,16,,Write-ins,2,2,0,0
+Butler,PROSPECT BORO,U.S. House,16,,Overvotes,1,1,0,0
+Butler,PROSPECT BORO,U.S. House,16,,Undervotes,3,0,3,0
+Butler,PROSPECT BORO,State House,8,DEM,RICK TELESZ,187,134,53,0
+Butler,PROSPECT BORO,State House,8,REP,AARON BERNSTINE,304,295,9,0
+Butler,PROSPECT BORO,State House,8,,Write-ins,2,2,0,0
+Butler,PROSPECT BORO,State House,8,,Overvotes,0,0,0,0
+Butler,PROSPECT BORO,State House,8,,Undervotes,3,2,1,0
+Butler,SAXONBURG BORO,Registered Voters,,,,991,,,
+Butler,SAXONBURG BORO,Ballots Cast,,,,642,502,138,2
+Butler,SAXONBURG BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,SAXONBURG BORO,Governor,,DEM,JOSH SHAPIRO,305,204,101,0
+Butler,SAXONBURG BORO,Governor,,REP,STACY GARRITY,328,292,34,2
+Butler,SAXONBURG BORO,Governor,,LIB,KEN KRAWCHUK,7,6,1,0
+Butler,SAXONBURG BORO,Governor,,,Write-ins,0,0,0,0
+Butler,SAXONBURG BORO,Governor,,,Overvotes,1,0,1,0
+Butler,SAXONBURG BORO,Governor,,,Undervotes,1,0,1,0
+Butler,SAXONBURG BORO,U.S. House,16,DEM,JUSTIN WAGNER,289,193,96,0
+Butler,SAXONBURG BORO,U.S. House,16,REP,MIKE KELLY,350,307,41,2
+Butler,SAXONBURG BORO,U.S. House,16,,Write-ins,0,0,0,0
+Butler,SAXONBURG BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,SAXONBURG BORO,U.S. House,16,,Undervotes,3,2,1,0
+Butler,SAXONBURG BORO,State House,11,REP,MARCI MUSTELLO,445,369,75,1
+Butler,SAXONBURG BORO,State House,11,,Write-ins,108,87,21,0
+Butler,SAXONBURG BORO,State House,11,,Overvotes,0,0,0,0
+Butler,SAXONBURG BORO,State House,11,,Undervotes,89,46,42,1
+Butler,SEVEN FIELDS BORO,Registered Voters,,,,2310,,,
+Butler,SEVEN FIELDS BORO,Ballots Cast,,,,1392,1101,289,2
+Butler,SEVEN FIELDS BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,SEVEN FIELDS BORO,Governor,,DEM,JOSH SHAPIRO,767,561,205,1
+Butler,SEVEN FIELDS BORO,Governor,,REP,STACY GARRITY,596,517,78,1
+Butler,SEVEN FIELDS BORO,Governor,,LIB,KEN KRAWCHUK,22,17,5,0
+Butler,SEVEN FIELDS BORO,Governor,,,Write-ins,0,0,0,0
+Butler,SEVEN FIELDS BORO,Governor,,,Overvotes,0,0,0,0
+Butler,SEVEN FIELDS BORO,Governor,,,Undervotes,7,6,1,0
+Butler,SEVEN FIELDS BORO,U.S. House,16,DEM,JUSTIN WAGNER,698,497,200,1
+Butler,SEVEN FIELDS BORO,U.S. House,16,REP,MIKE KELLY,687,598,88,1
+Butler,SEVEN FIELDS BORO,U.S. House,16,,Write-ins,4,3,1,0
+Butler,SEVEN FIELDS BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,SEVEN FIELDS BORO,U.S. House,16,,Undervotes,3,3,0,0
+Butler,SEVEN FIELDS BORO,State House,12,DEM,BRANDON DUKES,729,523,205,1
+Butler,SEVEN FIELDS BORO,State House,12,REP,SCOTT TIMKO,657,575,82,0
+Butler,SEVEN FIELDS BORO,State House,12,,Write-ins,2,1,1,0
+Butler,SEVEN FIELDS BORO,State House,12,,Overvotes,0,0,0,0
+Butler,SEVEN FIELDS BORO,State House,12,,Undervotes,4,2,1,1
+Butler,SLIPPERY ROCK BORO,Registered Voters,,,,1632,,,
+Butler,SLIPPERY ROCK BORO,Ballots Cast,,,,823,647,175,1
+Butler,SLIPPERY ROCK BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,SLIPPERY ROCK BORO,Governor,,DEM,JOSH SHAPIRO,497,364,132,1
+Butler,SLIPPERY ROCK BORO,Governor,,REP,STACY GARRITY,308,271,37,0
+Butler,SLIPPERY ROCK BORO,Governor,,LIB,KEN KRAWCHUK,15,12,3,0
+Butler,SLIPPERY ROCK BORO,Governor,,,Write-ins,0,0,0,0
+Butler,SLIPPERY ROCK BORO,Governor,,,Overvotes,1,0,1,0
+Butler,SLIPPERY ROCK BORO,Governor,,,Undervotes,2,0,2,0
+Butler,SLIPPERY ROCK BORO,U.S. House,16,DEM,JUSTIN WAGNER,476,351,124,1
+Butler,SLIPPERY ROCK BORO,U.S. House,16,REP,MIKE KELLY,345,294,51,0
+Butler,SLIPPERY ROCK BORO,U.S. House,16,,Write-ins,2,2,0,0
+Butler,SLIPPERY ROCK BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,SLIPPERY ROCK BORO,U.S. House,16,,Undervotes,0,0,0,0
+Butler,SLIPPERY ROCK BORO,State House,17,REP,TIM BONNER,506,415,91,0
+Butler,SLIPPERY ROCK BORO,State House,17,,Write-ins,81,71,10,0
+Butler,SLIPPERY ROCK BORO,State House,17,,Overvotes,0,0,0,0
+Butler,SLIPPERY ROCK BORO,State House,17,,Undervotes,236,161,74,1
+Butler,VALENCIA BORO,Registered Voters,,,,437,,,
+Butler,VALENCIA BORO,Ballots Cast,,,,317,199,117,1
+Butler,VALENCIA BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,VALENCIA BORO,Governor,,DEM,JOSH SHAPIRO,185,87,98,0
+Butler,VALENCIA BORO,Governor,,REP,STACY GARRITY,124,106,17,1
+Butler,VALENCIA BORO,Governor,,LIB,KEN KRAWCHUK,7,6,1,0
+Butler,VALENCIA BORO,Governor,,,Write-ins,0,0,0,0
+Butler,VALENCIA BORO,Governor,,,Overvotes,1,0,1,0
+Butler,VALENCIA BORO,Governor,,,Undervotes,0,0,0,0
+Butler,VALENCIA BORO,U.S. House,16,DEM,JUSTIN WAGNER,151,71,80,0
+Butler,VALENCIA BORO,U.S. House,16,REP,MIKE KELLY,163,128,34,1
+Butler,VALENCIA BORO,U.S. House,16,,Write-ins,0,0,0,0
+Butler,VALENCIA BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,VALENCIA BORO,U.S. House,16,,Undervotes,3,0,3,0
+Butler,VALENCIA BORO,State House,12,DEM,BRANDON DUKES,162,76,86,0
+Butler,VALENCIA BORO,State House,12,REP,SCOTT TIMKO,153,121,31,1
+Butler,VALENCIA BORO,State House,12,,Write-ins,1,1,0,0
+Butler,VALENCIA BORO,State House,12,,Overvotes,0,0,0,0
+Butler,VALENCIA BORO,State House,12,,Undervotes,1,1,0,0
+Butler,WEST LIBERTY BORO,Registered Voters,,,,238,,,
+Butler,WEST LIBERTY BORO,Ballots Cast,,,,148,130,18,0
+Butler,WEST LIBERTY BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,WEST LIBERTY BORO,Governor,,DEM,JOSH SHAPIRO,57,42,15,0
+Butler,WEST LIBERTY BORO,Governor,,REP,STACY GARRITY,85,82,3,0
+Butler,WEST LIBERTY BORO,Governor,,LIB,KEN KRAWCHUK,5,5,0,0
+Butler,WEST LIBERTY BORO,Governor,,,Write-ins,0,0,0,0
+Butler,WEST LIBERTY BORO,Governor,,,Overvotes,1,1,0,0
+Butler,WEST LIBERTY BORO,Governor,,,Undervotes,0,0,0,0
+Butler,WEST LIBERTY BORO,U.S. House,16,DEM,JUSTIN WAGNER,51,39,12,0
+Butler,WEST LIBERTY BORO,U.S. House,16,REP,MIKE KELLY,94,88,6,0
+Butler,WEST LIBERTY BORO,U.S. House,16,,Write-ins,1,1,0,0
+Butler,WEST LIBERTY BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,WEST LIBERTY BORO,U.S. House,16,,Undervotes,2,2,0,0
+Butler,WEST LIBERTY BORO,State House,8,DEM,RICK TELESZ,48,36,12,0
+Butler,WEST LIBERTY BORO,State House,8,REP,AARON BERNSTINE,99,93,6,0
+Butler,WEST LIBERTY BORO,State House,8,,Write-ins,1,1,0,0
+Butler,WEST LIBERTY BORO,State House,8,,Overvotes,0,0,0,0
+Butler,WEST LIBERTY BORO,State House,8,,Undervotes,0,0,0,0
+Butler,WEST SUNBURY BORO,Registered Voters,,,,110,,,
+Butler,WEST SUNBURY BORO,Ballots Cast,,,,58,46,12,0
+Butler,WEST SUNBURY BORO,Ballots Cast Blank,,,,0,0,0,0
+Butler,WEST SUNBURY BORO,Governor,,DEM,JOSH SHAPIRO,25,15,10,0
+Butler,WEST SUNBURY BORO,Governor,,REP,STACY GARRITY,33,31,2,0
+Butler,WEST SUNBURY BORO,Governor,,LIB,KEN KRAWCHUK,0,0,0,0
+Butler,WEST SUNBURY BORO,Governor,,,Write-ins,0,0,0,0
+Butler,WEST SUNBURY BORO,Governor,,,Overvotes,0,0,0,0
+Butler,WEST SUNBURY BORO,Governor,,,Undervotes,0,0,0,0
+Butler,WEST SUNBURY BORO,U.S. House,16,DEM,JUSTIN WAGNER,22,13,9,0
+Butler,WEST SUNBURY BORO,U.S. House,16,REP,MIKE KELLY,36,33,3,0
+Butler,WEST SUNBURY BORO,U.S. House,16,,Write-ins,0,0,0,0
+Butler,WEST SUNBURY BORO,U.S. House,16,,Overvotes,0,0,0,0
+Butler,WEST SUNBURY BORO,U.S. House,16,,Undervotes,0,0,0,0
+Butler,WEST SUNBURY BORO,State House,8,DEM,RICK TELESZ,20,11,9,0
+Butler,WEST SUNBURY BORO,State House,8,REP,AARON BERNSTINE,38,35,3,0
+Butler,WEST SUNBURY BORO,State House,8,,Write-ins,0,0,0,0
+Butler,WEST SUNBURY BORO,State House,8,,Overvotes,0,0,0,0
+Butler,WEST SUNBURY BORO,State House,8,,Undervotes,0,0,0,0
+Butler,ZELIENOPLE BORO 1,Registered Voters,,,,872,,,
+Butler,ZELIENOPLE BORO 1,Ballots Cast,,,,550,438,110,2
+Butler,ZELIENOPLE BORO 1,Ballots Cast Blank,,,,0,0,0,0
+Butler,ZELIENOPLE BORO 1,Governor,,DEM,JOSH SHAPIRO,281,200,79,2
+Butler,ZELIENOPLE BORO 1,Governor,,REP,STACY GARRITY,250,220,30,0
+Butler,ZELIENOPLE BORO 1,Governor,,LIB,KEN KRAWCHUK,16,16,0,0
+Butler,ZELIENOPLE BORO 1,Governor,,,Write-ins,1,1,0,0
+Butler,ZELIENOPLE BORO 1,Governor,,,Overvotes,0,0,0,0
+Butler,ZELIENOPLE BORO 1,Governor,,,Undervotes,2,1,1,0
+Butler,ZELIENOPLE BORO 1,U.S. House,16,DEM,JUSTIN WAGNER,260,187,71,2
+Butler,ZELIENOPLE BORO 1,U.S. House,16,REP,MIKE KELLY,289,250,39,0
+Butler,ZELIENOPLE BORO 1,U.S. House,16,,Write-ins,1,1,0,0
+Butler,ZELIENOPLE BORO 1,U.S. House,16,,Overvotes,0,0,0,0
+Butler,ZELIENOPLE BORO 1,U.S. House,16,,Undervotes,0,0,0,0
+Butler,ZELIENOPLE BORO 1,State House,12,DEM,BRANDON DUKES,280,198,80,2
+Butler,ZELIENOPLE BORO 1,State House,12,REP,SCOTT TIMKO,264,236,28,0
+Butler,ZELIENOPLE BORO 1,State House,12,,Write-ins,3,2,1,0
+Butler,ZELIENOPLE BORO 1,State House,12,,Overvotes,0,0,0,0
+Butler,ZELIENOPLE BORO 1,State House,12,,Undervotes,3,2,1,0
+Butler,ZELIENOPLE BORO 2,Registered Voters,,,,1295,,,
+Butler,ZELIENOPLE BORO 2,Ballots Cast,,,,831,539,286,6
+Butler,ZELIENOPLE BORO 2,Ballots Cast Blank,,,,0,0,0,0
+Butler,ZELIENOPLE BORO 2,Governor,,DEM,JOSH SHAPIRO,442,230,208,4
+Butler,ZELIENOPLE BORO 2,Governor,,REP,STACY GARRITY,370,295,73,2
+Butler,ZELIENOPLE BORO 2,Governor,,LIB,KEN KRAWCHUK,15,12,3,0
+Butler,ZELIENOPLE BORO 2,Governor,,,Write-ins,0,0,0,0
+Butler,ZELIENOPLE BORO 2,Governor,,,Overvotes,3,1,2,0
+Butler,ZELIENOPLE BORO 2,Governor,,,Undervotes,1,1,0,0
+Butler,ZELIENOPLE BORO 2,U.S. House,16,DEM,JUSTIN WAGNER,389,211,174,4
+Butler,ZELIENOPLE BORO 2,U.S. House,16,REP,MIKE KELLY,437,326,109,2
+Butler,ZELIENOPLE BORO 2,U.S. House,16,,Write-ins,1,1,0,0
+Butler,ZELIENOPLE BORO 2,U.S. House,16,,Overvotes,0,0,0,0
+Butler,ZELIENOPLE BORO 2,U.S. House,16,,Undervotes,4,1,3,0
+Butler,ZELIENOPLE BORO 2,State House,12,DEM,BRANDON DUKES,406,218,184,4
+Butler,ZELIENOPLE BORO 2,State House,12,REP,SCOTT TIMKO,422,320,100,2
+Butler,ZELIENOPLE BORO 2,State House,12,,Write-ins,1,0,1,0
+Butler,ZELIENOPLE BORO 2,State House,12,,Overvotes,0,0,0,0
+Butler,ZELIENOPLE BORO 2,State House,12,,Undervotes,2,1,1,0
+Butler,ZELIENOPLE BORO 3,Registered Voters,,,,1098,,,
+Butler,ZELIENOPLE BORO 3,Ballots Cast,,,,701,563,138,0
+Butler,ZELIENOPLE BORO 3,Ballots Cast Blank,,,,0,0,0,0
+Butler,ZELIENOPLE BORO 3,Governor,,DEM,JOSH SHAPIRO,368,276,92,0
+Butler,ZELIENOPLE BORO 3,Governor,,REP,STACY GARRITY,319,276,43,0
+Butler,ZELIENOPLE BORO 3,Governor,,LIB,KEN KRAWCHUK,12,10,2,0
+Butler,ZELIENOPLE BORO 3,Governor,,,Write-ins,0,0,0,0
+Butler,ZELIENOPLE BORO 3,Governor,,,Overvotes,1,1,0,0
+Butler,ZELIENOPLE BORO 3,Governor,,,Undervotes,1,0,1,0
+Butler,ZELIENOPLE BORO 3,U.S. House,16,DEM,JUSTIN WAGNER,330,246,84,0
+Butler,ZELIENOPLE BORO 3,U.S. House,16,REP,MIKE KELLY,368,314,54,0
+Butler,ZELIENOPLE BORO 3,U.S. House,16,,Write-ins,3,3,0,0
+Butler,ZELIENOPLE BORO 3,U.S. House,16,,Overvotes,0,0,0,0
+Butler,ZELIENOPLE BORO 3,U.S. House,16,,Undervotes,0,0,0,0
+Butler,ZELIENOPLE BORO 3,State House,12,DEM,BRANDON DUKES,353,260,93,0
+Butler,ZELIENOPLE BORO 3,State House,12,REP,SCOTT TIMKO,341,298,43,0
+Butler,ZELIENOPLE BORO 3,State House,12,,Write-ins,4,4,0,0
+Butler,ZELIENOPLE BORO 3,State House,12,,Overvotes,0,0,0,0
+Butler,ZELIENOPLE BORO 3,State House,12,,Undervotes,3,1,2,0
+Butler,ADAMS TWP 1,Registered Voters,,,,3916,,,
+Butler,ADAMS TWP 1,Ballots Cast,,,,2444,1833,588,23
+Butler,ADAMS TWP 1,Ballots Cast Blank,,,,0,0,0,0
+Butler,ADAMS TWP 1,Governor,,DEM,JOSH SHAPIRO,1359,922,419,18
+Butler,ADAMS TWP 1,Governor,,REP,STACY GARRITY,1037,873,161,3
+Butler,ADAMS TWP 1,Governor,,LIB,KEN KRAWCHUK,32,28,4,0
+Butler,ADAMS TWP 1,Governor,,,Write-ins,3,3,0,0
+Butler,ADAMS TWP 1,Governor,,,Overvotes,1,0,1,0
+Butler,ADAMS TWP 1,Governor,,,Undervotes,12,7,3,2
+Butler,ADAMS TWP 1,U.S. House,16,DEM,JUSTIN WAGNER,1210,814,378,18
+Butler,ADAMS TWP 1,U.S. House,16,REP,MIKE KELLY,1214,1007,202,5
+Butler,ADAMS TWP 1,U.S. House,16,,Write-ins,3,2,1,0
+Butler,ADAMS TWP 1,U.S. House,16,,Overvotes,0,0,0,0
+Butler,ADAMS TWP 1,U.S. House,16,,Undervotes,17,10,7,0
+Butler,ADAMS TWP 1,State House,12,DEM,BRANDON DUKES,1278,859,402,17
+Butler,ADAMS TWP 1,State House,12,REP,SCOTT TIMKO,1151,966,181,4
+Butler,ADAMS TWP 1,State House,12,,Write-ins,2,2,0,0
+Butler,ADAMS TWP 1,State House,12,,Overvotes,0,0,0,0
+Butler,ADAMS TWP 1,State House,12,,Undervotes,13,6,5,2
+Butler,ADAMS TWP 1,Referendum,,,Yes,1658,1202,445,11
+Butler,ADAMS TWP 1,Referendum,,,No,717,588,125,4
+Butler,ADAMS TWP 1,Referendum,,,Overvotes,0,0,0,0
+Butler,ADAMS TWP 1,Referendum,,,Undervotes,69,43,18,8
+Butler,ADAMS TWP 3,Registered Voters,,,,3040,,,
+Butler,ADAMS TWP 3,Ballots Cast,,,,1961,1424,528,9
+Butler,ADAMS TWP 3,Ballots Cast Blank,,,,0,0,0,0
+Butler,ADAMS TWP 3,Governor,,DEM,JOSH SHAPIRO,805,466,333,6
+Butler,ADAMS TWP 3,Governor,,REP,STACY GARRITY,1120,931,186,3
+Butler,ADAMS TWP 3,Governor,,LIB,KEN KRAWCHUK,23,20,3,0
+Butler,ADAMS TWP 3,Governor,,,Write-ins,2,1,1,0
+Butler,ADAMS TWP 3,Governor,,,Overvotes,3,0,3,0
+Butler,ADAMS TWP 3,Governor,,,Undervotes,8,6,2,0
+Butler,ADAMS TWP 3,U.S. House,16,DEM,JUSTIN WAGNER,671,376,289,6
+Butler,ADAMS TWP 3,U.S. House,16,REP,MIKE KELLY,1280,1041,236,3
+Butler,ADAMS TWP 3,U.S. House,16,,Write-ins,0,0,0,0
+Butler,ADAMS TWP 3,U.S. House,16,,Overvotes,0,0,0,0
+Butler,ADAMS TWP 3,U.S. House,16,,Undervotes,10,7,3,0
+Butler,ADAMS TWP 3,State House,12,DEM,BRANDON DUKES,712,397,309,6
+Butler,ADAMS TWP 3,State House,12,REP,SCOTT TIMKO,1234,1020,211,3
+Butler,ADAMS TWP 3,State House,12,,Write-ins,0,0,0,0
+Butler,ADAMS TWP 3,State House,12,,Overvotes,0,0,0,0
+Butler,ADAMS TWP 3,State House,12,,Undervotes,15,7,8,0
+Butler,ADAMS TWP 3,Referendum,,,Yes,1336,954,375,7
+Butler,ADAMS TWP 3,Referendum,,,No,598,459,138,1
+Butler,ADAMS TWP 3,Referendum,,,Overvotes,0,0,0,0
+Butler,ADAMS TWP 3,Referendum,,,Undervotes,27,11,15,1
+Butler,BUFFALO TWP 1,Registered Voters,,,,2394,,,
+Butler,BUFFALO TWP 1,Ballots Cast,,,,1463,1182,279,2
+Butler,BUFFALO TWP 1,Ballots Cast Blank,,,,0,0,0,0
+Butler,BUFFALO TWP 1,Governor,,DEM,JOSH SHAPIRO,671,469,200,2
+Butler,BUFFALO TWP 1,Governor,,REP,STACY GARRITY,774,697,77,0
+Butler,BUFFALO TWP 1,Governor,,LIB,KEN KRAWCHUK,16,14,2,0
+Butler,BUFFALO TWP 1,Governor,,,Write-ins,1,1,0,0
+Butler,BUFFALO TWP 1,Governor,,,Overvotes,0,0,0,0
+Butler,BUFFALO TWP 1,Governor,,,Undervotes,1,1,0,0
+Butler,BUFFALO TWP 1,U.S. House,16,DEM,JUSTIN WAGNER,602,412,188,2
+Butler,BUFFALO TWP 1,U.S. House,16,REP,MIKE KELLY,854,764,90,0
+Butler,BUFFALO TWP 1,U.S. House,16,,Write-ins,2,2,0,0
+Butler,BUFFALO TWP 1,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BUFFALO TWP 1,U.S. House,16,,Undervotes,5,4,1,0
+Butler,BUFFALO TWP 1,State House,11,REP,MARCI MUSTELLO,1034,903,130,1
+Butler,BUFFALO TWP 1,State House,11,,Write-ins,156,123,33,0
+Butler,BUFFALO TWP 1,State House,11,,Overvotes,0,0,0,0
+Butler,BUFFALO TWP 1,State House,11,,Undervotes,273,156,116,1
+Butler,MERCER TWP,Registered Voters,,,,764,,,
+Butler,MERCER TWP,Ballots Cast,,,,455,408,46,1
+Butler,MERCER TWP,Ballots Cast Blank,,,,0,0,0,0
+Butler,MERCER TWP,Governor,,DEM,JOSH SHAPIRO,139,109,30,0
+Butler,MERCER TWP,Governor,,REP,STACY GARRITY,298,283,14,1
+Butler,MERCER TWP,Governor,,LIB,KEN KRAWCHUK,15,13,2,0
+Butler,MERCER TWP,Governor,,,Write-ins,1,1,0,0
+Butler,MERCER TWP,Governor,,,Overvotes,1,1,0,0
+Butler,MERCER TWP,Governor,,,Undervotes,1,1,0,0
+Butler,MERCER TWP,U.S. House,16,DEM,JUSTIN WAGNER,121,91,30,0
+Butler,MERCER TWP,U.S. House,16,REP,MIKE KELLY,331,314,16,1
+Butler,MERCER TWP,U.S. House,16,,Write-ins,2,2,0,0
+Butler,MERCER TWP,U.S. House,16,,Overvotes,0,0,0,0
+Butler,MERCER TWP,U.S. House,16,,Undervotes,1,1,0,0
+Butler,MERCER TWP,State House,17,REP,TIM BONNER,384,355,28,1
+Butler,MERCER TWP,State House,17,,Write-ins,24,21,3,0
+Butler,MERCER TWP,State House,17,,Overvotes,0,0,0,0
+Butler,MERCER TWP,State House,17,,Undervotes,47,32,15,0
+Butler,BUTLER CITY 1,Registered Voters,,,,2003,,,
+Butler,BUTLER CITY 1,Ballots Cast,,,,948,766,174,8
+Butler,BUTLER CITY 1,Ballots Cast Blank,,,,0,0,0,0
+Butler,BUTLER CITY 1,Governor,,DEM,JOSH SHAPIRO,542,395,139,8
+Butler,BUTLER CITY 1,Governor,,REP,STACY GARRITY,382,347,35,0
+Butler,BUTLER CITY 1,Governor,,LIB,KEN KRAWCHUK,18,18,0,0
+Butler,BUTLER CITY 1,Governor,,,Write-ins,1,1,0,0
+Butler,BUTLER CITY 1,Governor,,,Overvotes,3,3,0,0
+Butler,BUTLER CITY 1,Governor,,,Undervotes,2,2,0,0
+Butler,BUTLER CITY 1,U.S. House,16,DEM,JUSTIN WAGNER,524,390,127,7
+Butler,BUTLER CITY 1,U.S. House,16,REP,MIKE KELLY,420,372,47,1
+Butler,BUTLER CITY 1,U.S. House,16,,Write-ins,1,1,0,0
+Butler,BUTLER CITY 1,U.S. House,16,,Overvotes,0,0,0,0
+Butler,BUTLER CITY 1,U.S. House,16,,Undervotes,3,3,0,0
+Butler,BUTLER CITY 1,State House,11,REP,MARCI MUSTELLO,636,536,95,5
+Butler,BUTLER CITY 1,State House,11,,Write-ins,175,137,37,1
+Butler,BUTLER CITY 1,State House,11,,Overvotes,0,0,0,0
+Butler,BUTLER CITY 1,State House,11,,Undervotes,137,93,42,2
