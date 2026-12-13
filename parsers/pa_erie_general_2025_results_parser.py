@@ -75,9 +75,21 @@ _DISTRICT_RE = re.compile(r"\bDISTRICT\s+(\d+)\b", re.IGNORECASE)
 
 
 def parse_office(raw):
-    """Return (office, district, vote_for) from the raw A2 cell value."""
+    """Return (office, district, vote_for, term_years) from the raw A2 value.
+
+    ``term_years`` is the seat term length (e.g. 6 for "6 YEAR TERM") when one
+    is stated, else "".  Erie's multi-seat offices (auditors, supervisors,
+    councils) put each seat in its own sheet, all sharing an office name that
+    only differs by term length -- callers can use it to keep the sheets
+    from colliding on identical (precinct, office) keys.
+    """
     vote_for = extract_vote_for(raw)
     s = _VOTE_FOR_RE.sub("", raw)
+
+    term = ""
+    m_term = re.search(r"(\d+)\s*YEAR", raw, re.IGNORECASE)
+    if m_term:
+        term = m_term.group(1)
 
     # Split on " - " and classify each segment.
     parts = [p.strip() for p in re.split(r"\s-\s", s) if p.strip()]
@@ -111,7 +123,7 @@ def parse_office(raw):
     cleaned = " - ".join(kept).strip()
     cleaned = _TERM_RE.sub("", cleaned).strip()
     cleaned = re.sub(r"\s{2,}", " ", cleaned)
-    return title_office(cleaned), district, vote_for
+    return title_office(cleaned), district, vote_for, term
 
 
 def parse_candidate_header(cell):
@@ -211,19 +223,33 @@ def parse_turnout_sheet(ws):
                 rec["registered"] = to_int(reg)
         elif label.lower() in ("precinct", "county", "erie county"):
             current = None
+        elif label in SKIP_PRECINCT:
+            current = None
         else:
             # Treat as a precinct header row
             current = label
     return out
 
 
-def parse_contest_sheet(ws):
+# Summary/aggregate labels that appear as "precinct header" rows at the end
+# of each contest sheet.  Their figures duplicate (or zero out) the real
+# precinct rows above, so they are skipped rather than emitted as a
+# fictitious "Cumulative" precinct (2022/2023 parser precedent).
+SKIP_PRECINCT = {
+    "County", "Erie County", "PA County", "Cumulative", "PA County - Total",
+    "Cumulative - Total", "County - Total",
+}
+
+
+def parse_contest_sheet(ws, final_office=None):
     """Parse a contest sheet, yielding dict rows (without county prefix)."""
     office_raw = ws.cell(2, 1).value
     if not office_raw:
         return
     office_raw = str(office_raw).strip()
-    office, district, vote_for = parse_office(office_raw)
+    office, district, vote_for, _term = parse_office(office_raw)
+    if final_office:
+        office = final_office
 
     # Build the list of candidate columns from row 4.
     max_col = ws.max_column
@@ -247,7 +273,9 @@ def parse_contest_sheet(ws):
         if label is None:
             continue
         label = str(label).strip()
-        if label in ("County", "Erie County"):
+        if label in SKIP_PRECINCT or label in ("County", "Erie County"):
+            current_precinct = None
+            block = {}
             continue
         if label in ("Election Day", "Mail-In", "Provisional", "Total"):
             if current_precinct is None:
@@ -320,6 +348,27 @@ def main(xlsx_path, output_csv):
 
     turnout = parse_turnout_sheet(wb[wb.sheetnames[0]])
 
+    # Erie's multi-seat offices (auditors, supervisors, township councils)
+    # put each seat in its own sheet sharing one office name that only
+    # differs by term length.  Where a contest name appears in several sheets
+    # with different terms, keep the term in the office name so the sheets
+    # don't collide on identical (precinct, office) keys.
+    base_terms = {}
+    sheet_office = {}
+    for sheet_name in wb.sheetnames[1:]:
+        office_raw = wb[sheet_name].cell(2, 1).value
+        if not office_raw:
+            continue
+        office, _district, _vote_for, term = parse_office(str(office_raw).strip())
+        sheet_office[sheet_name] = (office, term)
+        base_terms.setdefault(office, set()).add(term)
+    rename = {}
+    for office, terms in base_terms.items():
+        if len({t for t in terms if t}) > 1:
+            for sheet_name, (base, term) in sheet_office.items():
+                if base == office and term:
+                    rename[sheet_name] = f"{office} ({term}-Year Term)"
+
     fieldnames = [
         "county", "precinct", "office", "district", "party", "candidate",
         "votes", "election_day", "mail", "provisional", "vote_for",
@@ -331,7 +380,8 @@ def main(xlsx_path, output_csv):
 
     for sheet_name in wb.sheetnames[1:]:
         ws = wb[sheet_name]
-        for row in parse_contest_sheet(ws):
+        final_office = rename.get(sheet_name)
+        for row in parse_contest_sheet(ws, final_office=final_office):
             pct = row["precinct"]
             if pct not in contest_rows_by_precinct:
                 contest_rows_by_precinct[pct] = []

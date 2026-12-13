@@ -176,6 +176,7 @@ def parse_primary_sovc_text(text: str, config: PrimarySovcConfig, state: Optiona
     current_party = state["current_party"]
     seen_precincts = state["seen_precincts"]
     precinct_party_rv: dict = state["precinct_party_rv"]
+    writein_row_by_key: dict = state.setdefault("writein_row_by_key", {})
     for line in text.split("\n"):
         line = line.strip()
         if not line:
@@ -228,12 +229,27 @@ def parse_primary_sovc_text(text: str, config: PrimarySovcConfig, state: Optiona
         if name == "Total":
             continue
         if name == "Write-in":
-            rows.append({
+            # Multi-seat contests print one Write-in line per ballot slot.
+            # The per-slot votes are separate pools (the block's Total row sums
+            # them), so aggregate into a single Write-In Totals row per
+            # contest: one row passes the duplicate-entries data test, and the
+            # summed total matches the contest Total.
+            key = (current_precinct, current_office, current_district, current_party)
+            prev = writein_row_by_key.get(key)
+            if prev is not None:
+                prev["votes"] += total
+                prev["election_day"] += ed
+                prev["provisional"] += pr
+                prev["absentee"] += mi
+                continue
+            row = {
                 "county": config.county, "precinct": current_precinct,
                 "office": current_office, "district": current_district,
                 "party": current_party, "candidate": "Write-In Totals",
                 "votes": total, "election_day": ed, "provisional": pr, "absentee": mi,
-            })
+            }
+            rows.append(row)
+            writein_row_by_key[key] = row
             continue
         if name == "Overvotes":
             rows.append({
