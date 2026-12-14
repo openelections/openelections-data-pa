@@ -442,6 +442,21 @@ for _county in sorted([
         script=f"parsers/pa_{_county}_primary_2022_results_parser.py",
     ))
 
+# --- 2026: Dominion "Statement of Votes Cast" crosstab; one script, profile
+# name passed as the first argument (extra_args goes before input/output, so
+# these are invoked as: script <profile> <input> <output>; see script docstring).
+PARSERS.extend([
+    ParserEntry("columbia", "20261103__pa__general", "precinct", "sovc_crosstab_2026",
+                script="parsers/pa_sovc_crosstab_2026_parser.py", invocable=False,
+                usage="python parsers/pa_sovc_crosstab_2026_parser.py columbia_general <input.pdf> <out.csv>"),
+    ParserEntry("bradford", "20261103__pa__general", "precinct", "sovc_crosstab_2026",
+                script="parsers/pa_sovc_crosstab_2026_parser.py", invocable=False,
+                usage="python parsers/pa_sovc_crosstab_2026_parser.py bradford_general <input.pdf> <out.csv>"),
+    ParserEntry("columbia", "20260519__pa__primary", "precinct", "sovc_crosstab_2026",
+                script="parsers/pa_sovc_crosstab_2026_parser.py", invocable=False,
+                usage="python parsers/pa_sovc_crosstab_2026_parser.py columbia_primary <input.pdf> <out.csv>"),
+])
+
 # --- scrapers: fetch live results over HTTP rather than parsing a local PDF.
 # `parse` can still shell out to them (they ignore the input-file argument),
 # but they're conceptually different from PDF parsers.
