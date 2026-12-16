@@ -457,6 +457,15 @@ PARSERS.extend([
                 usage="python parsers/pa_sovc_crosstab_2026_parser.py columbia_primary <input.pdf> <out.csv>"),
 ])
 
+PARSERS.append(ParserEntry(
+    county="fulton",
+    election="20261103__pa__general",
+    level="precinct",
+    family="custom",
+    script="parsers/pa_fulton_general_2026_results_parser.py",
+    notes="Standalone pdftotext -layout parser over per-municipality Mail/Election Day/Provisional report",
+))
+
 # --- scrapers: fetch live results over HTTP rather than parsing a local PDF.
 # `parse` can still shell out to them (they ignore the input-file argument),
 # but they're conceptually different from PDF parsers.
