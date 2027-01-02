@@ -63,8 +63,8 @@ PROFILES = {
             c("State House", "109", [("Justin C. Hummel", "DEM")]),
             c("State House", "109", [("Robert Leadbeter", "REP")]),
             c("Member of Democratic State Committee", "19", [("Jessica Brittain", "DEM")]),
-            c("Member of Republican State Committee", "19", [("John Wilmington", "WI"),
-                                                              ("Linda Quodomine", "WI")]),
+            c("Member of Republican State Committee", "19", [("John Wilmington", "REP"),
+                                                              ("Linda Quodomine", "REP")]),
         ],
     },
 }
@@ -142,7 +142,10 @@ def main():
             ballots_seen[name] = ballots
             rows.append({"county": county, "precinct": name, "office": "Ballots Cast",
                          "district": "", "party": "", "candidate": "", "votes": ballots})
-        names = con["candidates"] + [("Write-in", "")]
+        # In primaries each contest block belongs to one party, so its write-in
+        # column carries the contest party; general write-ins stay party-less.
+        wi_party = con["candidates"][0][1] if prof["primary"] else ""
+        names = con["candidates"] + [("Write-in", wi_party)]
         for (cand, party), v in zip(names, vals):
             rows.append({"county": county, "precinct": name, "office": con["office"],
                          "district": con["district"], "party": party,
